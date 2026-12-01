@@ -309,6 +309,10 @@ main{max-width:1200px;margin:0 auto;padding:0 20px 120px}
 .morebox{margin-top:10px}.morebtn{font-size:13px;padding:6px 12px}.morepanel{margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .mwgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:6px}.mwk{display:flex;flex-direction:column;gap:4px;font-size:12px;line-height:1.3}
 .chip.soon{opacity:.45;cursor:default;border-style:dashed}.clnone{margin:2px 0 14px;opacity:.6}
+.clbar{position:sticky;top:0;z-index:30;background:var(--bg);padding:8px 0 6px;margin:6px 0 4px;border-bottom:1px solid var(--line)}.clbar .chips{margin-top:0}.clbrs{margin-top:6px!important}
+.chip.clf{border-left:4px solid var(--fc,var(--line))}.chip.clf.on,.chip.clb.on{background:var(--fc,var(--ink));color:#fff;border-color:var(--fc,var(--ink))}.chip.clb[disabled]{opacity:.4;border-style:dashed;cursor:default}
+.clfamsec{margin:18px 0 6px;padding-left:12px;border-left:4px solid var(--fc);transition:opacity .25s}.clfh{font-size:20px;margin:0 0 4px;color:var(--fc)}
+.clfamsec.dim,.clbrsec.dim{opacity:.35}.clbrsec{transition:opacity .25s}.clbrsec.hl .clcard{border-color:var(--fc);box-shadow:0 0 0 2px var(--fc)}.clbrsec.hl .sh{color:var(--fc)}
 .mwk img,.mwk .ph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--line);display:block}
 </style>
 </head>
@@ -2934,22 +2938,25 @@ movTrait=function(w,lg){ const mv=wMov(w)||wPer(w); const vs=movVariants(mv,lg);
 { const g=GEN.mov; GEN.mov=function(topic,level){ const q=g.call(GEN,topic,level); if(!q) return q; const w=EW[q.refs[0]]; const m=w&&wMov(w); if(!m||!EG[m].sv) return q; const k=Math.floor(Math.random()*(EG[m].sv.length+1));
   if(k>0) ['tr','fr','en'].forEach(lg=>{ const d=q[lg]; if(d&&d.exp) d.exp=d.exp.replace(EG[m].s[lg],`${gName(m,lg)}: ${EG[m].sv[k-1][lg]}`); }); return q; }; }
 /* 6) Wikipedia helpers: a short detail about a work (names hidden) and a short bio of an artist */
-const WKX=recall('wkx1',{}), BIO=recall('bio11',{}); const WPEND={};
+const WKX=recall('wkx2',{}), BIO=recall('bio11',{}); const WPEND={};
 const wapi=(lg,p)=>getJSON(`https://${lg}.wikipedia.org/w/api.php?`+new URLSearchParams(Object.assign({action:'query',format:'json',origin:'*',redirects:'1'},p)));
 const sents=t=>String(t||'').replace(/\s*\([^)]{0,80}\)/g,'').replace(/\s+/g,' ').trim().split(/(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-ÝÇĞİÖŞÜ"«])/);
 async function wikiWork(w,lg){ const key=w.id+'|'+lg; if(WKX[key]!==undefined||WPEND[key]) return WKX[key]; WPEND[key]=1;
   try{ const p=wCre(w); const term=`${wTitle(w,'en')} ${p?p.n.en:''}`.trim();
-    const j=await wapi('en',{generator:'search',gsrsearch:term,gsrlimit:'1',prop:'extracts|langlinks',exintro:'1',explaintext:'1',exsentences:'6',lllang:lg==='en'?'fr':lg});
+    const j=await wapi('en',{generator:'search',gsrsearch:term,gsrlimit:'1',prop:'extracts|langlinks',exintro:'1',explaintext:'1',exsentences:'10',lllang:lg==='en'?'fr':lg});
     const pg=j&&j.query&&Object.values(j.query.pages||{})[0]; let txt='';
-    if(pg){ if(lg==='en') txt=pg.extract||''; else { const ll=(pg.langlinks||[])[0]; const tt=ll&&(ll['*']||ll.title); if(tt){ const k=await wapi(lg,{titles:tt,prop:'extracts',exintro:'1',explaintext:'1',exsentences:'6'}); const p2=k&&k.query&&Object.values(k.query.pages||{})[0]; txt=(p2&&p2.extract)||''; } } }
+    if(pg){ if(lg==='en') txt=pg.extract||''; else { const ll=(pg.langlinks||[])[0]; const tt=ll&&(ll['*']||ll.title); if(tt){ const k=await wapi(lg,{titles:tt,prop:'extracts',exintro:'1',explaintext:'1',exsentences:'10'}); const p2=k&&k.query&&Object.values(k.query.pages||{})[0]; txt=(p2&&p2.extract)||''; } } }
     WKX[key]=scrubWork(txt,w)||''; }
   catch(e){ WKX[key]=''; }
-  delete WPEND[key]; store('wkx1',WKX); return WKX[key]; }
+  delete WPEND[key]; store('wkx2',WKX); return WKX[key]; }
 function scrubWork(txt,w){ if(!txt) return ''; const words=new Set(); const p=wCre(w);
   ['tr','fr','en'].forEach(l=>{ if(p) String(p.n[l]||'').split(/[\s\-']+/).forEach(x=>{ if(x.length>=3) words.add(x); }); String(wTitle(w,l)).split(/[\s\-'’,:;.«»"()]+/).forEach(x=>{ if(x.length>=4) words.add(x); }); });
   let out=txt; words.forEach(x=>{ try{ out=out.replace(new RegExp('[\\p{L}]*'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[\\p{L}]*','giu'),'…'); }catch(e){} });
   out=scrubMov(out,wMov(w)||wPer(w)).replace(/\b(1[0-9]{3}|20[0-9]{2})\b/g,'…').replace(/(…[\s,]*){2,}/g,'… ');
-  let ss=sents(out).filter(s=>s.length>30&&(s.match(/…/g)||[]).length<=2); if(ss.length>1) ss=ss.slice(1); const r=ss.slice(0,2).join(' ');
+  const POS=/commission|sold|stolen|theft|auction|exhibit|salon|acquir|bought|donat|restor|damag|cop(y|ies)|version|letter|wrote|record|museum|collection|influenc|critic|scandal|reject|famous|inspir|dedicat|gift|x-ray|forg|lost|rediscover|ban|commande|vendu|vol[ée]|expos|acqui|restaur|endommag|lettre|c[ée]l[èe]bre|scandale|refus|d[ée]di|sipari|satıl|çalın|sergi|müze|koleksiyon|mektup|ünlü|etkile|skandal|reddedil|ilham|yasak|kayboldu|bağış/i;
+  const NEG=/depict|portray|\bshows?\b|represent|foreground|background|in the cent|composition|colou?r|brush|on the (left|right)|figure of|repr[ée]sente|montre|premier plan|arri[èe]re-plan|couleur|touche|tasvir|betimle|göster|ön plan|arka plan|renk|solda|sağda|fırça/i;
+  let ss=sents(out).filter(s=>s.length>30&&(s.match(/…/g)||[]).length<=2); if(ss.length>1) ss=ss.slice(1);
+  ss=ss.filter(s=>!NEG.test(s)); const good=ss.filter(s=>POS.test(s)); const r=(good.length?good:ss.slice(0,1)).slice(0,2).join(' ');
   return r.length>=40?(r.length>280?r.slice(0,277).replace(/\s\S*$/,'')+'…':r):''; }
 async function wikiBio(pid,lg){ const key=pid+'|'+lg; if(BIO[key]!==undefined||WPEND[key]) return BIO[key]; WPEND[key]=1; const p=EP[pid];
   try{ const get=async l=>{ const j=await wapi(l,{generator:'search',gsrsearch:p.n.en,gsrlimit:'1',prop:'extracts',exintro:'1',explaintext:'1',exsentences:'3'}); const pg=j&&j.query&&Object.values(j.query.pages||{})[0]; return (pg&&pg.extract)||''; };
@@ -2967,25 +2974,28 @@ function aClues(w,kind,lg){ const p=w.c[0]; const lab=(k,v)=>`${ZL[k][lg]}: ${v}
   if(kind==='which') return [story?lab('story',story):lab('school',school), lab('dec',dec)+(tq?' · '+lab('tech',tq):''), lab('creator',pName(p,lg)), lab('year',ystr(w.y,lg))+(w.st?' · '+lab('studio',w.st):'')];
   return [okH?lab('how',howS):lab('school',school), lab('dec',dec)+(tq?' · '+lab('tech',tq):''), w.st?lab('studio',w.st)+' · '+lab('school',school):lab('school',school), lab('title',wTitle(w,lg))+' · '+ystr(w.y,lg)]; }
 const _zClues10=zClues;
+ZL.artist={tr:'Sanatçı hakkında',fr:'À propos de l\'artiste',en:'About the artist'};
+function nameScrub(t,p){ let out=String(t||''); ['tr','fr','en'].forEach(l=>String(pName(p,l)||'').split(/[\s\-']+/).forEach(x=>{ if(x.length>=3){ try{ out=out.replace(new RegExp('[\\p{L}]*'+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'[\\p{L}]*','giu'),'…'); }catch(e){} } })); return out; }
 zClues=function(w,kind,lg){ if(isAnim(w)) return aClues(w,kind,lg);
   const p=w.c[0], mv=wMov(w)||wPer(w); const lab=(k,v)=>`${ZL[k][lg]}: ${v}`; const place=(w.pl&&w.pl[lg])||'';
   const cen=w.y!=null?centLabel(centOf(w.y),lg):''; const trait=movTrait(w,lg); const tLab=wMov(w)?'trait':'traitP';
   const sur=String(pName(p,lg)||'').split(/[\s-]+/).pop().toLowerCase(); const leaks=t=>!t||(sur.length>2&&t.toLowerCase().includes(sur));
-  const howS=scrubMov(hintOf(p,lg),mv), factS=scrubMov(factOf(p,lg),mv); const wk=WKX[w.id+'|'+lg]; const work=wk?lab('work',wk):'';
-  if(kind==='which') return [work||(howS?lab('how',howS):lab('fact',factOf(p,lg))), lab('when',cen)+(trait&&!work?'':''), lab('who',pName(p,lg)), lab('year',ystr(w.y,lg))+(place?' · '+lab('place',place):'')];
-  if(kind==='who'){ const c1=work||(!leaks(howS)?lab('how',howS):trait?lab(tLab,trait):lab('when',cen));
+  const wk=WKX[w.id+'|'+lg]; const work=wk?lab('work',kind==='mov'?scrubMov(wk,mv):wk):'';
+  const fact=scrubMov(nameScrub(factOf(p,lg),p),mv); const artist=fact?lab('artist',fact):'';
+  const howS=scrubMov(hintOf(p,lg),mv);
+  if(kind==='which') return [work||artist||lab('when',cen), lab('when',cen), lab('who',pName(p,lg)), lab('year',ystr(w.y,lg))+(place?' · '+lab('place',place):'')];
+  if(kind==='who'){ const c1=work||artist||(trait?lab(tLab,trait):lab('when',cen));
     const c2=trait&&!c1.startsWith(ZL[tLab][lg])?lab(tLab,trait):lab('when',cen);
-    const c3=!leaks(factS)?lab('fact',factS):lab('year',ystr(w.y,lg))+(place?' · '+lab('place',place):'');
+    const c3=howS&&!leaks(howS)?lab('how',howS):lab('year',ystr(w.y,lg))+(place?' · '+lab('place',place):'');
     return [c1,c2,c3,lab('title',wTitle(w,lg))+' · '+ystr(w.y,lg)]; }
-  const c1=work?lab('work',scrubMov(wk,mv)):howS&&!leaks(howS)?lab('how',howS):factS&&!leaks(factS)?lab('fact',factS):lab('when',cen);
-  return [c1, lab('when',cen), lab('who',pName(p,lg)), lab('title',wTitle(w,lg))+(place?' · '+lab('place',place):'')]; };
+  return [work||artist||lab('when',cen), lab('when',cen), lab('who',pName(p,lg)), lab('title',wTitle(w,lg))+(place?' · '+lab('place',place):'')]; };
 { const g=GEN.zoom; GEN.zoom=function(topic,level){ ZPICK=Math.random(); const q=g(topic,level); if(q&&q.refs){ const w=EW[q.refs[0]]; if(w&&!isAnim(w)&&WKX[w.id+'|'+S.lang]===undefined) wikiWork(w,S.lang); } return q; }; }
 /* when the work detail arrives, it replaces clue 1 (only before the second clue is opened) */
 const _renderQuiz11=renderQuiz;
 renderQuiz=function(){ _renderQuiz11(); try{ const s=S.session; const q=s&&s.list.length&&!V.waiting?currentQ():null; if(!q||!q.zoom||V.view!=='quiz'||s.ans[q.id]!==undefined) return;
   const w=EW[(q.refs||[])[0]]; if(!w||isAnim(w)) return; const lg=S.lang, key=w.id+'|'+lg; const shown=s.clues[q.id]||1; if(shown>1) return;
   const set=()=>{ const t=WKX[key]; if(!t||!q[lg]||!q[lg].clues) return false; const c=q[lg].clues; const wl=ZL.work[lg]; if(String(c[0]).startsWith(wl)) return false;
-    const mv=wMov(w)||wPer(w); c[0]=`${wl}: ${q.zk==='mov'?scrubMov(t,mv):t}`; if(q.zk==='who'&&c[1]&&c[1].startsWith(ZL.when[lg])){ const tr=movTrait(w,lg); if(tr) c[1]=`${ZL[wMov(w)?'trait':'traitP'][lg]}: ${tr}`; } return true; };
+    const mv=wMov(w)||wPer(w); c[0]=`${wl}: ${q.zk==='mov'?scrubMov(t,mv):t}`; return true; };
   if(WKX[key]===undefined) wikiWork(w,lg).then(()=>{ const s2=S.session; if(s2&&currentQ()===q&&s2.ans[q.id]===undefined&&(s2.clues[q.id]||1)<=1&&set()) renderQuiz(); });
   else if(set()) _renderQuiz11(); }catch(e){ if(window.console) console.warn('zoom11',e); } };
 /* 8) learning clusters for animation + a home tile and a list page for all clusters */
@@ -3012,9 +3022,13 @@ renderHome=function(){ _renderHome11(); try{ const lg=S.lang; const t=document.q
   if(seg&&h1&&!seg.closest('.lvltop')){ const lab=seg.previousElementSibling; const box=document.createElement('div'); box.className='lvltop'; if(lab&&lab.classList.contains('sh')) box.appendChild(lab); box.appendChild(seg); h1.insertAdjacentElement('afterend',box); }
   if(seg){ seg.style.setProperty('--lvc',LVC[S.levelMode]||LVC.auto); seg.querySelectorAll('button').forEach(b=>b.style.setProperty('--c',LVC[b.dataset.v==='auto'?'auto':+b.dataset.v]||LVC.auto)); const box=seg.closest('.lvltop'); if(box) box.style.setProperty('--lvc',LVC[S.levelMode]||LVC.auto); }
 }catch(e){ if(window.console) console.warn('home11',e); } };
-function clCard(c){ const lg=S.lang; const w=EW[c.rep]; const A=w&&AUTO[w.src]; if(w&&A===undefined&&WEB){ const sq=BANK.get(w.src); if(sq) setTimeout(()=>loadAuto(sq).then(()=>{ if(V.view==='cllist') renderClList(); }),0); }
+const CL_THUMB={"imp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1280px-Monet_-_Impression%2C_Sunrise.jpg", "postimp": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg", "romland": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg/1280px-Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg", "romdrama": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Dante_et_Virgile%2C_dit_aussi_La_barque_de_Dante_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3820_%3B_L_3837.jpg/1280px-Dante_et_Virgile%2C_dit_aussi_La_barque_de_Dante_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3820_%3B_L_3837.jpg", "hudson": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Twilight_in_the_Wilderness_by_Frederic_Edwin_Church_%283%29.jpg/1280px-Twilight_in_the_Wilderness_by_Frederic_Edwin_Church_%283%29.jpg", "cub": "https://upload.wikimedia.org/wikipedia/en/a/ad/Georges_Braque%2C_1908%2C_Maisons_et_arbre%2C_oil_on_canvas%2C_40.5_x_32.5_cm%2C_Lille_M%C3%A9tropole_Museum_of_Modern%2C_Contemporary_and_Outsider_Art.jpg", "sur": "https://upload.wikimedia.org/wikipedia/en/b/b0/Time_transfixed.jpg", "pop": "https://upload.wikimedia.org/wikipedia/en/4/43/Look_Mickey.jpg", "abex": "https://upload.wikimedia.org/wikipedia/en/5/5f/No_61_Mark_Rothko.jpg", "roc": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-1014-001.jpg", "ren": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/1280px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg", "bar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg/1280px-1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg", "neo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg/1280px-La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg", "expr": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kirchner_1913_Street%2C_Berlin.jpg/1280px-Kirchner_1913_Street%2C_Berlin.jpg", "real": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg/1280px-Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg", "romvis": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg/1280px-Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg", "north": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Ghent_Altarpiece_Google_Art_Project.jpg/1280px-Ghent_Altarpiece_Google_Art_Project.jpg", "fauve": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Bonheur_Matisse.jpg", "symb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Judith_1_%28cropped%29.jpg/1280px-Judith_1_%28cropped%29.jpg", "orient": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Le_charmeur_de_serpents.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Le_charmeur_de_serpents.jpg", "ukiyo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%E3%80%8C%E5%AF%8C%E5%B6%BD%E4%B8%89%E5%8D%81%E5%85%AD%E6%99%AF_%E5%87%B1%E9%A2%A8%E5%BF%AB%E6%99%B4%E3%80%8D-South_Wind%2C_Clear_Sky_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_of_Mount_Fuji_%28Fugaku_sanj%C5%ABrokkei%29_MET_DP141062.jpg/1280px-thumbnail.jpg"};
+function clThumb(c){ if(CL_THUMB[c.id]) return CL_THUMB[c.id]; const ws=[c.rep,...Object.values(c.sig||{})].map(id=>EW[id]).filter(Boolean);
+  for(const w of ws){ const A=AUTO[w.src]; if(A&&A.src) return A.src; if(w.img&&w.img.src) return w.img.src; const q=BANK.get(w.src); if(q&&q.img&&q.img.src&&/^https:/.test(q.img.src)) return q.img.src; }
+  const w=ws.find(w=>AUTO[w.src]===undefined); if(w&&WEB){ const sq=BANK.get(w.src); if(sq) setTimeout(()=>loadAuto(sq).then(()=>{ if(V.view==='cllist') renderClList(); }).catch(()=>{}),0); } return ''; }
+function clCard(c){ const lg=S.lang; const src=clThumb(c); const A=src?{src}:null;
   const n=c.pids.length, r=c.pids.filter(p=>famStage(p)>=2).length;
-  return `<button class="clcard" data-clgo="${esc(c.id)}"><span class="clim">${A&&A.src?`<img src="${esc(A.src)}" alt="" referrerpolicy="no-referrer" loading="lazy">`:''}</span><span class="clt"><b>${esc(L(c.n))}</b><i>${esc(c.yr||'')} · <span class="mono">${r}/${n}</span></i></span></button>`; }
+  return `<button class="clcard" data-clgo="${esc(c.id)}"><span class="clim">${A&&A.src?`<img src="${esc(A.src)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="if(this.src.indexOf('thumb.wikimedia.org')>0){this.src=this.src.replace('thumb.wikimedia.org','upload.wikimedia.org')}">`:''}</span><span class="clt"><b>${esc(L(c.n))}</b><i>${esc(c.yr||'')} · <span class="mono">${r}/${n}</span></i></span></button>`; }
 function renderClList(){ setBand('world'); const lg=S.lang; const isA=c=>EG[c.g]&&EG[c.g].k==='amov';
   const art=LEARN.clusters.filter(c=>!isA(c)), an=LEARN.clusters.filter(isA);
   $('app').innerHTML=renderBand()+`<main class="home cllist"><h1>📚 ${esc(CLT.tile[lg])}</h1><p class="note">${esc(CLT.tiles[lg])} ${esc(CLT.note[lg])}</p>
@@ -3086,14 +3100,35 @@ function fieldChip(t){ const lg=S.lang; const n=topicCount(t[0]); const name=lg=
     box.innerHTML=ARTS.map(a=>`<div class="msec artsec"><span class="sh" style="margin:12px 0 6px;display:block">${esc(artHead(a,lg))}</span><div class="chips" style="margin-top:0">${a.k.map(T_).filter(Boolean).map(fieldChip).join('')}</div></div>`).join('')+customChips(); }
   else if(V.tab==='women'){ box.innerHTML=`<div class="msec"><p class="note" style="margin:6px 0 10px">${esc(WNOTE[lg])}</p><div class="chips" style="margin-top:0">${fieldChip(TOPICS.women[0])}</div></div>`; }
 }catch(e){ if(window.console) console.warn('arts11',e); } }; }
-/* learning clusters list: sections by the ten arts */
-const CL_ART={}; function clArt(c){ return c.art||CL_ART[c.id]||(EG[c.g]&&(EG[c.g].k==='amov'||EG[c.g].k==='cmov')?7:3); }
-const CLNONE={tr:'Henüz küme yok; sonraki partilerde eklenecek.',fr:'Pas encore de groupe ; ils arriveront dans les prochains lots.',en:'No clusters yet; they will come in later batches.'};
-renderClList=function(){ setBand('world'); const lg=S.lang;
-  const secs=ARTS.map(a=>{ const cs=LEARN.clusters.filter(c=>clArt(c)===a.n);
-    return `<div class="sh">${esc(artHead(a,lg))}${cs.length?` (${cs.length})`:''}</div>`+(cs.length?`<div class="clgrid">${cs.map(clCard).join('')}</div>`:`<p class="note clnone">${esc(CLNONE[lg])}</p>`); }).join('');
-  $('app').innerHTML=renderBand()+`<main class="home cllist"><h1>📚 ${esc(CLT.tile[lg])}</h1><p class="note">${esc(CLT.tiles[lg])} ${esc(CLT.note[lg])}</p>${secs}
+/* learning clusters page: 5 families → branches (French numbers kept), all visible while scrolling; chips highlight one family / branch */
+const FAMS=[
+ {id:'plastic',col:'#7F77DD',tr:'Plastik sanatlar',fr:'Arts plastiques',en:'Plastic arts',br:[['architecture',1,'Mimari','Architecture','Architecture'],['sculpture',2,'Heykel','Sculpture','Sculpture'],['painting',3,'Resim, çizim, baskı','Peinture, dessin, gravure','Painting, drawing, printmaking'],['design',0,'Tasarım ve grafik','Design et graphisme','Design & graphics']]},
+ {id:'av',col:'#1D9E75',tr:'Görsel-işitsel sanatlar',fr:'Arts audiovisuels',en:'Audiovisual arts',br:[['cinema',7,'Sinema','Cinéma','Cinema'],['animation',7,'Animasyon','Animation','Animation'],['photo',8,'Fotoğraf','Photographie','Photography'],['tvradio',8,'Radyo, TV, video','Radio, télévision, vidéo','Radio, TV, video'],['newmedia',8,'Yeni medya ve dijital','Nouveaux médias et numérique','New media & digital']]},
+ {id:'stage',col:'#D85A30',tr:'Sahne sanatları',fr:'Arts de la scène',en:'Performing arts',br:[['theatre',6,'Tiyatro','Théâtre','Theatre'],['dance',6,'Dans','Danse','Dance'],['performance',6,'Performans','Performance','Performance'],['opera',6,'Opera ve müzikal','Opéra et comédie musicale','Opera & musicals']]},
+ {id:'sound',col:'#D4537E',tr:'Ses sanatları',fr:'Arts sonores',en:'Sound arts',br:[['music',4,'Müzik','Musique','Music'],['soundinst',0,'İşitsel enstalasyon','Installation sonore','Sound installation'],['sounddesign',0,'Ses tasarımı','Design sonore','Sound design']]},
+ {id:'narr',col:'#BA7517',tr:'Anlatı ve etkileşim',fr:'Récit et interactivité',en:'Narrative & interactive arts',br:[['literature',5,'Edebiyat','Littérature','Literature'],['comics',9,'Çizgi roman','Bande dessinée','Comics'],['videogames',10,'Video oyunları','Jeu vidéo','Video games']]}];
+const brName=(b,lg)=>b[lg==='fr'?3:lg==='en'?4:2]; const brNum=(b,lg)=>b[1]?artNum(b[1],lg):'';
+function clBranch(c){ return c.br||(EG[c.g]&&EG[c.g].k==='amov'?'animation':EG[c.g]&&EG[c.g].k==='cmov'?'cinema':'painting'); }
+const CLX={all:{tr:'Hepsi',fr:'Tout',en:'All'},empty:{tr:'Henüz boş',fr:'Encore vide',en:'Still empty'},soonNote:{tr:'sonraki partilerde dolacak',fr:'à remplir dans les prochains lots',en:'to be filled in later batches'}};
+V.clFam=V.clFam||null; V.clBr=V.clBr||null;
+renderClList=function(){ setBand('world'); const lg=S.lang; const F=V.clFam&&FAMS.find(f=>f.id===V.clFam);
+  const famChips=`<button class="chip clf${!F?' on':''}" data-clfam="">${esc(CLX.all[lg])}</button>`+FAMS.map(f=>`<button class="chip clf${F===f?' on':''}" data-clfam="${f.id}" style="--fc:${f.col}">${esc(f[lg])}</button>`).join('');
+  const brChips=F?`<div class="chips clbrs">`+F.br.map(b=>{ const n=LEARN.clusters.filter(c=>clBranch(c)===b[0]).length; return `<button class="chip clb${V.clBr===b[0]?' on':''}" data-clbr="${b[0]}" style="--fc:${F.col}"${n?'':' disabled'}>${esc(brName(b,lg))}${b[1]?` <span class="mono clfam">${esc(brNum(b,lg))}</span>`:''}${n?` <span class="mono clfam">${n}</span>`:''}</button>`; }).join('')+`</div>`:'';
+  const body=FAMS.map(f=>{ const full=f.br.filter(b=>LEARN.clusters.some(c=>clBranch(c)===b[0])), empty=f.br.filter(b=>!full.includes(b));
+    const dimF=F&&F!==f;
+    return `<section class="clfamsec${dimF?' dim':''}" id="clfam-${f.id}" style="--fc:${f.col}"><h2 class="clfh">${esc(f[lg])}</h2>`+
+      full.map(b=>{ const cs=LEARN.clusters.filter(c=>clBranch(c)===b[0]); const hl=V.clBr===b[0], dim=V.clBr&&!hl;
+        return `<div class="clbrsec${hl?' hl':''}${dim?' dim':''}" id="clbr-${b[0]}"><div class="sh">${esc(brName(b,lg))}${b[1]?` · ${esc(brNum(b,lg))}`:''} (${cs.length})</div><div class="clgrid">${cs.map(clCard).join('')}</div></div>`; }).join('')+
+      (empty.length?`<p class="note clnone">${esc(CLX.empty[lg])}: ${empty.map(b=>esc(brName(b,lg))+(b[1]?` (${b[1]})`:'')).join(' · ')} — ${esc(CLX.soonNote[lg])}</p>`:'')+`</section>`; }).join('');
+  $('app').innerHTML=renderBand()+`<main class="home cllist"><h1>📚 ${esc(CLT.tile[lg])}</h1><p class="note">${esc(CLT.tiles[lg])} ${esc(CLT.note[lg])}</p>
+    <div class="clbar"><div class="chips">${famChips}</div>${brChips}</div>${body}
     <div class="startrow"><button class="btn" data-act="home">← ${esc(LX('home'))}</button></div></main>`+renderMenu(); };
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-clfam],[data-clbr]'); if(!b||V.view!=='cllist') return; e.stopPropagation(); let tgt;
+  if(b.dataset.clfam!==undefined){ V.clFam=b.dataset.clfam||null; V.clBr=null; tgt=V.clFam?'clfam-'+V.clFam:null; }
+  else { V.clBr=V.clBr===b.dataset.clbr?null:b.dataset.clbr; tgt=V.clBr?'clbr-'+V.clBr:'clfam-'+V.clFam; }
+  renderClList(); const el=tgt&&document.getElementById(tgt); if(el){ const bar=document.querySelector('.clbar'); const y=el.getBoundingClientRect().top+window.scrollY-((bar&&bar.offsetHeight)||0)-12; window.scrollTo({top:y,behavior:'smooth'}); } else window.scrollTo({top:0,behavior:'smooth'}); },true);
+/* the home page no longer lists the clusters (the 📚 tile leads to the page) */
+{ const rh=renderHome; renderHome=function(){ rh(); try{ document.querySelectorAll('main.home > .chips [data-v^="k:"]').forEach(x=>{ const m=x.closest('.msec'); if(m) m.remove(); else x.remove(); }); }catch(e){} }; }
 
 /* ================= boot ================= */
 render();
