@@ -308,6 +308,7 @@ main{max-width:1200px;margin:0 auto;padding:0 20px 120px}
 .clt{display:flex;flex-direction:column;gap:2px;padding:8px 10px 10px}.clt b{font-size:15px}.clt i{font-style:normal;font-size:12px;opacity:.75}
 .morebox{margin-top:10px}.morebtn{font-size:13px;padding:6px 12px}.morepanel{margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .mwgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:6px}.mwk{display:flex;flex-direction:column;gap:4px;font-size:12px;line-height:1.3}
+.chip.soon{opacity:.45;cursor:default;border-style:dashed}.clnone{margin:2px 0 14px;opacity:.6}
 .mwk img,.mwk .ph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--line);display:block}
 </style>
 </head>
@@ -1366,7 +1367,7 @@ function bandFor(region){ const b=BANDS[effTheme()][region]||BANDS[effTheme()].w
 function setBand(region){ const [bg,fg]=bandFor(region); const r=document.documentElement; r.style.setProperty('--band',bg); r.style.setProperty('--bandfg',fg); }
 const GEAR='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>';
 
-const APP_VER='v20';
+const APP_VER='v21';
 function renderBand(extra){
   return `<div class="band"><div class="in"><div class="topbar"><button class="logo" data-act="home">SNT-SPT <span class="mono" style="font-weight:700">101</span><span class="ver">${APP_VER}<span class="vq"> · ${(typeof BANK_EXPORT!=='undefined'&&BANK_EXPORT&&BANK_EXPORT.questions)?BANK_EXPORT.questions.length:bankCount()} ${T('questions')}</span></span></button>
     <nav class="navlinks"><button data-act="home" aria-current="${V.view==='home'}">${T('home')}</button><button data-act="endless" aria-current="${V.view==='quiz'&&S.topic==='mix'}">${T('endless')}</button><button data-act="notebook" aria-current="${V.view==='notebook'}">${T('notebook')}</button></nav>
@@ -3040,6 +3041,59 @@ function addMore(pid){ const sl=document.querySelector('main .qbody .slinks'); i
 { const rs=renderSlides; renderSlides=function(){ rs(); try{ const s=S.session; const c=s&&s.flow&&CL[s.flow.cl]; if(!c||V.view!=='slides') return; const sl=slideList(c); const x=sl[Math.max(0,Math.min(sl.length-1,s.flow.i||0))]; if(x&&x.k==='art') addMore(x.p); }catch(e){} }; }
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-more11]'); if(!b) return; e.stopPropagation(); const pid=b.dataset.more11; V.more11[pid]=!V.more11[pid];
   const box=b.closest('.morebox'); if(box) box.innerHTML=moreArt(pid); },true);
+
+/* ================= v21: the ten arts (French classification) for the Field tab and learning clusters; a separate Women artists tab with automatic tagging ================= */
+const ARTS=[
+ {n:1, k:['architecture'], tr:'Mimari', fr:'Architecture', en:'Architecture'},
+ {n:2, k:['sculpture'], tr:'Heykel', fr:'Sculpture', en:'Sculpture'},
+ {n:3, k:['painting','design'], tr:'Görsel sanatlar (resim, çizim, baskı)', fr:'Arts visuels (peinture, dessin, gravure)', en:'Visual arts (painting, drawing, printmaking)'},
+ {n:4, k:['music'], tr:'Müzik', fr:'Musique', en:'Music'},
+ {n:5, k:['literature'], tr:'Edebiyat', fr:'Littérature', en:'Literature'},
+ {n:6, k:['performance'], tr:'Sahne sanatları (tiyatro, dans, performans)', fr:'Arts de la scène (théâtre, danse, performance)', en:'Performing arts (theatre, dance, performance)'},
+ {n:7, k:['cinema','animation'], tr:'Sinema', fr:'Cinéma', en:'Cinema'},
+ {n:8, k:['photo','tvradio','newmedia'], tr:'Medya sanatları (fotoğraf, radyo-TV, yeni medya)', fr:'Arts médiatiques (photographie, radio-télévision, nouveaux médias)', en:'Media arts (photography, radio-TV, new media)'},
+ {n:9, k:['comics'], tr:'Çizgi roman', fr:'Bande dessinée', en:'Comics'},
+ {n:10, k:['videogames'], tr:'Video oyunları', fr:'Jeu vidéo', en:'Video games'}];
+const artNum=(n,lg)=>lg==='fr'?(n===1?'1er art':n+'e art'):lg==='en'?(n+({1:'st',2:'nd',3:'rd'}[n]||'th')+' art'):n+'. sanat';
+const artHead=(a,lg)=>`${artNum(a.n,lg)} · ${a[lg]||a.en}`;
+/* new (still empty) fields, filled in later batches */
+[['music','Müzik','Musique','Music','history of music'],['literature','Edebiyat','Littérature','Literature','history of literature'],['tvradio','Radyo ve televizyon','Radio et télévision','Radio & television','history of radio and television'],
+ ['comics','Çizgi roman','Bande dessinée','Comics','history of comics, the ninth art'],['videogames','Video oyunları','Jeu vidéo','Video games','history of video games, the tenth art']].forEach(t=>{
+  if(TOPIC_BY_KEY[t[0]]) return; TOPICS.field.push(t); TOPIC_BY_KEY[t[0]]={key:t[0],group:'field',tr:t[1],fr:t[2],en:t[3],prompt:t[4]}; TOPIC_KEYS.push(t[0]); [t[1],t[2],t[3]].forEach(n=>NAME2KEY[n.toLowerCase()]=t[0]); });
+['design'].forEach(k=>{ if(TOPIC_BY_KEY[k]) TOPIC_BY_KEY[k].fr='Design et graphisme'; });
+/* the Women artists tab: its own single section, out of the Field tab */
+{ const i=TOPICS.field.findIndex(t=>t[0]==='women'); const wt=i>=0?TOPICS.field.splice(i,1)[0]:['women','Kadın sanatçılar','Femmes artistes','Women artists','women artists across all periods and regions','','neg'];
+  TOPICS.women=[wt]; if(TOPIC_BY_KEY.women) TOPIC_BY_KEY.women.group='women';
+  UI.tr.tabs.women='Kadın sanatçılar'; UI.fr.tabs.women='Femmes artistes'; UI.en.tabs.women='Women artists'; }
+/* automatic tagging: a question about a work or a person by a woman artist also belongs to "women" */
+const isFemPid=pid=>!!(EP[pid]&&EP[pid].f);
+function femQ(q){ if(!q) return false; if(q.pid&&isFemPid(q.pid)) return true; if(q.who&&q.refs&&q.refs.length){ const w=EW[q.refs[0]]; return !!(w&&(w.c||[]).some(isFemPid)); }
+  if(q.refs&&q.refs.length){ return q.refs.every(r=>{ const w=EW[r]; return w&&(w.c||[]).length&&(w.c||[]).some(isFemPid); }); } return false; }
+function femTag(q){ if(q&&femQ(q)){ q.topics=q.topics||[]; if(!q.topics.includes('women')) q.topics.push('women'); } return q; }
+{ const wt=wTopics; wTopics=function(w){ const t=wt(w); if((w.c||[]).some(isFemPid)&&!t.includes('women')) t.push('women'); return t; }; }
+{ const mt=matchesTopic; matchesTopic=function(q,topic){ if(mt(q,topic)) return true; if(topic==='women'&&femQ(q)){ femTag(q); return true; } return false; }; }
+BANK.forEach(q=>femTag(q));
+{ const a=addToBank; addToBank=function(q,src){ femTag(q); return a(q,src); }; }
+/* counts per topic for the chips (empty fields are shown as "coming soon") */
+let TCNT=null; function topicCount(k){ if(!TCNT){ TCNT={}; BANK.forEach(q=>{ femTag(q); (q.topics||[]).forEach(t=>{ TCNT[t]=(TCNT[t]||0)+1; }); }); } return TCNT[k]||0; }
+const SOON={tr:'yakında',fr:'bientôt',en:'soon'};
+const WNOTE={tr:'Bütün dönem, akım, bölge ve alanlardan kadın sanatçıların soruları burada toplanır. Yeni eklenen her soru, sanatçısı kadınsa otomatik olarak buraya da gelir.',fr:'Ici sont réunies les questions sur les femmes artistes de toutes les périodes, mouvements, régions et domaines. Toute nouvelle question dont l\'artiste est une femme y apparaît automatiquement.',en:'Questions on women artists from every period, movement, region and field are gathered here. Any new question whose artist is a woman appears here automatically.'};
+function fieldChip(t){ const lg=S.lang; const n=topicCount(t[0]); const name=lg==='fr'?t[2]:lg==='en'?t[3]:t[1];
+  return n?`<button class="chip" data-act="pick" data-v="${t[0]}" aria-pressed="${S.topic===t[0]}">${esc(name)} <span class="mono clfam">${n}</span></button>`
+          :`<button class="chip soon" disabled aria-disabled="true">${esc(name)} <span class="mono clfam">${esc(SOON[lg])}</span></button>`; }
+{ const rh=renderHome; renderHome=function(){ rh(); try{ const lg=S.lang; const box=document.querySelector('main.home > .chips'); if(!box) return;
+  if(V.tab==='field'){ const T_=k=>TOPICS.field.find(t=>t[0]===k);
+    box.innerHTML=ARTS.map(a=>`<div class="msec artsec"><span class="sh" style="margin:12px 0 6px;display:block">${esc(artHead(a,lg))}</span><div class="chips" style="margin-top:0">${a.k.map(T_).filter(Boolean).map(fieldChip).join('')}</div></div>`).join('')+customChips(); }
+  else if(V.tab==='women'){ box.innerHTML=`<div class="msec"><p class="note" style="margin:6px 0 10px">${esc(WNOTE[lg])}</p><div class="chips" style="margin-top:0">${fieldChip(TOPICS.women[0])}</div></div>`; }
+}catch(e){ if(window.console) console.warn('arts11',e); } }; }
+/* learning clusters list: sections by the ten arts */
+const CL_ART={}; function clArt(c){ return c.art||CL_ART[c.id]||(EG[c.g]&&(EG[c.g].k==='amov'||EG[c.g].k==='cmov')?7:3); }
+const CLNONE={tr:'Henüz küme yok; sonraki partilerde eklenecek.',fr:'Pas encore de groupe ; ils arriveront dans les prochains lots.',en:'No clusters yet; they will come in later batches.'};
+renderClList=function(){ setBand('world'); const lg=S.lang;
+  const secs=ARTS.map(a=>{ const cs=LEARN.clusters.filter(c=>clArt(c)===a.n);
+    return `<div class="sh">${esc(artHead(a,lg))}${cs.length?` (${cs.length})`:''}</div>`+(cs.length?`<div class="clgrid">${cs.map(clCard).join('')}</div>`:`<p class="note clnone">${esc(CLNONE[lg])}</p>`); }).join('');
+  $('app').innerHTML=renderBand()+`<main class="home cllist"><h1>📚 ${esc(CLT.tile[lg])}</h1><p class="note">${esc(CLT.tiles[lg])} ${esc(CLT.note[lg])}</p>${secs}
+    <div class="startrow"><button class="btn" data-act="home">← ${esc(LX('home'))}</button></div></main>`+renderMenu(); };
 
 /* ================= boot ================= */
 render();
