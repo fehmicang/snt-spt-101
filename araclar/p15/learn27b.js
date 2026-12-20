@@ -1,7 +1,18 @@
-/* ================= v27.1: no automatic Wikipedia bios on artist slides; written texts for the contemporary / new media rosters ================= */
-/* The automatic Wikipedia summary sometimes described the movement or a wrong article (teamLab → OnlyOffice). It is switched off: an artist without a written text shows only the work's own note. */
-wikiBio=async function(pid,lg){ BIO[pid+'|'+lg]=''; return ''; };
-Object.keys(BIO).forEach(k=>{ BIO[k]=''; });
+/* ================= v27.1: checked Wikipedia bios on artist slides; written texts for the contemporary / new media rosters ================= */
+/* Wikipedia summary stays as a fallback for artists without a written text, but only after a check:
+   exact title lookup (no free search), the page must be the artist's own page (title and first sentence carry the name), and in English its short description must name an art profession. Otherwise nothing is shown. Old cached summaries are dropped. */
+const BIO27=recall('bio27',{}); Object.keys(BIO).forEach(k=>{ delete BIO[k]; }); Object.assign(BIO,BIO27);
+const BIOJOB=/\b(artist|painter|sculptor|architect|photographer|designer|illustrator|animator|film ?maker|director|printmaker|collective|ceramicist|cartoonist|calligrapher|muralist|curator|engraver|draughtsman|artiste|peintre|sculpteur|architecte|photographe|ressam|heykeltıraş|mimar|fotoğrafçı|tasarımcı|sanatçı|yönetmen)/i;
+const normN=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function bioOK(p,title,text,desc,lg){ const sur=normN(p.n.en).split(/\s+/).filter(x=>x.length>2).pop()||normN(p.n.en); const T=normN(title), X=normN(text);
+  if(!T.includes(sur)) return false; const first=(sents(text)[0]||''); if(!normN(first).includes(sur)) return false;
+  if(lg==='en'&&desc&&!BIOJOB.test(desc)) return false; if(!BIOJOB.test(text)&&!(desc&&BIOJOB.test(desc))) return false; return true; }
+wikiBio=async function(pid,lg){ const key=pid+'|'+lg; if(BIO[key]!==undefined||WPEND[key]) return BIO[key]; WPEND[key]=1; const p=EP[pid];
+  try{ const get=async l=>{ const nm=(p.n[l]||p.n.en); const j=await wapi(l,{titles:nm,redirects:'1',prop:'extracts|description',exintro:'1',explaintext:'1',exsentences:'3'}); const pg=j&&j.query&&Object.values(j.query.pages||{})[0];
+      if(!pg||pg.missing!==undefined||!pg.extract) return ''; return bioOK(p,pg.title,pg.extract,pg.description||'',l)?pg.extract:''; };
+    let t=await get(lg); if(!t&&lg!=='en') t=await get('en'); BIO[key]=sents(t).slice(0,3).join(' ').slice(0,420); }
+  catch(e){ BIO[key]=''; }
+  delete WPEND[key]; BIO27[key]=BIO[key]; store('bio27',BIO27); return BIO[key]; };
 Object.assign(HINT,{
 'p:vera-molnar':{h:{tr:"Kareler, çizgiler ve ızgaralar; düzenli bir kalıbın içine küçük rastlantısal sapmalar yerleştirilmiş. Molnár buna '%1 düzensizlik' derdi.",fr:"Carrés, lignes et grilles : un ordre régulier dans lequel elle glisse de petites déviations aléatoires, ce qu'elle appelait « 1 % de désordre ».",en:"Squares, lines and grids: a regular order into which she slips small random deviations, what she called '1% disorder'."},
  f:{tr:"Bilgisayar sanatının ve generative art'ın öncüsü (1924–2023). Macaristan'dan 1947'de Paris'e geldi; 1959'dan itibaren basit kurallar koyup bunları elle uygulayan bir 'hayali makine' (machine imaginaire) yöntemiyle çalıştı. 1968'de Paris'te bir araştırma merkezinin bilgisayarına erişip plotter çizimleri üretti; bunu yapan ilk kadın sanatçılardan biridir. 1960'ta GRAV (Groupe de Recherche d'Art Visuel) grubunun kurucuları arasındaydı. 99 yaşında öldü; Centre Pompidou 2024'te büyük bir sergi açtı.",fr:"Pionnière de l'art par ordinateur et de l'art génératif (1924-2023). Arrivée de Hongrie à Paris en 1947, elle invente dès 1959 une « machine imaginaire » : des règles simples qu'elle applique à la main. En 1968, elle accède à l'ordinateur d'un centre de recherche parisien et réalise des dessins au traceur, l'une des premières femmes à le faire. Elle cofonde le GRAV (Groupe de Recherche d'Art Visuel) en 1960. Morte à 99 ans, elle a eu une grande exposition au Centre Pompidou en 2024.",en:"A pioneer of computer art and generative art (1924–2023). Arriving in Paris from Hungary in 1947, from 1959 she worked with a 'machine imaginaire': simple rules she carried out by hand. In 1968 she gained access to a research centre's computer in Paris and made plotter drawings, one of the first women to do so. She co-founded GRAV (Groupe de Recherche d'Art Visuel) in 1960. She died aged 99; the Centre Pompidou gave her a major exhibition in 2024."}},
