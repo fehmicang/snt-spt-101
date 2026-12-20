@@ -14,3 +14,8 @@ let WBAL=null; function wShare(){ if(WBAL) return WBAL; const n={}; CAT.works.fo
 pickWork=(pw=>function(t,l,need){ let w=pw(t,l,need); if(narrowT(t)) return w; const S0=wShare();
   for(let i=0;i<3&&w;i++){ const b=wBucket(w); const pool=CAT.works.filter(x=>x.m===w.m).length||1; const same=CAT.works.filter(x=>x.m===w.m&&wBucket(x)===b).length; const cap=Math.max(BAL_MIN,pool*BAL_SHARE);
     if(same<=cap||Math.random()<cap/same) break; const w2=pw(t,l,need); if(!w2) break; w=w2; } return w; })(pickWork);
+/* image fix (reports 2026-12): check questions about a work seen on the slides (decade, century, material, tradition) must show the work before answering; their image never gives the answer away */
+const PRE27=new Set(['chk-y','chk-c15','chk-m15','trad15','warm15','cent15','mat15']);
+{ const rq=renderQuiz; renderQuiz=function(){ try{ const q=currentQ(); if(q&&q.type!=='identify'&&!q.noimg&&(PRE27.has(q.gk)||/^g-chk-y|^k-07/.test(q.id))&&(q.ik||q.img)){ q.pre=1;
+      const k=q.ik||q.id; if(AUTO[k]===undefined&&WEB){ const sq=q.ik?BANK.get(q.ik):q; if(sq) loadAuto(sq).then(()=>{ if(currentQ()===q&&V.view==='quiz') render(); }).catch(()=>{}); } } }catch(e){}
+  return rq.apply(this,arguments); }; }
