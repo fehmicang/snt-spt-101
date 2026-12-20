@@ -1,0 +1,21 @@
+# slug: (name, role, female, birth year)
+P={
+'sol-lewitt':('Sol LeWitt','artist',0,1928),'on-kawara':('On Kawara','artist',0,1932),'hans-haacke':('Hans Haacke','artist',0,1936),
+'marcel-broodthaers':('Marcel Broodthaers','artist',0,1924),'piero-manzoni':('Piero Manzoni','artist',0,1933),'daniel-buren':('Daniel Buren','artist',0,1938),
+'alison-knowles':('Alison Knowles','artist',1,1933),'donald-judd':('Donald Judd','sculptor',0,1928),'carl-andre':('Carl Andre','sculptor',0,1935),
+'dan-flavin':('Dan Flavin','artist',0,1933),'tony-smith':('Tony Smith','sculptor',0,1912),'yoko-ono':('Yoko Ono','artist',1,1933),
+'nam-june-paik':('Nam June Paik','artist',0,1932),'chris-burden':('Chris Burden','artist',0,1946),'tehching-hsieh':('Tehching Hsieh','artist',0,1950),
+'stelarc':('Stelarc','artist',0,1946),'martha-rosler':('Martha Rosler','artist',1,1943),'michael-heizer':('Michael Heizer','sculptor',0,1944),
+'james-turrell':('James Turrell','artist',0,1943),'charles-ross':('Charles Ross','sculptor',0,1937),'andy-goldsworthy':('Andy Goldsworthy','sculptor',0,1956),
+'alighiero-boetti':('Alighiero Boetti','artist',0,1940),'luciano-fabro':('Luciano Fabro','sculptor',0,1936),'giovanni-anselmo':('Giovanni Anselmo','sculptor',0,1934),
+'pino-pascali':('Pino Pascali','sculptor',0,1935),'arman':('Arman','sculptor',0,1928),'cesar':('César','sculptor',0,1921),'daniel-spoerri':('Daniel Spoerri','artist',0,1930),
+'shozo-shimamoto':('Shozo Shimamoto','artist',0,1928),'kishio-suga':('Kishio Suga','sculptor',0,1944),'chris-ofili':('Chris Ofili','artist',0,1968),
+'sarah-lucas':('Sarah Lucas','sculptor',1,1962),'pipilotti-rist':('Pipilotti Rist','artist',1,1962),'douglas-gordon':('Douglas Gordon','artist',0,1966),
+'philippe-parreno':('Philippe Parreno','artist',0,1964),'ryoji-ikeda':('Ryoji Ikeda','artist',0,1966),'teamlab':('teamLab','artist',0,2001),
+'vera-molnar':('Vera Molnár','artist',1,1924),'olia-lialina':('Olia Lialina','artist',1,1971),'cory-arcangel':('Cory Arcangel','artist',0,1978),
+'miriam-schapiro':('Miriam Schapiro','artist',1,1923),'faith-ringgold':('Faith Ringgold','artist',1,1930),'nancy-spero':('Nancy Spero','artist',1,1926),
+'felix-gonzalez-torres':('Félix González-Torres','artist',0,1957),'gabriel-orozco':('Gabriel Orozco','artist',0,1962),'helio-oiticica':('Hélio Oiticica','artist',0,1937),
+'xu-bing':('Xu Bing','artist',0,1955),'yue-minjun':('Yue Minjun','artist',0,1962),'song-dong':('Song Dong','artist',0,1966),'el-anatsui':('El Anatsui','sculptor',0,1944),
+'yinka-shonibare':('Yinka Shonibare','artist',0,1962),'olafur-eliasson':('Olafur Eliasson','artist',0,1967),'jr':('JR','artist',0,1983),
+'ayse-erkmen':('Ayşe Erkmen','artist',1,1949),'cevdet-erek':('Cevdet Erek','artist',0,1974),
+}
