@@ -1,0 +1,399 @@
+@ck-silent|silent|1895–1929|w:a-trip-to-the-moon|europe|a-trip-to-the-moon,intolerance,nanook-of-the-north,the-general,sunrise
+i.tr: Sinema 1895'te Lumière Kardeşler'in kısa sokak görüntüleriyle doğdu ve otuz yıl boyunca sözsüz konuştu. Bu sürede kurgu, yakın plan, dekor, dublör işi ve özel efekt icat edildi. Müzik salonda canlı çalınıyor, sözler ara yazılarla veriliyordu.
+i.fr: Le cinéma naît en 1895 avec les courtes vues des frères Lumière et se passe de parole pendant trente ans. C'est là que s'inventent le montage, le gros plan, le décor, la cascade et le trucage. La musique est jouée en salle et les paroles passent par des intertitres.
+i.en: Cinema was born in 1895 with the Lumière brothers' short street views and spoke without words for thirty years. Editing, the close-up, set design, stunts and special effects were all invented then. Music was played live and speech appeared on intertitles.
+d.tr: Lumière'ler gündelik hayatı kaydetti, Méliès ise stüdyosunda hayal kurdu: belgesel ve kurmaca sinemanın iki kökü burada ayrılır. 1910'larda Griffith paralel kurguyu uzun filme taşıdı, Feuillade diziler çekti. 1920'lerde Chaplin ve Keaton bedeni bir makine gibi kullanan güldürüyü kurdu. 1927'de Caz Şarkıcısı'nın başarısı sesli döneme geçişi hızlandırdı; sessiz sinema en olgun hâlindeyken sona erdi.
+d.fr: Les Lumière enregistrent la vie quotidienne, Méliès rêve en studio : les deux racines du cinéma, documentaire et fiction, se séparent ici. Dans les années 1910, Griffith porte le montage parallèle au long métrage et Feuillade tourne des films à épisodes. Dans les années 1920, Chaplin et Keaton fondent un burlesque où le corps devient mécanique. Le succès du Chanteur de jazz en 1927 précipite le passage au parlant ; le muet s'arrête en pleine maturité.
+d.en: The Lumières recorded daily life while Méliès dreamed in his studio: here the two roots of cinema, documentary and fiction, part ways. In the 1910s Griffith brought parallel editing to the long film and Feuillade shot serials. In the 1920s Chaplin and Keaton built a comedy in which the body works like a machine. The success of The Jazz Singer in 1927 sped up the move to sound; silent film ended at its most mature.
+h1.tr: Sessiz sinema nasıl anlatır?
+h1.fr: Comment le muet raconte-t-il ?
+h1.en: How does silent film tell a story?
+t1.tr: Söz olmadığı için anlam yüze, jeste ve kurguya yüklenir. Yakın plan duyguyu, ara yazı (Fransızca: intertitre) konuşmayı verir. Paralel kurgu iki ayrı yerdeki olayı dönüşümlü göstererek gerilim kurar. Filmin bir bölümü çoğu zaman tek renge boyanırdı: mavi gece, sarı lamba ışığı demekti.
+t1.fr: Sans parole, le sens repose sur le visage, le geste et le montage. Le gros plan donne l'émotion, l'intertitre la parole. Le montage parallèle alterne deux lieux pour créer le suspense. Des passages entiers étaient souvent teintés d'une couleur : bleu pour la nuit, jaune pour la lampe.
+t1.en: Without speech, meaning rests on the face, the gesture and the cut. The close-up gives emotion, the intertitle gives speech. Parallel editing alternates two places to build suspense. Whole passages were often tinted one colour: blue for night, yellow for lamplight.
+w1: intolerance
+h2.tr: Fransız izlenimci sineması
+h2.fr: L'impressionnisme français au cinéma
+h2.en: French Impressionist cinema
+t2.tr: 1920'lerde Gance, Dulac ve Kirsanoff kamerayı karakterin zihnine soktu: bulanık görüntü, üst üste bindirme ve çok hızlı kurguyla sarhoşluk, anı ya da panik gösterildi. Gance, Napoléon'un finalini yan yana üç perdeye yansıttı (Polyvision). Eleştirmenler sinemaya özgü bu şiirselliğe photogénie diyordu.
+t2.fr: Dans les années 1920, Gance, Dulac et Kirsanoff font entrer la caméra dans l'esprit du personnage : flou, surimpression et montage très rapide montrent l'ivresse, le souvenir ou la panique. Gance projette le final de Napoléon sur trois écrans côte à côte (Polyvision). Les critiques appellent photogénie cette poésie propre au cinéma.
+t2.en: In the 1920s Gance, Dulac and Kirsanoff put the camera inside the character's mind: blur, superimposition and very fast cutting showed drunkenness, memory or panic. Gance projected the finale of Napoléon on three screens side by side (Polyvision). Critics called this poetry specific to film photogénie.
+w2: napoleon-1927
+s.tr: Bugün izlediğimiz her filmin temel aletleri sessiz dönemde bulundu: kurgu, yakın plan, trük, güldürü zamanlaması. Bir filmi sessiz izleyip yine de anlayabiliyorsan, bu dönemin dilini okuyorsun demektir.
+s.fr: Les outils de base de tout film d'aujourd'hui datent du muet : montage, gros plan, trucage, rythme comique. Si tu comprends un film sans le son, tu lis encore la langue de cette époque.
+s.en: The basic tools of every film we watch today were found in the silent era: editing, the close-up, trick effects, comic timing. If you can follow a film with the sound off, you are reading the language of this period.
+
+@ck-germexp|germexp|1920–1927|w:the-cabinet-of-dr-caligari|europe|the-cabinet-of-dr-caligari,nosferatu,the-last-laugh,metropolis--film,the-golem-how-he-came-into-the-world
+i.tr: I. Dünya Savaşı'ndan yenik çıkan Almanya'da sinema korkuyu dekora çizdi: eğri duvarlar, boyanmış gölgeler, sivri açılar. Dış dünya, karakterin ruh hâlinin resmine dönüştü.
+i.fr: Dans l'Allemagne vaincue de l'après-guerre, le cinéma dessine la peur dans le décor : murs tordus, ombres peintes, angles aigus. Le monde extérieur devient l'image d'un état d'âme.
+i.en: In defeated post-war Germany, cinema drew fear into the set: crooked walls, painted shadows, sharp angles. The outside world became a picture of a state of mind.
+d.tr: Caligari'nin dekorlarını Der Sturm çevresinden ressamlar bez üzerine boyadı; akım adını ve biçimini Dışavurumcu resimden aldı. Berlin yakınındaki UFA stüdyoları kısa sürede Avrupa'nın en güçlü film merkezi oldu. 1920'lerin ortasında dikkat sokağa ve gündelik hayata kaydı. 1933'te Naziler iktidara gelince Lang dahil pek çok sinemacı ülkeden ayrıldı ve bu ışık anlayışını Hollywood'a taşıdı.
+d.fr: Les décors de Caligari sont peints sur toile par des artistes proches de Der Sturm ; le courant prend son nom et ses formes à la peinture expressionniste. Près de Berlin, les studios de la UFA deviennent vite le centre le plus puissant d'Europe. Au milieu des années 1920, l'attention se porte vers la rue et la vie ordinaire. En 1933, l'arrivée des nazis pousse de nombreux cinéastes, dont Lang, à l'exil ; ils emportent cette lumière à Hollywood.
+d.en: The sets of Caligari were painted on canvas by artists close to Der Sturm; the movement took its name and forms from Expressionist painting. The UFA studios near Berlin soon became Europe's strongest film centre. In the mid-1920s attention shifted to the street and ordinary life. When the Nazis took power in 1933 many filmmakers, Lang among them, left the country and carried this way of lighting to Hollywood.
+h1.tr: Gölge bir karakterdir
+h1.fr: L'ombre est un personnage
+h1.en: Shadow is a character
+t1.tr: Sert yan ışık, yüzün yarısını karanlıkta bırakır; tehlike çoğu zaman önce gölgesiyle gelir. Nosferatu'nun merdivende yükselen gölgesi bunun simgesidir. Aydınlık ile karanlık arasındaki bu sert karşıtlığa Fransızcada clair-obscur denir.
+t1.fr: Une lumière latérale dure laisse la moitié du visage dans le noir ; le danger arrive souvent par son ombre. Celle de Nosferatu montant l'escalier en est l'emblème. Ce fort contraste de lumière et d'ombre s'appelle le clair-obscur.
+t1.en: Hard side light leaves half the face in darkness, and danger often arrives as a shadow first. Nosferatu's shadow climbing the stairs is the emblem of this. French calls this strong contrast of light and dark clair-obscur.
+w1: nosferatu
+h2.tr: Zincirlerinden kurtulan kamera
+h2.fr: La caméra déchaînée
+h2.en: The unchained camera
+t2.tr: Son Kahkaha'da görüntü yönetmeni Karl Freund kamerayı göğsüne bağladı, bisiklete bindirdi, asansörle indirdi. Almanlar buna entfesselte Kamera, yani zincirsiz kamera dedi. Film neredeyse hiç ara yazı kullanmadan bütün hikâyeyi hareketle anlatır.
+t2.fr: Dans Le Dernier des hommes, le chef opérateur Karl Freund attache la caméra à sa poitrine, la met sur une bicyclette, la fait descendre en ascenseur. Les Allemands parlent d'entfesselte Kamera, la caméra déchaînée. Le film raconte presque tout par le mouvement, quasiment sans intertitres.
+t2.en: In The Last Laugh cinematographer Karl Freund strapped the camera to his chest, put it on a bicycle and rode it down in a lift. Germans called this the entfesselte Kamera, the unchained camera. The film tells nearly everything through movement, with almost no intertitles.
+w2: the-last-laugh
+s.tr: Alman Dışavurumculuğu iki miras bıraktı: ruh hâlini dekorla ve gölgeyle göstermek, bir de kamerayı özgürce hareket ettirmek. Korku sineması ilkini, kara film ikisini birden sürdürdü.
+s.fr: L'expressionnisme allemand laisse deux héritages : montrer un état d'âme par le décor et l'ombre, et libérer la caméra. Le cinéma d'horreur reprend le premier, le film noir les deux.
+s.en: German Expressionism left two legacies: showing a state of mind through sets and shadow, and moving the camera freely. Horror took up the first, film noir took both.
+
+@ck-sov|sovmontage|1925–1930|w:battleship-potemkin|europe|battleship-potemkin,man-with-a-movie-camera,mother,earth,strike
+i.tr: 1917 Devrimi'nden sonra genç Sovyet yönetmenler tek bir soruya odaklandı: iki plan yan yana gelince ne olur? Yanıtları, sinemada anlamın planın içinde değil, planların arasında doğduğuydu.
+i.fr: Après la révolution de 1917, de jeunes cinéastes soviétiques se posent une seule question : que se passe-t-il quand deux plans se touchent ? Leur réponse : au cinéma, le sens naît moins dans le plan qu'entre les plans.
+i.en: After the 1917 Revolution young Soviet directors focused on one question: what happens when two shots meet? Their answer was that in film, meaning is born between shots rather than inside them.
+d.tr: Film stoku kıttı; Kuleşov'un Moskova'daki atölyesinde öğrenciler eldeki filmleri kesip yeniden birleştirerek kurguyu öğrendi. Griffith'in Hoşgörüsüzlük'ü de dikkatle incelendi. Devlet sinemayı eğitim ve propaganda aracı olarak destekledi. 1930'larda sesin gelişi ve resmî Toplumcu Gerçekçilik öğretisi bu deneyleri "biçimcilik" diye suçlayarak durdurdu.
+d.fr: La pellicule manque ; dans l'atelier de Koulechov à Moscou, les élèves apprennent le montage en recoupant des films existants, dont Intolérance de Griffith. L'État soutient le cinéma comme outil d'éducation et de propagande. Dans les années 1930, l'arrivée du son et la doctrine du réalisme socialiste mettent fin à ces recherches, accusées de « formalisme ».
+d.en: Film stock was scarce; in Kuleshov's Moscow workshop students learned editing by re-cutting existing films, Griffith's Intolerance among them. The state backed cinema as a tool of education and propaganda. In the 1930s the arrival of sound and the official doctrine of Socialist Realism ended these experiments, which were accused of "formalism".
+h1.tr: Çarpışma mı, tuğla mı?
+h1.fr: Choc ou briques ?
+h1.en: Collision or bricks?
+t1.tr: Pudovkin için planlar bir duvarın tuğlalarıdır: üst üste konur ve hikâyeyi kurar. Eisenstein için planlar çarpışır: A ile B karşılaşınca ikisinde de olmayan üçüncü bir fikir doğar. Grev'de işçilerin kurşunlanması ile mezbahada kesilen bir boğanın yan yana gelmesi bunun en sert örneğidir.
+t1.fr: Pour Poudovkine, les plans sont les briques d'un mur : on les pose l'un sur l'autre pour bâtir le récit. Pour Eisenstein, ils se heurtent : de la rencontre de A et B naît une troisième idée absente des deux. Dans La Grève, les ouvriers fusillés montés avec un taureau qu'on abat en sont l'exemple le plus brutal.
+t1.en: For Pudovkin shots are the bricks of a wall, laid one on another to build the story. For Eisenstein they collide: when A meets B a third idea appears that is in neither. The harshest example is in Strike, where workers being shot are intercut with a bull being slaughtered.
+w1: strike
+h2.tr: Sinema-göz
+h2.fr: Le ciné-œil
+h2.en: The Kino-Eye
+t2.tr: Vertov oyuncuyu, senaryoyu ve dekoru reddetti: kamera insan gözünden daha iyi görür, hayatı habersiz yakalamalıdır. Bu fikre Kino-Glaz (sinema-göz) adını verdi. Kameralı Adam, bir kenti anlatırken filmin nasıl çekilip kesildiğini de gösterir.
+t2.fr: Vertov refuse l'acteur, le scénario et le décor : la caméra voit mieux que l'œil humain et doit saisir la vie à l'improviste. Il appelle cette idée Kino-Glaz, le ciné-œil. L'Homme à la caméra raconte une ville tout en montrant comment le film est tourné et monté.
+t2.en: Vertov rejected actors, scripts and sets: the camera sees better than the human eye and should catch life unawares. He called this idea Kino-Glaz, the Kino-Eye. Man with a Movie Camera portrays a city while showing how the film itself is shot and cut.
+w2: man-with-a-movie-camera
+s.tr: Sovyet montajı üç ders bıraktı: planların sırası anlamı değiştirir, ritim bir duygudur ve kurgu düşünce üretebilir. Reklam filmi, müzik videosu ve siyasi video hâlâ bu dersleri kullanır.
+s.fr: Le montage soviétique laisse trois leçons : l'ordre des plans change le sens, le rythme est une émotion, le montage peut produire une pensée. Publicité, clip et vidéo politique s'en servent toujours.
+s.en: Soviet montage left three lessons: the order of shots changes meaning, rhythm is an emotion, and editing can produce a thought. Adverts, music videos and political clips still use them.
+
+@ck-poetic|poetic|1934–1945|w:port-of-shadows|europe|l-atalante,the-grand-illusion,port-of-shadows,the-rules-of-the-game,children-of-paradise
+i.tr: 1930'ların Fransa'sında sisli rıhtımlar, ucuz oteller ve kenar mahalleler şiire dönüştü. Kahramanlar işçi, asker kaçağı ya da küçük suçlulardır; aşk onları kısa süreliğine kurtarır, kader geri alır.
+i.fr: Dans la France des années 1930, quais brumeux, hôtels bon marché et faubourgs deviennent poésie. Les héros sont des ouvriers, des déserteurs, de petits truands ; l'amour les sauve un instant, le destin les reprend.
+i.en: In 1930s France, foggy docks, cheap hotels and outskirts turned into poetry. The heroes are workers, deserters or small-time crooks; love saves them for a moment, then fate takes them back.
+d.tr: Bu bir manifesto grubu değil, birkaç yönetmen ve senaristin paylaştığı bir havaydı. Carné'nin filmlerinde diyalogları şair Jacques Prévert yazdı, sokakları Alexandre Trauner stüdyoda kurdu. Halk Cephesi'nin umudu ve yaklaşan savaşın karamsarlığı filmlerde yan yana durur. Cennetin Çocukları işgal altında çekildi; Trauner ve besteci Kosma Yahudi oldukları için gizlice çalıştı.
+d.fr: Ce n'est pas un groupe à manifeste mais un climat partagé par quelques cinéastes et scénaristes. Chez Carné, le poète Jacques Prévert écrit les dialogues et Alexandre Trauner bâtit les rues en studio. L'espoir du Front populaire et la noirceur de la guerre qui vient s'y côtoient. Les Enfants du paradis est tourné sous l'Occupation ; Trauner et le compositeur Kosma, juifs, y travaillent clandestinement.
+d.en: This was not a group with a manifesto but a mood shared by a few directors and writers. In Carné's films the poet Jacques Prévert wrote the dialogue and Alexandre Trauner built the streets in the studio. The hope of the Popular Front and the gloom of the coming war stand side by side. Children of Paradise was shot under the Occupation; Trauner and the composer Kosma, both Jewish, worked in hiding.
+h1.tr: Stüdyoda kurulan sis
+h1.fr: Un brouillard de studio
+h1.en: Fog made in the studio
+t1.tr: "Gerçekçi" sözüne rağmen sokakların çoğu dekordur. Islak kaldırım, sis ve tek bir sokak lambası bilerek düzenlenir; mekân karakterin yalnızlığını anlatır. Ressam Trauner'in Hôtel du Nord için kurduğu kanal bu yüzden gerçeğinden daha ünlüdür.
+t1.fr: Malgré le mot « réalisme », la plupart des rues sont des décors. Pavé mouillé, brume et réverbère unique sont composés pour dire la solitude du personnage. Le canal bâti par Trauner pour Hôtel du Nord est ainsi plus célèbre que le vrai.
+t1.en: Despite the word "realism", most of the streets are sets. Wet cobbles, fog and a single street lamp are arranged to express the character's loneliness. That is why the canal Trauner built for Hôtel du Nord is more famous than the real one.
+w1: hotel-du-nord
+h2.tr: Renoir ve alan derinliği
+h2.fr: Renoir et la profondeur de champ
+h2.en: Renoir and deep staging
+t2.tr: Renoir tek bir planda ön tarafta bir konuşma, arkada bir kovalamaca gösterebilir; kamera kesmek yerine gezer. Seyirci nereye bakacağını kendi seçer. Eleştirmen Bazin bu tutumu montajın karşısına koydu: gerçeklik parçalanmadan gösterilmelidir.
+t2.fr: Renoir peut montrer dans un même plan une conversation devant et une poursuite derrière ; la caméra se promène au lieu de couper. Le spectateur choisit où regarder. Le critique Bazin oppose cette démarche au montage : le réel ne doit pas être morcelé.
+t2.en: Renoir can show a conversation in front and a chase behind in one shot; the camera wanders instead of cutting. Viewers choose where to look. The critic Bazin set this against montage: reality should be shown without being chopped up.
+w2: the-rules-of-the-game
+s.tr: Şiirsel Gerçekçilik sıradan insanın kaderini gözle görülür bir havaya çevirdi. Kara film sisini ve karamsarlığını, İtalyan Yeni Gerçekçiliği sıradan insana bakışını, Yeni Dalga ise Renoir'ın özgür kamerasını aldı.
+s.fr: Le réalisme poétique fait du destin des gens ordinaires une atmosphère visible. Le film noir lui prend sa brume et son pessimisme, le néoréalisme italien son regard sur les humbles, la Nouvelle Vague la caméra libre de Renoir.
+s.en: Poetic realism turned the fate of ordinary people into a visible atmosphere. Film noir took its fog and pessimism, Italian neorealism its eye for ordinary people, and the New Wave Renoir's free camera.
+
+@ck-classic|classic|1930–1960|w:casablanca|namerica|casablanca,the-wizard-of-oz,citizen-kane,vertigo,modern-times
+i.tr: Hollywood'da beş büyük stüdyo filmi baştan sona kendi çatısı altında üretiyordu: yazar, oyuncu, terzi, salon. Bu dönemi tek bir üslup değil, bir üretim sistemi ve seyirciye fark ettirilmeyen bir anlatım biçimi tanımlar.
+i.fr: À Hollywood, cinq grands studios fabriquent les films de bout en bout : scénaristes, acteurs, costumiers, salles. Ce qui définit l'époque n'est pas un style unique mais un système de production et une narration qui se fait oublier.
+i.en: In Hollywood five big studios made films from start to finish under one roof: writers, actors, costumes, cinemas. What defines the period is not a single style but a system of production and a way of telling stories that hides itself.
+d.tr: Oyuncular uzun sözleşmelerle stüdyoya bağlıydı, filmler türlere göre planlanıyordu: western, müzikal, güldürü, melodram. 1934'ten itibaren sıkı uygulanan yapım kuralları cinselliği ve suçu ima yoluyla anlatmaya zorladı. 1948'de mahkeme stüdyoların salon tekelini bozdu, 1950'lerde televizyon seyirciyi evde tuttu. Sistem 1960'ta hâlâ ayaktaydı ama çözülüyordu.
+d.fr: Les acteurs sont liés aux studios par de longs contrats et les films se planifient par genres : western, comédie musicale, comédie, mélodrame. Le code de production, appliqué strictement dès 1934, oblige à suggérer le sexe et le crime. En 1948, la justice casse le monopole des studios sur les salles ; dans les années 1950, la télévision garde le public chez lui. En 1960, le système tient encore mais se défait.
+d.en: Actors were tied to studios by long contracts and films were planned by genre: western, musical, comedy, melodrama. The production code, strictly enforced from 1934, forced sex and crime to be told by hints. In 1948 the courts broke the studios' hold on cinemas, and in the 1950s television kept audiences at home. By 1960 the system still stood but was coming apart.
+h1.tr: Görünmez kurgu
+h1.fr: Le montage invisible
+h1.en: Invisible editing
+t1.tr: Amaç, seyircinin kesmeleri fark etmemesidir. Önce mekân bütün olarak gösterilir, sonra yakınlaşılır; bakış yönleri tutar, hareket bir plandan ötekine sürer. Fransızcada iki plan arasındaki bu geçiş uyumuna raccord denir.
+t1.fr: Le but : que le spectateur ne sente pas les coupes. On montre d'abord le lieu en entier, puis on se rapproche ; les regards se répondent, le geste continue d'un plan à l'autre. Cet accord entre deux plans s'appelle le raccord.
+t1.en: The aim is that viewers never notice the cuts. The whole space is shown first, then we move closer; eyelines match and a gesture continues from one shot into the next. In French this fit between two shots is called a raccord.
+w1: it-happened-one-night
+h2.tr: Sistemin içinde imza
+h2.fr: Une signature dans le système
+h2.en: A signature inside the system
+t2.tr: Bazı yönetmenler stüdyo kuralları içinde tanınır bir dil kurdu: Hitchcock'un bakışla kurduğu gerilim, Ford'un Monument Valley'si, Welles'in alçak açıları ve derin odak kullanımı. Fransız eleştirmenler 1950'lerde bu yönetmenlere auteur, yani filmin yazarı dedi.
+t2.fr: Certains cinéastes créent une langue reconnaissable malgré les règles du studio : le suspense par le regard chez Hitchcock, Monument Valley chez Ford, les contre-plongées et la profondeur de champ de Welles. Dans les années 1950, les critiques français les nomment auteurs.
+t2.en: Some directors built a recognisable language within studio rules: Hitchcock's suspense through looking, Ford's Monument Valley, Welles's low angles and deep focus. In the 1950s French critics called them auteurs, the authors of their films.
+w2: citizen-kane
+s.tr: Klasik Hollywood bugün de "normal film" dediğimiz şeyin kalıbını kurdu: net amaçlı kahraman, neden-sonuç, görünmez kurgu. Sonraki akımların çoğu bu kalıba karşı çıkarak tanımlandı.
+s.fr: Hollywood classique a fixé le moule de ce que nous appelons un « film normal » : héros au but clair, causes et effets, montage invisible. La plupart des courants suivants se définissent contre ce moule.
+s.en: Classical Hollywood set the mould for what we still call a "normal film": a hero with a clear goal, cause and effect, invisible editing. Most later movements defined themselves against it.
+
+@ck-noir|noir|1941–1958|w:the-third-man|namerica|the-maltese-falcon,double-indemnity,the-third-man,sunset-boulevard,touch-of-evil
+i.tr: Kara film bir avuç yorgun dedektifin, suça bulaşan sıradan insanın ve kendi çıkarını kollayan kadının dünyasıdır. Kent gecedir, geçmiş peşini bırakmaz ve doğru karar için çoğu zaman geçtir.
+i.fr: Le film noir est le monde de détectives fatigués, de gens ordinaires happés par le crime et de femmes qui jouent leur propre jeu. La ville est nocturne, le passé ne lâche personne et il est souvent trop tard pour bien choisir.
+i.en: Film noir is the world of tired detectives, ordinary people drawn into crime and women playing their own game. The city is at night, the past will not let go, and it is usually too late to choose well.
+d.tr: Yönetmenler "kara film çekiyoruz" demiyordu; adı 1946'da Fransız eleştirmenler koydu. Hikâyeler Hammett, Chandler ve Cain'in sert polisiye romanlarından, ışık anlayışı büyük ölçüde Almanya ve Avusturya'dan kaçan sinemacılardan geldi. Savaş dönüşünün güvensizliği ve toplumda değişen kadın rolleri filmlere tedirginlik olarak sızar. Bitmeyen Gece çoğu zaman klasik dönemin kapanışı sayılır.
+d.fr: Les cinéastes ne disaient pas « je tourne un film noir » : le nom vient de critiques français en 1946. Les histoires sortent des romans durs de Hammett, Chandler et Cain, la lumière en grande partie de cinéastes ayant fui l'Allemagne et l'Autriche. L'insécurité de l'après-guerre et les nouveaux rôles des femmes s'y glissent sous forme d'inquiétude. La Soif du mal passe souvent pour la fin de la période classique.
+d.en: Directors did not say "I am making a film noir": French critics coined the name in 1946. The stories came from the hard-boiled novels of Hammett, Chandler and Cain, the lighting largely from filmmakers who had fled Germany and Austria. Post-war insecurity and changing roles for women seep in as unease. Touch of Evil is often taken as the close of the classic period.
+h1.tr: Jaluzi ışığı
+h1.fr: La lumière des stores
+h1.en: Venetian-blind light
+t1.tr: Tek bir güçlü ışık kaynağı kullanılır, dolgu ışığı kısılır: buna low-key aydınlatma denir. Jaluziden düşen çizgiler yüzü parmaklık gibi böler, ıslak asfalt neonu yansıtır. Karakterin tuzağa düştüğünü söz değil ışık anlatır.
+t1.fr: Une seule source forte, très peu de lumière d'appoint : c'est l'éclairage low-key. Les raies d'un store découpent le visage comme des barreaux, l'asphalte mouillé renvoie les néons. C'est la lumière qui dit que le personnage est pris au piège.
+t1.en: One strong source and very little fill: this is low-key lighting. Lines from a blind cut the face like bars, and wet asphalt mirrors the neon. Light, not dialogue, tells you the character is trapped.
+w1: double-indemnity
+h2.tr: Sonu baştan bilmek
+h2.fr: Connaître la fin d'avance
+h2.en: Knowing the end from the start
+t2.tr: Pek çok kara film sondan başlar ve anlatıcı sesle geriye döner. Sunset Bulvarı'nı havuzda yüzen bir ölü anlatır. "Ne olacak?" sorusunun yerini "Buraya nasıl geldi?" sorusu alır ve kader duygusu buradan doğar. Bu anlatıcı sese Fransızcada voix off denir.
+t2.fr: Beaucoup de films noirs commencent par la fin et reviennent en arrière, guidés par une voix off. Boulevard du crépuscule est raconté par un mort qui flotte dans une piscine. On ne se demande plus « que va-t-il arriver ? » mais « comment en est-il arrivé là ? », d'où le sentiment de fatalité.
+t2.en: Many noirs begin at the end and go back, led by a voice-over (French: voix off). Sunset Boulevard is told by a dead man floating in a pool. The question is no longer "what will happen?" but "how did he get here?", and the sense of fate comes from that.
+w2: sunset-boulevard
+s.tr: Kara filmi türden çok hava belirler: gece, gölge, geri dönüş ve suçluluk. Çin Mahallesi'nden Bıçak Sırtı'na kadar sonraki "neo-noir" filmler aynı havayı renkli olarak yeniden kurdu.
+s.fr: Plus qu'un genre, le film noir est une atmosphère : nuit, ombre, retour en arrière, culpabilité. De Chinatown à Blade Runner, le « néo-noir » l'a recréée en couleur.
+s.en: Noir is less a genre than an atmosphere: night, shadow, flashback and guilt. From Chinatown to Blade Runner, later "neo-noir" rebuilt it in colour.
+
+@ck-neoreal|neoreal|1945–1952|w:bicycle-thieves|europe|bicycle-thieves,rome-open-city,umberto-d,la-terra-trema,paisan
+i.tr: Savaş bittiğinde İtalyan yönetmenler kamerayı yıkık sokaklara çıkardı. İşsizlik, açlık ve emeklilik maaşı film konusu oldu; başrolde çoğu zaman hiç oyunculuk yapmamış insanlar vardı.
+i.fr: À la fin de la guerre, des cinéastes italiens sortent la caméra dans les rues en ruine. Chômage, faim et pension de retraite deviennent des sujets, avec souvent, au premier rôle, des gens qui n'ont jamais joué.
+i.en: When the war ended, Italian directors took the camera into ruined streets. Unemployment, hunger and an old man's pension became film subjects, often with leads who had never acted before.
+d.tr: Faşizm yıllarının parlak salon filmlerine tepki savaş sırasında dergi yazılarında başlamıştı. Roma, Açık Şehir ile üslup dünyaca tanındı; Bisiklet Hırsızları'nı da yazan Cesare Zavattini akımın kuramcısı oldu. Hükûmet, ülkeyi kötü gösterdiği için bu filmlerden rahatsızdı: 1949 yasası yurtdışına çıkışlarını zorlaştırabiliyordu. Ekonomi düzelince seyirci de ilgisini yitirdi.
+d.fr: La réaction contre les comédies mondaines du fascisme commence pendant la guerre, dans les revues. Rome, ville ouverte fait connaître le style dans le monde ; Cesare Zavattini, coscénariste du Voleur de bicyclette, en est le théoricien. Le gouvernement s'irrite de cette image du pays : une loi de 1949 permet de freiner l'exportation. Avec la reprise économique, le public se détourne.
+d.en: Reaction against the glossy society comedies of the Fascist years began in magazines during the war. Rome, Open City made the style known worldwide, and Cesare Zavattini, co-writer of Bicycle Thieves, became its theorist. The government disliked this picture of the country: a 1949 law could hold back exports. As the economy recovered, audiences lost interest too.
+h1.tr: Sokak, gün ışığı, sıradan yüz
+h1.fr: La rue, le jour, un visage ordinaire
+h1.en: Street, daylight, an ordinary face
+t1.tr: Bisiklet Hırsızları'nın babasını gerçek bir fabrika işçisi oynar. Çekimler gerçek mekânlarda yapılır, sesler çoğu zaman sonradan eklenir. Bu yoksulluk bir eksiklik değil, tutumdur: film dünyayı süslemeden göstermek ister. Fransızcada böyle oyunculara acteur non professionnel denir.
+t1.fr: Le père du Voleur de bicyclette est joué par un véritable ouvrier. On tourne en décors réels et le son est souvent ajouté ensuite. Cette pauvreté n'est pas un manque mais un parti pris : montrer le monde sans l'embellir, avec des acteurs non professionnels.
+t1.en: The father in Bicycle Thieves is played by a real factory worker. Shooting is on location and sound is often added later. This poverty is not a lack but a stance: to show the world without dressing it up. French calls such performers acteurs non professionnels.
+w1: bicycle-thieves
+h2.tr: Büyük olay yerine küçük an
+h2.fr: Le petit instant plutôt que l'événement
+h2.en: The small moment instead of the big event
+t2.tr: Umberto D.'de genç hizmetçi sabah kahve öğütür, karıncaları suyla kovar; dakikalarca başka bir şey olmaz. Zavattini'ye göre sinema böyle anlara bakmayı öğrenmelidir. Hikâye çözülmeden biter, çünkü sorun da çözülmemiştir.
+t2.fr: Dans Umberto D., la jeune bonne moud le café et chasse les fourmis à l'eau ; pendant plusieurs minutes, rien d'autre. Pour Zavattini, le cinéma doit apprendre à regarder ces instants. L'histoire finit sans solution, car le problème n'en a pas trouvé non plus.
+t2.en: In Umberto D. the young maid grinds coffee and washes ants off the wall; for minutes nothing else happens. For Zavattini cinema had to learn to look at such moments. The story ends unresolved because the problem is unresolved too.
+w2: umberto-d
+s.tr: Yeni Gerçekçilik yedi yıl kadar sürdü ama ucuz ve dürüst sinemanın dünya modeli oldu. Hindistan'da Satyajit Ray, Brezilya'da Cinema Novo ve İran'da Kiarostami ondan yola çıkarak kendi yolunu kurdu.
+s.fr: Le néoréalisme ne dure qu'environ sept ans mais devient le modèle mondial d'un cinéma pauvre et honnête. Satyajit Ray en Inde, le Cinema Novo au Brésil ou Kiarostami en Iran en partent pour tracer leur voie.
+s.en: Neorealism lasted only about seven years but became the world's model for cheap, honest cinema. Satyajit Ray in India, Cinema Novo in Brazil and Kiarostami in Iran set out from it and found their own ways.
+
+@ck-jap|japgold|1949–1962|w:rashomon|asia|rashomon,seven-samurai,tokyo-story,ugetsu,ikiru
+i.tr: Raşomon 1951'de Venedik'te büyük ödülü alınca Batı, onlarca yıldır üretken olan bir sinemayla tanıştı. Aynı stüdyo sisteminde birbirine hiç benzemeyen ustalar çalışıyordu: Kurosawa hareketi, Ozu durgunluğu, Mizoguchi akışı aradı.
+i.fr: Quand Rashōmon remporte le Lion d'or à Venise en 1951, l'Occident découvre un cinéma actif depuis des décennies. Dans le même système de studios travaillent des maîtres opposés : Kurosawa cherche le mouvement, Ozu l'immobilité, Mizoguchi la fluidité.
+i.en: When Rashomon won the top prize at Venice in 1951, the West met a cinema that had been busy for decades. Very different masters worked in the same studio system: Kurosawa sought movement, Ozu stillness, Mizoguchi flow.
+d.tr: Toho, Shochiku ve Daiei gibi stüdyolar yılda yüzlerce film üretiyordu. Amerikan işgali 1952'ye kadar sürdü; samuray filmleri başta feodal değerleri övdüğü gerekçesiyle kısıtlandı. İki ana tür vardı: geçmişte geçen jidaigeki ve bugünü anlatan gendaigeki. 1960'larda televizyon seyirciyi azalttı ve genç yönetmenler stüdyoya karşı kendi yeni dalgasını başlattı.
+d.fr: Les studios Toho, Shochiku ou Daiei produisent des centaines de films par an. L'occupation américaine dure jusqu'en 1952 ; les films de samouraïs sont d'abord limités, accusés d'exalter les valeurs féodales. Deux grands genres : le jidaigeki, situé dans le passé, et le gendaigeki, contemporain. Dans les années 1960, la télévision réduit le public et de jeunes cinéastes lancent leur propre nouvelle vague contre les studios.
+d.en: Studios such as Toho, Shochiku and Daiei made hundreds of films a year. The American occupation lasted until 1952, and samurai films were at first restricted for praising feudal values. There were two main genres: jidaigeki, set in the past, and gendaigeki, about the present. In the 1960s television shrank audiences and young directors launched their own new wave against the studios.
+h1.tr: Ozu'nun alçak kamerası
+h1.fr: La caméra basse d'Ozu
+h1.en: Ozu's low camera
+t1.tr: Ozu kamerayı yere yakın, neredeyse tatami hizasına koyar ve pek hareket ettirmez. Sahnelerin arasına boş bir koridor, çamaşır ipi ya da vazo girer; bu duraklar seyirciye nefes ve düşünme payı verir. Konu hep benzerdir: bir çocuk evlenir, ana baba yalnız kalır.
+t1.fr: Ozu place la caméra près du sol, presque à hauteur de tatami, et la bouge à peine. Entre les scènes surgissent un couloir vide, du linge, un vase : des pauses pour respirer et penser. Le sujet revient sans cesse : un enfant se marie, les parents restent seuls.
+t1.en: Ozu sets the camera close to the floor, almost at tatami height, and hardly moves it. Between scenes comes an empty corridor, a washing line or a vase: pauses to breathe and think. The subject keeps returning: a child marries, the parents are left alone.
+w1: tokyo-story
+h2.tr: Kurosawa'nın hareketi
+h2.fr: Le mouvement chez Kurosawa
+h2.en: Movement in Kurosawa
+t2.tr: Yedi Samuray'ın son savaşında Kurosawa aynı sahneyi birkaç kamerayla birden çekti ve uzun odaklı objektif kullandı; yağmur ve çamur seyirciye yapışır. Raşomon'da ise aynı suç dört kez, dört ayrı anlatımla görülür. "Raşomon etkisi" bugün çelişen tanıklıklar için kullanılan bir deyimdir.
+t2.fr: Pour la bataille finale des Sept Samouraïs, Kurosawa filme la même scène avec plusieurs caméras et de longues focales ; pluie et boue collent au spectateur. Dans Rashōmon, le même crime est vu quatre fois selon quatre récits. On parle aujourd'hui d'« effet Rashōmon » pour des témoignages contradictoires.
+t2.en: For the final battle of Seven Samurai Kurosawa shot the same scene with several cameras and long lenses; rain and mud stick to the viewer. In Rashomon one crime is seen four times in four accounts. The "Rashomon effect" is now an expression for conflicting testimony.
+w2: seven-samurai
+s.tr: Bu dönem, sinemada birden fazla "klasik dil" olabileceğini gösterdi. Yedi Samuray Hollywood'da western olarak yeniden çekildi; Ozu'nun sabrı Wenders'ten Hou Hsiao-hsien'e pek çok yönetmene yol gösterdi.
+s.fr: Cette période prouve qu'il existe plus d'un « langage classique » au cinéma. Les Sept Samouraïs est refait en western à Hollywood ; la patience d'Ozu guide des cinéastes de Wenders à Hou Hsiao-hsien.
+s.en: This period showed that film can have more than one "classical language". Seven Samurai was remade in Hollywood as a western, and Ozu's patience guided directors from Wenders to Hou Hsiao-hsien.
+
+@ck-nv|nv|1959–1967|w:breathless|europe|breathless,the-400-blows,cleo-from-5-to-7,hiroshima-mon-amour,the-umbrellas-of-cherbourg
+i.tr: Cahiers du cinéma dergisinde film eleştiren gençler 1950'lerin sonunda kamerayı ellerine aldı. Küçük ekiple, Paris sokaklarında, gün ışığında çektiler ve kuralları seyircinin gözü önünde bozdular.
+i.fr: Des jeunes qui critiquaient les films aux Cahiers du cinéma prennent la caméra à la fin des années 1950. Petite équipe, rues de Paris, lumière du jour : ils brisent les règles sous les yeux du spectateur.
+i.en: Young people who reviewed films for Cahiers du cinéma picked up the camera at the end of the 1950s. With small crews, on Paris streets and in daylight, they broke the rules in full view of the audience.
+d.tr: Truffaut 1954'te "kaliteli Fransız sineması"na saldıran ünlü yazısını yayımladı; ona göre film, senaristin değil yönetmenin eseri olmalıydı. 1959'da 400 Darbe Cannes'da ödül alınca yapımcılar genç yönetmenlere para vermeye başladı. Sol Yaka grubu (Varda, Resnais, Demy, Marker) edebiyata ve belgesele daha yakındı ve Cahiers'den değildi. "Nouvelle vague" adını önce L'Express dergisi, dönemin gençliği için kullanmıştı.
+d.fr: En 1954, Truffaut publie son attaque contre « la tradition de la qualité » : le film doit être l'œuvre du réalisateur, non du scénariste. En 1959, Les Quatre Cents Coups est primé à Cannes et les producteurs financent les jeunes. Le groupe Rive gauche (Varda, Resnais, Demy, Marker), plus proche de la littérature et du documentaire, ne vient pas des Cahiers. L'expression « nouvelle vague » avait d'abord désigné la jeunesse dans L'Express.
+d.en: In 1954 Truffaut published his attack on the French "tradition of quality": a film should be the work of the director, not the scriptwriter. When The 400 Blows won a prize at Cannes in 1959, producers began to fund young directors. The Left Bank group (Varda, Resnais, Demy, Marker) was closer to literature and documentary and did not come from Cahiers. The magazine L'Express had first used "nouvelle vague" for the youth of the day.
+h1.tr: Kuralı görünür kılmak
+h1.fr: Rendre la règle visible
+h1.en: Making the rule visible
+t1.tr: Serseri Aşıklar'da Godard planların içinden parçalar kesti; görüntü sıçrar (jump cut, Fransızcası saute). Belmondo kameraya döner ve seyirciyle konuşur: buna regard caméra denir. 400 Darbe ise çocuğun yüzünde donan bir kareyle biter.
+t1.fr: Dans À bout de souffle, Godard coupe à l'intérieur des plans : l'image saute (jump cut ou saute). Belmondo se tourne vers nous et nous parle : c'est le regard caméra. Les Quatre Cents Coups s'achève sur une image arrêtée du visage de l'enfant.
+t1.en: In Breathless Godard cut pieces out of shots, so the image jumps (jump cut, in French saute). Belmondo turns and speaks to us: French calls this regard caméra. The 400 Blows ends on a freeze-frame of the boy's face.
+w1: breathless
+h2.tr: Sol Yaka: zaman ve bellek
+h2.fr: Rive gauche : temps et mémoire
+h2.en: The Left Bank: time and memory
+t2.tr: Varda, Cléo'yu bir doktor sonucu beklerken neredeyse gerçek zamanda izler. Resnais, Hiroşima Sevgilim'de bir kadının anısını haber vermeden bugünün içine keser; senaryoyu yazar Marguerite Duras kaleme aldı. Demy ise gündelik bir ayrılığı baştan sona şarkıyla anlatır.
+t2.fr: Varda suit Cléo, qui attend un résultat médical, presque en temps réel. Dans Hiroshima mon amour, Resnais coupe sans prévenir un souvenir dans le présent ; le scénario est de Marguerite Duras. Demy raconte une séparation ordinaire entièrement en chansons.
+t2.en: Varda follows Cléo, who is waiting for a medical result, in almost real time. In Hiroshima mon amour Resnais cuts a woman's memory into the present without warning; the script is by Marguerite Duras. Demy tells an everyday separation entirely in song.
+w2: cleo-from-5-to-7
+s.tr: Yeni Dalga, film çekmek için stüdyoya gerek olmadığını kanıtladı. Prag'dan Tokyo'ya, Rio'dan New York'a pek çok genç sinema kendine bu yüzden "yeni dalga" dedi.
+s.fr: La Nouvelle Vague a prouvé qu'on pouvait faire un film sans studio. De Prague à Tokyo, de Rio à New York, tant de jeunes cinémas se sont dits « nouvelle vague » pour cela.
+s.en: The New Wave proved you could make a film without a studio. That is why so many young cinemas, from Prague to Tokyo and Rio to New York, called themselves a "new wave".
+
+@ck-eumod|eumod|1954–1979|w:the-seventh-seal|europe|the-seventh-seal,8-1-2,l-avventura,persona,stalker
+i.tr: Bergman, Fellini, Antonioni, Tarkovski, Bresson ve Tati ortak bir grup kurmadı. Onları yan yana getiren şey, olay örgüsünü gevşetip belirsizliğe, sessizliğe ve iç dünyaya yer açmalarıdır.
+i.fr: Bergman, Fellini, Antonioni, Tarkovski, Bresson et Tati n'ont jamais formé de groupe. Ce qui les rapproche : relâcher l'intrigue pour laisser place à l'incertitude, au silence et à la vie intérieure.
+i.en: Bergman, Fellini, Antonioni, Tarkovsky, Bresson and Tati never formed a group. What brings them together is that they loosened the plot to make room for uncertainty, silence and inner life.
+d.tr: 1950'lerde festivaller ve sanat sinemaları büyüdü; yönetmenin adı bir romancınınki gibi afişe yazılır oldu. Macera 1960'ta Cannes'da yuhalandı, birkaç gün sonra aynı festivalde Jüri Ödülü aldı. Filmler devlet desteğiyle ya da ortak yapımlarla çekiliyordu. Tarkovski ise Sovyet sansürüyle uğraştı: Andrey Rublev ülkesinde ancak 1971'de geniş gösterime girdi.
+d.fr: Dans les années 1950, festivals et salles d'art et d'essai se multiplient ; le nom du cinéaste figure sur l'affiche comme celui d'un romancier. En 1960, L'avventura est huée à Cannes puis y reçoit le Prix du jury quelques jours plus tard. Aides publiques et coproductions financent ces films. Tarkovski, lui, affronte la censure soviétique : Andreï Roublev ne sort largement dans son pays qu'en 1971.
+d.en: In the 1950s festivals and art-house cinemas grew, and a director's name went on the poster like a novelist's. In 1960 L'Avventura was booed at Cannes and won the Jury Prize there a few days later. State support and co-productions paid for the films. Tarkovsky struggled with Soviet censorship: Andrei Rublev was widely released at home only in 1971.
+h1.tr: Boşlukta bırakılan hikâye
+h1.fr: Une histoire laissée en suspens
+h1.en: A story left open
+t1.tr: Macera'da bir kadın kaybolur ve film onu aramayı unutur. Cinayeti Gördüm'de suçun gerçekten işlenip işlenmediği belli değildir. Bu filmler soruyu çözmez, seyirciye bırakır. Kamera olay bittikten sonra da boş mekâna bakmayı sürdürür; eleştirmenler buna temps mort, ölü zaman der.
+t1.fr: Dans L'avventura, une femme disparaît et le film oublie de la chercher. Dans Blow-Up, on ne sait pas si le crime a eu lieu. Ces films laissent la question au spectateur. La caméra regarde encore le lieu vide quand l'action est finie : c'est le temps mort.
+t1.en: In L'Avventura a woman disappears and the film forgets to look for her. In Blow-Up we never know whether the crime happened. These films leave the question to the viewer. The camera keeps watching the empty place after the action is over; critics call this temps mort, dead time.
+w1: l-avventura
+h2.tr: Tarkovski: zamanı yontmak
+h2.fr: Tarkovski : sculpter le temps
+h2.en: Tarkovsky: sculpting time
+t2.tr: Tarkovski sinemayı "mühürlenmiş zaman" diye tanımladı ve kitabına bu adı verdi. Uzun planlarda su damlar, ot sallanır, zaman hissedilir hâle gelir. Stalker'da kent sepya tonundadır; Bölge'ye varıldığında görüntü renklenir.
+t2.fr: Tarkovski définit le cinéma comme du « temps scellé », titre de son livre. Dans ses longs plans, l'eau goutte, l'herbe bouge, le temps devient sensible. Dans Stalker, la ville est sépia ; l'image passe à la couleur à l'arrivée dans la Zone.
+t2.en: Tarkovsky described cinema as "imprinted time", and called his book Sculpting in Time. In his long takes water drips, grass sways and time can be felt. In Stalker the town is sepia, and the picture turns to colour on arrival in the Zone.
+w2: stalker
+s.tr: Avrupa modernist sineması filmi "ne oldu?" sorusundan "bu nasıl bir his?" sorusuna taşıdı. Bugünün ağır tempolu festival sinemasının, Ceylan'ınki dahil, köklerinden biri buradadır.
+s.fr: Le cinéma moderniste européen fait passer le film de « que s'est-il passé ? » à « qu'éprouve-t-on ? ». Le cinéma lent des festivals d'aujourd'hui, celui de Ceylan compris, y a l'une de ses racines.
+s.en: European modernist cinema moved film from "what happened?" to "how does this feel?". Today's slow festival cinema, Ceylan's included, has one of its roots here.
+
+@ck-cenw|cenw|1958–1966|w:daisies|europe|ashes-and-diamonds,knife-in-the-water,closely-watched-trains,daisies
+i.tr: Stalin'in ölümünden sonra gelen yumuşamada Polonya ve Çekoslovakya'nın film okullarından yeni bir kuşak çıktı. Büyük kahramanlık yerine kararsızlığı, alayı ve gündelik utancı anlattılar.
+i.fr: Avec le dégel qui suit la mort de Staline, une nouvelle génération sort des écoles de cinéma polonaise et tchécoslovaque. À l'héroïsme officiel, elle préfère l'hésitation, l'ironie et la gêne du quotidien.
+i.en: In the thaw after Stalin's death, a new generation came out of the film schools of Poland and Czechoslovakia. Instead of official heroism they showed doubt, irony and everyday embarrassment.
+d.tr: Polonya Film Okulu 1950'lerin ortasında, Łódź'da yetişen yönetmenlerle savaşın yarasına döndü. Çekoslovakya'da FAMU mezunları 1960'larda devlet stüdyosunun parasıyla şaşırtıcı ölçüde özgür filmler çekti; ikisi yabancı film Oscar'ı kazandı. Ağustos 1968'de Varşova Paktı orduları Prag'a girdi. Bazı filmler rafa kaldırıldı, Forman ABD'ye gitti, Chytilová yıllarca film çekemedi.
+d.fr: L'École polonaise revient au milieu des années 1950 sur les blessures de la guerre, avec des cinéastes formés à Łódź. En Tchécoslovaquie, les diplômés de la FAMU tournent dans les années 1960, avec l'argent des studios d'État, des films étonnamment libres ; deux obtiennent l'Oscar du film étranger. En août 1968, les armées du pacte de Varsovie entrent à Prague : des films sont interdits, Forman part aux États-Unis, Chytilová ne peut plus tourner pendant des années.
+d.en: In the mid-1950s the Polish Film School, with directors trained in Łódź, went back to the wounds of the war. In 1960s Czechoslovakia graduates of FAMU made surprisingly free films with state-studio money; two won the foreign-film Oscar. In August 1968 Warsaw Pact armies entered Prague. Some films were shelved, Forman left for the US, and Chytilová could not make films for years.
+h1.tr: Sansüre karşı alay
+h1.fr: L'ironie contre la censure
+h1.en: Irony against censorship
+t1.tr: Doğrudan eleştiri yasak olduğunda mizah iş görür. Sıkı Denetlenen Trenler işgal altındaki bir istasyonda geçer ama asıl derdi genç memurun ilk aşkıdır. Papatyalar'da iki genç kız sofraları dağıtır; film yiyecek israfı gerekçesiyle eleştirildi ve kısıtlandı.
+t1.fr: Quand la critique directe est interdite, l'humour fait le travail. Trains étroitement surveillés se passe dans une gare occupée, mais son vrai sujet est le premier amour du jeune employé. Dans Les Petites Marguerites, deux filles saccagent un banquet ; le film est attaqué et restreint pour gaspillage de nourriture.
+t1.en: When direct criticism is banned, humour does the job. Closely Watched Trains is set in an occupied railway station, but its real concern is a young clerk's first love. In Daisies two girls wreck a banquet; the film was attacked and restricted for wasting food.
+w1: closely-watched-trains
+h2.tr: Kahraman olmayan kahraman
+h2.fr: Un héros sans héroïsme
+h2.en: A hero without heroism
+t2.tr: Kül ve Elmas'ın direnişçisi Maciek, emri yerine getirmekle yaşamak arasında kalır. Koyu gözlüğüyle onu oynayan Zbigniew Cybulski "Polonya'nın James Dean'i" diye anıldı. Forman ise Bir Sarışının Aşkları'nda çoğu amatör oyuncularla, belgesel gibi gözlenen utanç dolu sahneler kurdu.
+t2.fr: Maciek, le résistant de Cendres et Diamant, hésite entre obéir et vivre. Zbigniew Cybulski, qui le joue avec ses lunettes noires, est surnommé le « James Dean polonais ». Dans Les Amours d'une blonde, Forman bâtit avec des amateurs des scènes gênantes, observées comme un documentaire.
+t2.en: Maciek, the resistance fighter of Ashes and Diamonds, is torn between obeying and living. Zbigniew Cybulski, who played him in dark glasses, was called "the Polish James Dean". In Loves of a Blonde Forman built awkward scenes, mostly with amateurs, watched like a documentary.
+w2: ashes-and-diamonds
+s.tr: Bu iki ülkenin sineması, baskı altında da hafif, komik ve cesur olunabileceğini gösterdi. Wajda, Polanski ve Forman sonra dünya sinemasında uzun kariyerler kurdu.
+s.fr: Ces deux cinémas montrent qu'on peut rester léger, drôle et courageux sous la contrainte. Wajda, Polanski et Forman feront ensuite de longues carrières internationales.
+s.en: The cinema of these two countries showed that you can stay light, funny and brave under pressure. Wajda, Polanski and Forman went on to long international careers.
+
+@ck-third|third|1963–1973|w:black-god-white-devil|latam|black-god-white-devil,the-battle-of-algiers,black-girl,memories-of-underdevelopment,touki-bouki
+i.tr: Bağımsızlık savaşları ve devrimler çağında Latin Amerika ve Afrika'da sinema bir karşı çıkış biçimi oldu. Yönetmenler hem Hollywood'un eğlencesini hem de Avrupa'nın yönetmen sinemasını yetersiz buluyordu.
+i.fr: À l'âge des indépendances et des révolutions, le cinéma devient en Amérique latine et en Afrique une forme de résistance. Le divertissement hollywoodien comme le cinéma d'auteur européen paraissent insuffisants à ces cinéastes.
+i.en: In the age of independence wars and revolutions, cinema in Latin America and Africa became a form of resistance. Directors found both Hollywood entertainment and European auteur film insufficient.
+d.tr: Arjantinli Solanas ve Getino 1969'da "Üçüncü Sinema" manifestosunu yazdı: birinci sinema Hollywood, ikincisi yönetmen sineması, üçüncüsü ise halkın özgürleşme aracıydı. Küba'da devrimden hemen sonra film enstitüsü ICAIC kuruldu. Senegal'de romancı Ousmane Sembène, okuma bilmeyenlere de ulaşmak için sinemaya geçti. Bu filmler tek bir üslubu değil, tek bir soruyu paylaşır: kimin gözünden bakıyoruz?
+d.fr: En 1969, les Argentins Solanas et Getino écrivent le manifeste « Vers un troisième cinéma » : le premier est Hollywood, le deuxième le cinéma d'auteur, le troisième un outil de libération. À Cuba, l'institut ICAIC est créé juste après la révolution. Au Sénégal, le romancier Ousmane Sembène passe au cinéma pour toucher aussi ceux qui ne lisent pas. Ces films ne partagent pas un style mais une question : par quels yeux regardons-nous ?
+d.en: In 1969 the Argentinians Solanas and Getino wrote the manifesto "Towards a Third Cinema": the first was Hollywood, the second auteur film, the third a tool of liberation. In Cuba the film institute ICAIC was founded right after the revolution. In Senegal the novelist Ousmane Sembène turned to film to reach people who could not read. These films share not one style but one question: through whose eyes are we looking?
+h1.tr: Açlığın estetiği
+h1.fr: L'esthétique de la faim
+h1.en: The aesthetics of hunger
+t1.tr: Brezilyalı Glauber Rocha 1965'te bu adla bir metin yazdı: yoksulluk güzelleştirilmemeli, seyirciyi rahatsız etmelidir. Cinema Novo'nun parolası "elde bir kamera, kafada bir fikir"di. Kuzeydoğunun kurak toprakları sert, patlak bir ışıkta çekilir; gölge arayan göz dinlenemez.
+t1.fr: En 1965, le Brésilien Glauber Rocha signe un texte de ce nom : la pauvreté ne doit pas être embellie, elle doit déranger. Le mot d'ordre du Cinema Novo : « une caméra à la main, une idée en tête ». Les terres arides du Nordeste sont filmées dans une lumière dure et brûlée, où l'œil ne trouve pas de repos.
+t1.en: In 1965 the Brazilian Glauber Rocha wrote a text with this title: poverty must not be made pretty, it must disturb. Cinema Novo's motto was "a camera in the hand and an idea in the head". The dry lands of the north-east are shot in hard, burnt-out light where the eye finds no rest.
+w1: barren-lives
+h2.tr: Belgesel gibi görünen kurmaca
+h2.fr: Une fiction qui ressemble au documentaire
+h2.en: Fiction that looks like documentary
+t2.tr: Cezayir Savaşı grenli siyah-beyaz görüntüsüyle haber filmi sanılır; oysa tek bir karesi bile arşiv görüntüsü değildir. Direnişçilerden birini, gerçek hayatta da FLN yöneticisi olan Saadi Yacef oynar. Film Fransa'da yıllarca gösterilemedi.
+t2.fr: Avec son noir et blanc granuleux, La Bataille d'Alger passe pour des actualités ; pourtant pas une image n'est d'archives. Saadi Yacef, ancien chef du FLN, y joue un résistant. Le film ne put être montré en France pendant des années.
+t2.en: With its grainy black and white, The Battle of Algiers is taken for newsreel, yet not one frame is archive footage. One of the fighters is played by Saadi Yacef, a real FLN leader. The film could not be shown in France for years.
+w2: the-battle-of-algiers
+s.tr: Bu sinema az parayla çok soru sordu: hikâyeyi kim anlatıyor, kim seyrediyor, film ne değiştirebilir? Afrika sinemasının babası sayılan Sembène ve Touki Bouki'nin yaratıcısı Mambéty bugün yeniden keşfediliyor.
+s.fr: Avec peu de moyens, ce cinéma pose de grandes questions : qui raconte, qui regarde, que peut changer un film ? On redécouvre aujourd'hui Sembène, tenu pour le père du cinéma africain, et Mambéty, l'auteur de Touki Bouki.
+s.en: With little money this cinema asked big questions: who tells the story, who watches, what can a film change? Sembène, regarded as the father of African cinema, and Mambéty, who made Touki Bouki, are being rediscovered today.
+
+@ck-newhw|newhw|1967–1980|w:taxi-driver|namerica|bonnie-and-clyde,easy-rider,the-godfather,taxi-driver,annie-hall
+i.tr: Stüdyolar gençleri anlayamaz olunca kapıyı genç yönetmenlere açtı. Vietnam, Watergate ve sokak öfkesi filmlere girdi; kahramanlar kaybeden, saldırgan ya da kararsız insanlardı.
+i.fr: Ne comprenant plus la jeunesse, les studios ouvrent leur porte à de jeunes cinéastes. Le Vietnam, le Watergate et la colère de la rue entrent dans les films ; les héros sont des perdants, violents ou indécis.
+i.en: No longer understanding the young, the studios opened the door to young directors. Vietnam, Watergate and street anger entered the films, and the heroes were losers, violent or undecided.
+d.tr: Yapım kuralları 1968'de yaş sınıflandırmasına dönüşünce şiddet, cinsellik ve küfür serbestleşti. Az parayla çekilen Easy Rider büyük kazanç getirdi ve stüdyoları ikna etti. Coppola, Scorsese gibi pek çoğu film okulundan gelen ilk kuşaktı; Avrupa ve Japon filmlerini ezbere biliyorlardı. Jaws ve Yıldız Savaşları'nın gişe rekorları ile Heaven's Gate'in 1980'deki batışı dengeyi yeniden stüdyolara çevirdi.
+d.fr: En 1968, le code de production laisse place à une classification par âge : violence, sexualité et langage se libèrent. Easy Rider, tourné avec peu, rapporte énormément et convainc les studios. Coppola et Scorsese appartiennent à la première génération des écoles de cinéma, nourrie de films européens et japonais. Les records des Dents de la mer et de La Guerre des étoiles, puis l'échec de La Porte du paradis en 1980, rendent le pouvoir aux studios.
+d.en: In 1968 the production code gave way to age ratings, freeing violence, sex and language. Easy Rider, made cheaply, earned a fortune and convinced the studios. Coppola and Scorsese belonged to the first film-school generation and knew European and Japanese films by heart. The records of Jaws and Star Wars, then the failure of Heaven's Gate in 1980, handed power back to the studios.
+h1.tr: Karşı kahraman
+h1.fr: L'antihéros
+h1.en: The antihero
+t1.tr: Travis Bickle, Michael Corleone, Jake LaMotta: onları anlarız ama onaylayamayız. Film yargıyı seyirciye bırakır ve çoğu zaman rahatsız edici bir belirsizlikle biter. Klasik Hollywood'un temiz mutlu sonu burada şüpheli görünür.
+t1.fr: Travis Bickle, Michael Corleone, Jake LaMotta : on les comprend sans pouvoir les approuver. Le film laisse juger le spectateur et finit souvent dans une ambiguïté dérangeante. L'heureux dénouement de Hollywood classique devient suspect.
+t1.en: Travis Bickle, Michael Corleone, Jake LaMotta: we understand them but cannot approve. The film leaves judgement to us and often ends in uneasy ambiguity. The clean happy ending of classical Hollywood starts to look suspicious.
+w1: raging-bull
+h2.tr: Gerçek sokak, gerçek şarkı
+h2.fr: De vraies rues, de vraies chansons
+h2.en: Real streets, real songs
+t2.tr: Kanlı Sokaklar ve Easy Rider özgün müzik yerine plaktan rock şarkıları kullandı; şarkı sahnenin duygusunu kuran bir yoruma dönüştü. Gordon Willis Baba'yı o kadar karanlık çekti ki meslektaşları ona "karanlıklar prensi" dedi.
+t2.fr: Mean Streets et Easy Rider remplacent la partition originale par des disques de rock : la chanson commente la scène. Gordon Willis éclaire si peu Le Parrain que ses confrères le surnomment « le prince des ténèbres ».
+t2.en: Mean Streets and Easy Rider used rock records instead of an original score, and the song became a comment on the scene. Gordon Willis shot The Godfather so dark that colleagues called him "the prince of darkness".
+w2: mean-streets
+s.tr: Yeni Hollywood, stüdyo parasıyla kişisel film yapılabilen kısa bir aralıktı. Bugün "Amerikan yönetmen sineması" deyince akla gelen örneklerin çoğu bu on üç yılda çekildi.
+s.fr: Le Nouvel Hollywood fut un bref moment où l'argent des studios finançait des films personnels. La plupart des exemples du « cinéma d'auteur américain » datent de ces treize années.
+s.en: New Hollywood was a short window in which studio money paid for personal films. Most of what comes to mind as "American auteur cinema" was made in those thirteen years.
+
+@ck-sin|sinnw|1984–2000|w:raise-the-red-lantern|asia|raise-the-red-lantern,farewell-my-concubine,a-city-of-sadness,chungking-express,in-the-mood-for-love
+i.tr: 1980'lerde Pekin, Taipei ve Hong Kong'da üç ayrı yenilenme neredeyse aynı anda yaşandı. Dil ve tarih ortak, koşullar farklıydı: biri Kültür Devrimi'nin, biri sıkıyönetimin, biri 1997 devrinin gölgesinde film çekti.
+i.fr: Dans les années 1980, trois renouveaux surgissent presque ensemble à Pékin, Taipei et Hong Kong. La langue et l'histoire se croisent, les conditions diffèrent : l'un filme dans l'ombre de la Révolution culturelle, l'autre de la loi martiale, le troisième de la rétrocession de 1997.
+i.en: In the 1980s three renewals came almost at once in Beijing, Taipei and Hong Kong. Language and history overlapped but conditions differed: one filmed in the shadow of the Cultural Revolution, one of martial law, one of the 1997 handover.
+d.tr: Pekin Film Akademisi Kültür Devrimi'nden sonra yeniden açıldı; 1982'de mezun olanlara Beşinci Kuşak dendi. Tayvan'da Hou Hsiao-hsien ve Edward Yang sıradan aileler üzerinden yakın tarihi anlattı; sıkıyönetim 1987'de kalktıktan sonra Hüzün Şehri yasaklı 28 Şubat olayına değinebildi. Hong Kong'da Wong Kar-wai ticari sinemanın hızını melankoliyle birleştirdi. Üçünü bir araya getiren, festivaller oldu.
+d.fr: L'Académie de cinéma de Pékin rouvre après la Révolution culturelle ; les diplômés de 1982 forment la Cinquième génération. À Taïwan, Hou Hsiao-hsien et Edward Yang racontent l'histoire récente à travers des familles ordinaires ; après la fin de la loi martiale en 1987, La Cité des douleurs peut évoquer l'incident du 28 février, longtemps tabou. À Hong Kong, Wong Kar-wai marie la vitesse du cinéma commercial à la mélancolie. Ce sont les festivals qui les réunissent.
+d.en: The Beijing Film Academy reopened after the Cultural Revolution, and those who graduated in 1982 were called the Fifth Generation. In Taiwan Hou Hsiao-hsien and Edward Yang told recent history through ordinary families; after martial law ended in 1987 A City of Sadness could touch on the long-taboo 28 February incident. In Hong Kong Wong Kar-wai joined the speed of commercial film to melancholy. Festivals brought the three together.
+h1.tr: Rengin sözü: Beşinci Kuşak
+h1.fr: La couleur parle : la Cinquième génération
+h1.en: Colour speaks: the Fifth Generation
+t1.tr: Zhang Yimou görüntü yönetmenliğinden gelir; Kızıl Darı'da ve Kırmızı Fenerler'de renk olay kadar önemlidir. Fenerin yanması gücü, sönmesi cezayı gösterir. Konağın simetrik avlusu ise kadınların etrafında kapanan bir kutudur.
+t1.fr: Zhang Yimou vient de la photographie ; dans Le Sorgho rouge et Épouses et concubines, la couleur compte autant que l'action. Une lanterne allumée dit le pouvoir, éteinte la punition. La cour symétrique de la demeure se referme comme une boîte sur les femmes.
+t1.en: Zhang Yimou began as a cinematographer, and in Red Sorghum and Raise the Red Lantern colour matters as much as action. A lit lantern means power, a covered one punishment. The symmetrical courtyard closes round the women like a box.
+w1: red-sorghum
+h2.tr: Tayvan'ın uzaklığı, Hong Kong'un bulanıklığı
+h2.fr: La distance de Taipei, le flou de Hong Kong
+h2.en: Taiwan's distance, Hong Kong's blur
+t2.tr: Hou kamerayı uzağa koyar ve kesmeden bekler; önemli olaylar çoğu zaman kapının arkasında olur. Wong ile görüntü yönetmeni Christopher Doyle ise tam tersine kalabalığın içine girer: düşük kare hızıyla kent akar, yüz neredeyse sabit kalır. İki yol da kaçırılan zamanı anlatır.
+t2.fr: Hou place la caméra loin et attend sans couper ; l'essentiel arrive souvent derrière une porte. Wong et son chef opérateur Christopher Doyle plongent au contraire dans la foule : à cadence réduite, la ville file et le visage reste presque immobile. Les deux voies disent le temps qui échappe.
+t2.en: Hou sets the camera far off and waits without cutting; important things often happen behind a door. Wong and his cinematographer Christopher Doyle do the opposite and dive into the crowd: at a low frame rate the city streams by while a face stays almost still. Both ways speak of time slipping away.
+w2: chungking-express
+s.tr: Üç merkez, üç dil: Çin'de simge ve renk, Tayvan'da sabır ve bellek, Hong Kong'da hız ve özlem. Hepsi "Çin sineması" denince tek bir şey anlaşılmaması gerektiğini gösterir.
+s.fr: Trois centres, trois langues : symbole et couleur en Chine, patience et mémoire à Taïwan, vitesse et nostalgie à Hong Kong. Ils montrent que « cinéma chinois » ne désigne pas une seule chose.
+s.en: Three centres, three languages: symbol and colour in China, patience and memory in Taiwan, speed and longing in Hong Kong. Together they show that "Chinese cinema" is not one single thing.
+
+@ck-iran|irannw|1969–1997|w:taste-of-cherry|middleeast|the-cow,where-is-the-friend-s-house,close-up,taste-of-cherry
+i.tr: İran'da yönetmenler küçük bir olaydan büyük bir soru çıkardı: bir çocuk defteri geri götürür, bir adam kendini gömecek birini arar. Kurmaca ile gerçeğin sınırı çoğu zaman bilerek silinir.
+i.fr: En Iran, des cinéastes tirent d'un petit fait une grande question : un enfant rapporte un cahier, un homme cherche quelqu'un pour l'enterrer. La frontière entre fiction et réalité est souvent effacée exprès.
+i.en: In Iran directors drew big questions from small events: a child returns a notebook, a man looks for someone to bury him. The line between fiction and reality is often wiped out on purpose.
+d.tr: İlk dalga 1969'da İnek ile başladı; Mehrjui köylü Hasan'ın ineğini yitirince ona dönüşmesini anlattı. 1979 Devrimi'nden sonra bir süre üretim durdu, ardından Farabi Vakfı'nın desteği ve sıkı denetimle sinema yeniden kuruldu. Çocuk ve Gençlik Zihinsel Gelişim Enstitüsü (Kanun) Kiarostami gibi isimler için okul oldu. Kirazın Tadı 1997'de Altın Palmiye'yi, Shohei Imamura'nın Yılan Balığı ile paylaştı.
+d.fr: La première vague s'ouvre en 1969 avec La Vache : Mehrjui y montre un paysan qui, ayant perdu sa vache, se prend pour elle. Après la révolution de 1979, la production s'arrête un temps, puis renaît avec le soutien de la fondation Farabi et un contrôle strict. L'institut Kanoun, consacré à l'enfance, sert d'école à Kiarostami et à d'autres. Le Goût de la cerise partage la Palme d'or 1997 avec L'Anguille de Shōhei Imamura.
+d.en: The first wave opened in 1969 with The Cow, in which Mehrjui shows a villager who loses his cow and comes to believe he is the animal. After the 1979 Revolution production stopped for a time, then was rebuilt with support from the Farabi Foundation and strict control. Kanun, an institute for children and young people, served as a school for Kiarostami and others. Taste of Cherry shared the 1997 Palme d'Or with Shohei Imamura's The Eel.
+h1.tr: Film mi, gerçek mi?
+h1.fr: Film ou réalité ?
+h1.en: Film or reality?
+t1.tr: Yakın Plan'da, kendini yönetmen Makhmalbaf olarak tanıtıp bir aileyi kandıran adam ve o aile kendi rollerini oynar; mahkeme görüntüleri gerçektir. Makhmalbaf da Masumiyet Anı'nda, gençken bıçakladığı polisle o günü yeniden kurar. Film, olayın kendisi kadar nasıl hatırlandığını sorar.
+t1.fr: Dans Close-up, l'homme qui s'était fait passer pour le cinéaste Makhmalbaf et la famille trompée jouent leur propre rôle ; les images du procès sont réelles. Dans Un instant d'innocence, Makhmalbaf rejoue le jour où, jeune, il poignarda un policier, avec ce policier. Le film interroge le souvenir autant que le fait.
+t1.en: In Close-Up the man who had posed as the director Makhmalbaf and the family he fooled play themselves; the courtroom footage is real. In A Moment of Innocence Makhmalbaf restages the day he stabbed a policeman in his youth, together with that policeman. The film asks how an event is remembered as much as what happened.
+w1: close-up
+h2.tr: Çocuk kahraman, otomobil ve yol
+h2.fr: Enfant, voiture et route
+h2.en: Child, car and road
+t2.tr: Sansür yetişkinler arasındaki pek çok konuyu zorlaştırınca çocuk kahramanlar öne çıktı; Beyaz Balon'un bütün derdi kayıp bir banknottur. Kiarostami ise konuşmaları otomobilde çeker: iki kişi yan yana oturur, birbirine değil yola bakar. Seyirci boşluğu kendi doldurur.
+t2.fr: La censure rendant délicats bien des sujets adultes, l'enfant devient héros ; tout l'enjeu du Ballon blanc est un billet perdu. Kiarostami filme les conversations en voiture : deux personnes côte à côte regardent la route et non l'autre. Au spectateur de remplir le vide.
+t2.en: With censorship making many adult subjects difficult, children became heroes; the whole of The White Balloon turns on a lost banknote. Kiarostami shoots conversations in cars: two people sit side by side and look at the road, not each other. The viewer fills the gap.
+w2: the-white-balloon
+s.tr: İran sineması kısıtlamayı biçime dönüştürdü: söylenemeyen şey kadrajın dışında kalır ama hissedilir. Panahi ve Farhadi bu geleneği sonraki kuşakta sürdürdü.
+s.fr: Le cinéma iranien transforme la contrainte en forme : ce qu'on ne peut dire reste hors champ, mais se sent. Panahi et Farhadi prolongent cette tradition à la génération suivante.
+s.en: Iranian cinema turned restriction into form: what cannot be said stays outside the frame but is felt. Panahi and Farhadi carried this on in the next generation.
+
+@ck-tr|trcin|1963–2014|w:yol|anatolia|dry-summer,umut,the-girl-with-the-red-scarf,uzak,once-upon-a-time-in-anatolia
+i.tr: Bu küme tek bir akımı değil, yarım yüzyıl içinde üç ayrı dönemi yan yana koyar: 1960–80 arasının toplumsal gerçekçi filmleri, Yeşilçam adı verilen film sektörü ve 1990'ların ortasında başlayan yönetmen sineması.
+i.fr: Ce groupe ne décrit pas un courant mais trois périodes sur un demi-siècle : les films sociaux des années 1960–1980, l'industrie appelée Yeşilçam et le cinéma d'auteur né au milieu des années 1990.
+i.en: This cluster does not describe one movement but sets three periods side by side over half a century: the socially committed films of 1960–80, the film industry known as Yeşilçam, and the auteur cinema that began in the mid-1990s.
+d.tr: 1960'larda ve 70'lerde yılda iki yüzü aşkın film çekiliyordu; televizyon, video ve ekonomik kriz bu üretimi bitirdi. 1961 Anayasası'nın getirdiği özgürlük Erksan, Akad ve Güney'e toprak, göç ve yoksulluk üzerine filmler yapma alanı açtı. Yol, Güney cezaevindeyken onun senaryosu ve talimatlarıyla Şerif Gören tarafından çekildi ve Türkiye'de 1999'a kadar gösterilemedi. 1996'da Eşkıya büyük seyirciyi salonlara geri getirdi, aynı yıllarda küçük bütçeli yönetmen filmleri başladı.
+d.fr: Dans les années 1960 et 1970, on tourne plus de deux cents films par an ; télévision, vidéo et crise économique y mettent fin. La Constitution de 1961 laisse à Erksan, Akad et Güney la place de parler de la terre, de la migration et de la pauvreté. Yol est tourné par Şerif Gören d'après le scénario et les instructions de Güney, alors en prison, et reste interdit en Turquie jusqu'en 1999. En 1996, Eşkıya ramène le grand public en salle, tandis que naissent des films d'auteur à petit budget.
+d.en: In the 1960s and 70s more than two hundred films a year were made; television, video and economic crisis ended that. The freedoms of the 1961 Constitution gave Erksan, Akad and Güney room for films about land, migration and poverty. Yol was shot by Şerif Gören from the script and instructions of Güney, who was in prison, and could not be shown in Turkey until 1999. In 1996 The Bandit brought mass audiences back, while low-budget auteur films began.
+h1.tr: Yeşilçam bir akım değildir
+h1.fr: Yeşilçam n'est pas un courant
+h1.en: Yeşilçam is not a movement
+t1.tr: Yeşilçam, adını Beyoğlu'nda yapımcıların toplandığı sokaktan alan bir sektördür. Hababam Sınıfı'nın güldürüsü, Vesikalı Yarim'in melodramı ve arabesk filmler aynı sistemde üretildi ama aynı üslubu paylaşmaz. Ortak olan üretim biçimidir: az film stoku, hızlı çekim, sonradan yapılan seslendirme.
+t1.fr: Yeşilçam est une industrie, du nom de la rue de Beyoğlu où se regroupaient les producteurs. La comédie Hababam Sınıfı, le mélodrame Vesikalı Yarim et les films d'arabesque sortent du même système sans partager un style. Le point commun est la fabrication : peu de pellicule, tournage rapide, voix postsynchronisées.
+t1.en: Yeşilçam is an industry, named after the street in Beyoğlu where producers gathered. The comedy of Hababam Sınıfı, the melodrama of Vesikalı Yarim and arabesque films came out of the same system but share no style. What they share is a way of working: little film stock, fast shooting, voices dubbed afterwards.
+w1: vesikali-yarim
+h2.tr: Taşra ve sessizlik
+h2.fr: La province et le silence
+h2.en: The provinces and silence
+t2.tr: Yeni Türk Sineması'nda Ceylan, Kaplanoğlu, Demirkubuz ve Zaim az oyuncuyla, çoğu zaman aile ve arkadaşlarla başladı. Uzak'ta köyden gelen Yusuf ile kentli kuzeni aynı evde konuşamaz. Bir Zamanlar Anadolu'da ceset arayan konvoyun gecesi, suçtan çok herkesin sakladığı şeyi anlatır.
+t2.fr: Dans le Nouveau cinéma turc, Ceylan, Kaplanoğlu, Demirkubuz et Zaim débutent avec peu d'acteurs, souvent famille et amis. Dans Uzak, Yusuf, venu du village, et son cousin citadin partagent un appartement sans se parler. La nuit du convoi d'Il était une fois en Anatolie dit moins le crime que ce que chacun cache.
+t2.en: In New Turkish Cinema Ceylan, Kaplanoğlu, Demirkubuz and Zaim started with few actors, often family and friends. In Uzak, Yusuf from the village and his city cousin share a flat but cannot talk. The night of the convoy searching for a body in Once Upon a Time in Anatolia is less about the crime than about what everyone hides.
+w2: uzak
+s.tr: Üç dönemi ayırmanın kolay yolu: toplumsal gerçekçi film köyü ve göçü sorun olarak gösterir, Yeşilçam yıldız ve duyguyla seyirci toplar, Yeni Türk Sineması az sözle yalnızlığı anlatır. Altın Ayı (1964) ve iki Altın Palmiye (1982, 2014) bu yolun durakları oldu.
+s.fr: Pour distinguer les trois périodes : le film social montre le village et la migration comme un problème, Yeşilçam attire par les stars et l'émotion, le Nouveau cinéma turc dit la solitude en peu de mots. Un Ours d'or (1964) et deux Palmes d'or (1982, 2014) jalonnent ce parcours.
+s.en: An easy way to tell the three apart: social films show village and migration as a problem, Yeşilçam draws crowds with stars and feeling, New Turkish Cinema speaks of loneliness in few words. A Golden Bear (1964) and two Palmes d'Or (1982, 2014) mark the way.

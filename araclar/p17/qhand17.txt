@@ -1,0 +1,249 @@
+#clues 2 silent
+c: Doğduğumda filmler bir dakikadan kısaydı ve panayırlarda gösteriliyordu. || À ma naissance, les films duraient moins d'une minute et se montraient dans les foires. || When I was born, films lasted under a minute and were shown at fairs.
+c: Kurguyu, yakın planı ve trük efektini ben buldum. || J'ai inventé le montage, le gros plan et le trucage. || I invented editing, the close-up and the trick effect.
+c: Filmlerimin bazı bölümleri maviye ya da sarıya boyanırdı. || Des passages de mes films étaient teintés en bleu ou en jaune. || Parts of my films were tinted blue or yellow.
+c: Müziğim salonda canlı çalınırdı. || Ma musique était jouée en direct dans la salle. || My music was played live in the cinema.
+c: Konuşmaları ara yazıyla verdim; 1927'den sonra hızla yerimi kaptırdım. || Je donnais les paroles par intertitres ; après 1927, on m'a vite remplacé. || I gave speech through intertitles; after 1927 I was quickly replaced.
+#clues 3 germexp
+c: Yenik bir ülkede, savaşın hemen ardından ortaya çıktım. || Je suis apparu dans un pays vaincu, juste après la guerre. || I appeared in a defeated country right after the war.
+c: Adımı ve biçimlerimi resimden aldım. || J'ai pris mon nom et mes formes à la peinture. || I took my name and forms from painting.
+c: Dekorlarımda duvarlar eğridir, gölgeler bazen fırçayla boyanır. || Dans mes décors, les murs penchent et les ombres sont parfois peintes. || In my sets the walls lean and shadows are sometimes painted.
+c: Yönetmenlerimin ve kameramanlarımın bir bölümü sonra Hollywood'a gitti. || Une partie de mes cinéastes et opérateurs partit ensuite à Hollywood. || Some of my directors and cameramen later went to Hollywood.
+c: Nosferatu ve Dr. Caligari benim çocuklarımdır. || Nosferatu et le docteur Caligari sont mes enfants. || Nosferatu and Dr. Caligari are my children.
+#clues 3 sovmontage
+c: Film stoku o kadar azdı ki öğrencilerim eski filmleri kesip yapıştırarak çalıştı. || La pellicule manquait tant que mes élèves recoupaient de vieux films. || Film stock was so scarce that my students practised by re-cutting old films.
+c: Kahramanım çoğu zaman tek bir kişi değil, kalabalıktır. || Mon héros est souvent la foule, pas un individu. || My hero is often the crowd, not one person.
+c: Bana göre anlam, iki planın arasında doğar. || Pour moi, le sens naît entre deux plans. || For me, meaning is born between two shots.
+c: 1930'larda "biçimci" olmakla suçlandım. || Dans les années 1930, on m'a accusé de « formalisme ». || In the 1930s I was accused of "formalism".
+c: Odessa Merdivenleri'nden yuvarlanan bebek arabasıyla tanınırım. || On me connaît par un landau dévalant l'escalier d'Odessa. || I am known for a pram rolling down the Odessa Steps.
+#clues 4 poetic
+c: Bir manifestom yok; beni bir hava birleştirir. || Je n'ai pas de manifeste ; c'est une atmosphère qui m'unit. || I have no manifesto; a mood holds me together.
+c: Sokaklarımın çoğu aslında stüdyoda kuruldu. || La plupart de mes rues furent bâties en studio. || Most of my streets were in fact built in the studio.
+c: Kahramanlarım asker kaçağı, işçi ya da küçük suçludur. || Mes héros sont déserteurs, ouvriers ou petits truands. || My heroes are deserters, workers or petty crooks.
+c: Diyaloglarımın en ünlülerini şair Jacques Prévert yazdı. || Mes dialogues les plus célèbres sont du poète Jacques Prévert. || My most famous dialogue was written by the poet Jacques Prévert.
+c: Jean Gabin sisli bir rıhtımda benim yüzümdür. || Jean Gabin, sur un quai brumeux, est mon visage. || Jean Gabin on a foggy dock is my face.
+#clues 2 classic
+c: Bir üsluptan çok bir üretim sistemiyim. || Je suis un système de production plus qu'un style. || I am a system of production more than a style.
+c: Oyuncularım yıllarca süren sözleşmelerle bana bağlıydı. || Mes acteurs m'étaient liés par des contrats de plusieurs années. || My actors were tied to me by contracts lasting years.
+c: Kurgumu fark etmemeni isterim. || Je veux que tu ne remarques pas mon montage. || I want you not to notice my editing.
+c: Western, müzikal, güldürü ve melodram türlerine ayrılırım. || Je me divise en westerns, comédies musicales, comédies et mélodrames. || I come in westerns, musicals, comedies and melodramas.
+c: Kazablanka ve Oz Büyücüsü benim dönemimin filmleridir. || Casablanca et Le Magicien d'Oz sont des films de mon époque. || Casablanca and The Wizard of Oz are films of my period.
+#clues 2 noir
+c: Adımı beni çekenler değil, Fransız eleştirmenler koydu. || Mon nom ne vient pas de mes auteurs mais de critiques français. || French critics named me, not the people who made me.
+c: Hikâyelerim ucuz ve sert polisiye romanlardan gelir. || Mes histoires sortent de romans policiers durs et bon marché. || My stories come from cheap, hard-boiled crime novels.
+c: Çoğu zaman sondan başlar ve geriye dönerim. || Je commence souvent par la fin et reviens en arrière. || I often start at the end and go back.
+c: Jaluzi gölgesi, ıslak asfalt ve neon benim malzememdir. || Ombres de stores, asphalte mouillé et néons sont ma matière. || Blind shadows, wet asphalt and neon are my material.
+c: Yorgun dedektif ve femme fatale benim karakterlerimdir. || Le détective las et la femme fatale sont mes personnages. || The tired detective and the femme fatale are my characters.
+#clues 2 neoreal
+c: Savaşın yıktığı sokaklarda doğdum. || Je suis né dans des rues détruites par la guerre. || I was born in streets ruined by war.
+c: Hükûmetim beni sevmedi, ülkeyi kötü gösterdiğimi söyledi. || Mon gouvernement ne m'aimait pas : je donnais une mauvaise image du pays. || My government disliked me for making the country look bad.
+c: Başrolü bir fabrika işçisine verebilirim. || Je peux confier le premier rôle à un ouvrier d'usine. || I can give the lead to a factory worker.
+c: Cesare Zavattini kuramcımdır. || Cesare Zavattini est mon théoricien. || Cesare Zavattini is my theorist.
+c: Çalınan bir bisiklet en ünlü hikâyemdir. || Un vélo volé est mon histoire la plus célèbre. || A stolen bicycle is my best-known story.
+#clues 3 japgold
+c: Dünya beni 1951'de Venedik'te tanıdı ama ben çoktan büyümüştüm. || Le monde m'a découvert à Venise en 1951, mais j'étais déjà adulte. || The world met me at Venice in 1951, but I was already grown up.
+c: Büyük stüdyolarım Toho, Shochiku ve Daiei'ydi. || Mes grands studios étaient Toho, Shochiku et Daiei. || My big studios were Toho, Shochiku and Daiei.
+c: Bir ustam kamerayı tatami hizasına koydu. || L'un de mes maîtres plaçait la caméra à hauteur de tatami. || One of my masters set the camera at tatami height.
+c: Bir başkası aynı suçu dört kez, dört ayrı ağızdan anlattı. || Un autre raconta le même crime quatre fois, par quatre voix. || Another told the same crime four times, in four voices.
+c: Kurosawa, Ozu ve Mizoguchi benim dönemimin yönetmenleridir. || Kurosawa, Ozu et Mizoguchi sont les cinéastes de mon époque. || Kurosawa, Ozu and Mizoguchi are the directors of my period.
+#clues 2 nv
+c: Yönetmenlerimin birçoğu önce eleştirmendi. || Beaucoup de mes cinéastes furent d'abord critiques. || Many of my directors were critics first.
+c: Adımı bir dergi önce gençlik için kullanmıştı. || Un magazine avait d'abord employé mon nom pour la jeunesse. || A magazine first used my name for the young generation.
+c: Stüdyo yerine sokakta, küçük ekiple çekerim. || Je tourne dans la rue, en petite équipe, plutôt qu'en studio. || I shoot in the street with a small crew instead of a studio.
+c: Bir de Sol Yaka'm var: Varda, Resnais, Demy. || J'ai aussi une Rive gauche : Varda, Resnais, Demy. || I also have a Left Bank: Varda, Resnais, Demy.
+c: Serseri Aşıklar ve 400 Darbe ile başladım. || J'ai commencé avec À bout de souffle et Les Quatre Cents Coups. || I began with Breathless and The 400 Blows.
+#clues 4 eumod
+c: Ben bir grup değilim; yönetmenlerim farklı ülkelerde, tek başlarına çalıştı. || Je ne suis pas un groupe : mes cinéastes travaillaient seuls, dans divers pays. || I am not a group; my directors worked alone in different countries.
+c: Sorduğum soruyu çoğu zaman yanıtsız bırakırım. || Je laisse souvent ma question sans réponse. || I often leave my question unanswered.
+c: Olay bittikten sonra boş mekâna bakmayı sürdürürüm. || Je continue à regarder le lieu vide une fois l'action finie. || I keep looking at the empty place after the action is over.
+c: Ölümle satranç oynayan bir şövalyem var. || J'ai un chevalier qui joue aux échecs avec la Mort. || I have a knight who plays chess with Death.
+c: Bergman, Antonioni, Fellini ve Tarkovski beni kurdu. || Bergman, Antonioni, Fellini et Tarkovski m'ont bâti. || Bergman, Antonioni, Fellini and Tarkovsky built me.
+#clues 4 cenw
+c: Bir diktatörün ölümünden sonraki yumuşamada büyüdüm. || J'ai grandi pendant le dégel qui suivit la mort d'un dictateur. || I grew up in the thaw after a dictator's death.
+c: Parayı devlet verdi, ben onunla alay ettim. || L'État payait, et je me moquais de lui. || The state paid, and I made fun of it.
+c: Yönetmenlerim Łódź ve FAMU film okullarından geldi. || Mes cinéastes sortaient des écoles de Łódź et de la FAMU. || My directors came from the film schools of Łódź and FAMU.
+c: 1968'de gelen tanklar en özgür yıllarımı bitirdi. || Les chars de 1968 ont mis fin à mes années les plus libres. || The tanks of 1968 ended my freest years.
+c: Papatyalar ile Kül ve Elmas benim filmlerimdir. || Les Petites Marguerites et Cendres et Diamant sont mes films. || Daisies and Ashes and Diamonds are my films.
+#clues 4 third
+c: İki kıtada, bağımsızlık ve devrim yıllarında büyüdüm. || J'ai grandi sur deux continents, au temps des indépendances et des révolutions. || I grew up on two continents in years of independence and revolution.
+c: Ne Hollywood'u ne de Avrupa'nın yönetmen sinemasını yeterli bulurum. || Ni Hollywood ni le cinéma d'auteur européen ne me suffisent. || Neither Hollywood nor European auteur film is enough for me.
+c: "Açlığın Estetiği" metinlerimden biridir. || « L'esthétique de la faim » est l'un de mes textes. || "The Aesthetics of Hunger" is one of my texts.
+c: Bir romancım, okuma bilmeyenlere ulaşmak için yönetmen oldu. || Un de mes romanciers devint cinéaste pour toucher ceux qui ne lisent pas. || One of my novelists became a director to reach people who could not read.
+c: Glauber Rocha ve Ousmane Sembène benim seslerimdir. || Glauber Rocha et Ousmane Sembène sont mes voix. || Glauber Rocha and Ousmane Sembène are my voices.
+#clues 2 newhw
+c: Stüdyolar gençleri anlayamadığı için bana kapı açıldı. || On m'a ouvert la porte parce que les studios ne comprenaient plus la jeunesse. || The door opened for me because studios no longer understood the young.
+c: Yönetmenlerimin çoğu film okulu mezunudur. || Beaucoup de mes cinéastes sortent d'écoles de cinéma. || Many of my directors were film-school graduates.
+c: Özgün müzik yerine plaktan rock çalmayı severim. || J'aime mieux un disque de rock qu'une partition originale. || I like a rock record better than an original score.
+c: Kahramanlarımı anlarsın ama onaylamazsın. || On comprend mes héros sans les approuver. || You understand my heroes but do not approve of them.
+c: Baba ve Taksi Şoförü benim filmlerimdir. || Le Parrain et Taxi Driver sont mes films. || The Godfather and Taxi Driver are my films.
+#clues 4 sinnw
+c: Üç kentte, neredeyse aynı yıllarda ortaya çıktım. || Je suis apparu dans trois villes, presque les mêmes années. || I appeared in three cities in almost the same years.
+c: Bir kolum Kültür Devrimi'nden sonra yeniden açılan bir okuldan geldi. || Une de mes branches sort d'une école rouverte après la Révolution culturelle. || One of my branches came from a school reopened after the Cultural Revolution.
+c: Bir kolum sıkıyönetim kalkınca yasaklı bir tarihi anlattı. || Une autre a raconté une histoire interdite après la fin de la loi martiale. || Another told a forbidden history once martial law ended.
+c: Bende renk, kapalı bir konakta gücü ve cezayı gösterir. || Chez moi, la couleur dit le pouvoir et la punition dans une demeure close. || In me colour shows power and punishment inside a closed mansion.
+c: Zhang Yimou, Hou Hsiao-hsien ve Wong Kar-wai yönetmenlerimdir. || Zhang Yimou, Hou Hsiao-hsien et Wong Kar-wai sont mes cinéastes. || Zhang Yimou, Hou Hsiao-hsien and Wong Kar-wai are my directors.
+#clues 3 irannw
+c: İlk filmimde bir köylü kendini ineği sanır. || Dans mon premier film, un paysan se prend pour sa vache. || In my first film a villager believes he is his cow.
+c: Çocuklar benim en sık kahramanlarımdır. || Les enfants sont mes héros les plus fréquents. || Children are my most frequent heroes.
+c: Konuşmaları çoğu zaman otomobilde çekerim. || Je filme souvent les conversations en voiture. || I often shoot conversations inside cars.
+c: Gerçek kişilere kendilerini oynatırım. || Je fais jouer à des personnes réelles leur propre rôle. || I have real people play themselves.
+c: Abbas Kiarostami en tanınmış yönetmenimdir. || Abbas Kiarostami est mon cinéaste le plus connu. || Abbas Kiarostami is my best-known director.
+#clues 3 trcin
+c: Tek bir akım değilim; içimde birbirinden çok farklı üç dönem var. || Je ne suis pas un courant : trois périodes très différentes vivent en moi. || I am not a single movement; three very different periods live in me.
+c: Bir dönemim yılda iki yüzü aşkın film üretti. || L'une d'elles produisait plus de deux cents films par an. || One of them made over two hundred films a year.
+c: Bir filmim, yönetmeni cezaevindeyken başka biri tarafından çekildi. || Un de mes films fut tourné par un autre pendant que son auteur était en prison. || One of my films was shot by someone else while its author was in prison.
+c: Bir Altın Ayı ve iki Altın Palmiye kazandım. || J'ai gagné un Ours d'or et deux Palmes d'or. || I have won one Golden Bear and two Palmes d'Or.
+c: Susuz Yaz, Yol ve Kış Uykusu duraklarımdır. || Susuz Yaz, Yol et Winter Sleep sont mes étapes. || Dry Summer, Yol and Winter Sleep are my stops.
+#mcq 3 germexp
+q: Alman sinemacıların "entfesselte Kamera" (zincirsiz kamera) dediği şey nedir? || Que désignaient les cinéastes allemands par « entfesselte Kamera » (caméra déchaînée) ? || What did German filmmakers mean by the "entfesselte Kamera" (unchained camera)?
+o: Kameranın bedene, bisiklete ya da asansöre bağlanıp özgürce hareket etmesi ; Filmin gizlice, oyunculara haber vermeden çekilmesi ; Kameranın uzaktan kumandayla insansız çalıştırılması ; Aynı sahnenin beş ayrı kamerayla birden kaydedilmesi || La caméra portée au corps, à bicyclette ou en ascenseur, libre de ses mouvements ; Le tournage en cachette, sans prévenir les acteurs présents ; La caméra télécommandée qui fonctionne sans opérateur humain ; La même scène enregistrée par cinq caméras en même temps || The camera strapped to a body, bicycle or lift so it could move freely ; Shooting in secret without telling the actors on the set ; A remote-controlled camera working without a human operator ; The same scene recorded by five cameras all at once
+e: Karl Freund bu yöntemi Son Kahkaha'da (1924) geliştirdi; film neredeyse hiç ara yazı kullanmaz. || Karl Freund développe cette méthode dans Le Dernier des hommes (1924), film presque sans intertitres. || Karl Freund developed this on The Last Laugh (1924), a film with almost no intertitles.
+#mcq 4 germexp
+q: Nosferatu'nun (1922) kopyalarının yok edilmesine neden karar verildi? || Pourquoi la justice ordonna-t-elle de détruire les copies de Nosferatu (1922) ? || Why did a court order the prints of Nosferatu (1922) to be destroyed?
+o: Drakula romanından izinsiz uyarlandığı için ; Sansür kurulu fazla korkutucu bulduğu için ; Yapımcı şirket vergi borcunu ödemediği için ; Başrol oyuncusu ücretini alamadığı için || Il adaptait le roman Dracula sans autorisation ; La censure le jugeait beaucoup trop effrayant ; Le producteur n'avait pas payé ses impôts ; L'acteur principal n'avait pas touché son cachet || It adapted the novel Dracula without permission ; The censors found it far too frightening ; The producer had not paid the company's taxes ; The lead actor had never received his wages
+e: Bram Stoker'ın dulu Florence Stoker dava açtı. Bazı kopyalar kurtuldu ve film korku sinemasının temel taşı oldu. || Florence Stoker, veuve de Bram Stoker, porta plainte. Des copies survécurent et le film devint un pilier du cinéma d'horreur. || Florence Stoker, Bram Stoker's widow, sued. Some prints survived and the film became a cornerstone of horror.
+#mcq 3 sovmontage
+q: Pudovkin planları neye benzetir? || À quoi Poudovkine compare-t-il les plans ? || What does Pudovkin compare shots to?
+o: Bir duvarı ören tuğlalara ; Çarpışan iki atoma ; Suda yayılan halkalara ; Bir aynanın kırıklarına || Aux briques d'un mur ; À deux atomes qui se heurtent ; À des ronds dans l'eau ; Aux éclats d'un miroir || Bricks in a wall ; Two colliding atoms ; Ripples spreading in water ; Pieces of a broken mirror
+e: Pudovkin için kurgu hikâyeyi adım adım kurar. Eisenstein ise planların çarpışmasından yeni bir düşünce doğduğunu savundu. || Pour Poudovkine, le montage bâtit le récit pas à pas. Eisenstein, lui, croit au choc dont naît une idée nouvelle. || For Pudovkin editing builds the story step by step. Eisenstein believed in collision, out of which a new idea is born.
+#mcq 4 sovmontage
+q: Grev'in (1925) sonunda Eisenstein, işçilerin kurşunlanmasını hangi görüntüyle yan yana kurguladı? || À la fin de La Grève (1925), avec quelle image Eisenstein monte-t-il le massacre des ouvriers ? || At the end of Strike (1925), what image did Eisenstein intercut with the shooting of the workers?
+o: Mezbahada kesilen bir boğa ; Fırtınada batan bir gemi ; Kesilip devrilen bir orman ; Duvardan düşen bir saat || Un taureau abattu à l'abattoir ; Un navire sombrant dans la tempête ; Une forêt que l'on abat ; Une horloge tombant du mur || A bull slaughtered in an abattoir ; A ship sinking in a storm ; A forest being cut down ; A clock falling from a wall
+e: Hikâyede mezbaha yoktur: benzetme yalnızca kurguyla kurulur. Eisenstein'ın düşünsel kurguya giden yolu burada başlar. || L'abattoir n'existe pas dans le récit : la métaphore naît du seul montage. C'est le début du chemin vers le montage intellectuel. || There is no abattoir in the story: the metaphor exists only through editing. It is the start of his road to intellectual montage.
+#tf 3 sovmontage 0
+q: Dziga Vertov, iyi bir filmin güçlü oyunculuk ve sağlam bir senaryoyla başladığını savunuyordu. || Dziga Vertov soutenait qu'un bon film commence par de grands acteurs et un scénario solide. || Dziga Vertov argued that a good film starts with strong acting and a solid script.
+e: Tam tersi: Vertov oyuncuyu, senaryoyu ve dekoru reddetti. "Sinema-göz" (Kino-Glaz) hayatı habersiz yakalamalıydı. || Au contraire : Vertov refuse acteur, scénario et décor. Le ciné-œil (Kino-Glaz) doit saisir la vie à l'improviste. || The opposite: Vertov rejected actors, scripts and sets. The Kino-Eye (Kino-Glaz) should catch life unawares.
+#mcq 4 silent
+q: Abel Gance, Napoléon'un (1927) finalinde ne yaptı? || Que fit Abel Gance pour le final de Napoléon (1927) ? || What did Abel Gance do for the finale of Napoléon (1927)?
+o: Görüntüyü yan yana üç perdeye yansıttı ; Sahneyi tek bir çocuğun gözünden çekti ; Filmi sondan başa doğru oynattı ; Salona barut kokusu püskürttürdü || Il projeta l'image sur trois écrans côte à côte ; Il filma la scène par les yeux d'un seul enfant ; Il fit défiler le film à l'envers ; Il fit diffuser une odeur de poudre dans la salle || He projected the image on three screens side by side ; He shot the scene through one child's eyes ; He ran the film backwards ; He had the smell of gunpowder sprayed in the hall
+e: Bu sisteme Polyvision dendi. Geniş perdenin yaygınlaşmasından yirmi beş yıl önceydi. || Ce système s'appelle Polyvision, vingt-cinq ans avant la généralisation de l'écran large. || The system was called Polyvision, twenty-five years before widescreen became common.
+#mcq 3 silent,fr-terms
+q: Fransızca "intertitre" sinemada ne demektir? || Que signifie « intertitre » au cinéma ? || What does the French word "intertitre" mean in cinema?
+o: Sessiz filmde planların arasına giren yazı ; Filmin afişinde yer alan ikinci başlık ; Yabancı film için alta yazılan çeviri ; Filmin sonunda akan ekip listesi || Le texte inséré entre les plans d'un film muet ; Le second titre imprimé sur l'affiche ; La traduction placée en bas de l'image ; La liste de l'équipe à la fin du film || The text card between shots in a silent film ; The second title printed on a poster ; The translation at the bottom of the image ; The list of crew at the end of a film
+e: Türkçesi ara yazı. Alttaki çeviriye sous-titre (altyazı), sondaki listeye générique de fin denir. || À ne pas confondre avec le sous-titre, en bas de l'image, ni avec le générique de fin. || Translation at the bottom is a sous-titre, and the list at the end is the générique de fin.
+#tf 3 silent 0
+q: Kuzeyli Nanook (1922), hiçbir sahnesi yeniden canlandırılmadan çekilmiş bir belgeseldir. || Nanouk l'Esquimau (1922) est un documentaire tourné sans aucune scène rejouée. || Nanook of the North (1922) is a documentary with no re-enacted scenes.
+e: Flaherty pek çok sahneyi kamera için kurdu; avlanmada artık tüfek kullanan aileden eski yöntemlere dönmelerini istedi. || Flaherty mit en scène bien des moments et demanda à la famille, qui chassait déjà au fusil, de reprendre les méthodes anciennes. || Flaherty staged many moments and asked the family, who already hunted with rifles, to go back to older methods.
+#tf 2 silent 1
+q: Buster Keaton, General'de (1926) gerçek bir lokomotifi yanan bir köprüden nehre düşürdü. || Dans Le Mécano de la « General » (1926), Buster Keaton fit tomber une vraie locomotive d'un pont en feu. || In The General (1926) Buster Keaton dropped a real locomotive from a burning bridge into a river.
+e: Doğru. Maket değildi; sessiz dönemin en pahalı tek planlarından biri sayılır. || Vrai. Ce n'était pas une maquette ; on y voit l'un des plans les plus coûteux du muet. || True. It was not a model, and it is considered one of the most expensive single shots of the silent era.
+#mcq 3 poetic
+q: Marcel Carné'nin en ünlü filmlerinin diyaloglarını hangi şair yazdı? || Quel poète écrivit les dialogues des films les plus célèbres de Marcel Carné ? || Which poet wrote the dialogue for Marcel Carné's best-known films?
+o: Jacques Prévert ; Paul Éluard ; Louis Aragon ; Robert Desnos
+e: Prévert, Sisli Rıhtım ve Cennetin Çocukları'nın da senaristidir. Dekorları Alexandre Trauner kurdu. || Prévert signe aussi le scénario du Quai des brumes et des Enfants du paradis. Les décors sont d'Alexandre Trauner. || Prévert also wrote Port of Shadows and Children of Paradise. The sets were by Alexandre Trauner.
+#mcq 4 poetic
+q: Cennetin Çocukları (1945) çekilirken dekorcu Trauner ile besteci Kosma neden gizlice çalıştı? || Pourquoi le décorateur Trauner et le compositeur Kosma travaillèrent-ils clandestinement aux Enfants du paradis (1945) ? || Why did designer Trauner and composer Kosma work in hiding on Children of Paradise (1945)?
+o: Yahudi oldukları ve ülke işgal altında olduğu için ; Rakip bir stüdyoyla sözleşmeleri olduğu için ; Sendikanın grev kararını bozdukları için ; Vergi borcu yüzünden arandıkları için || Ils étaient juifs, dans un pays occupé ; Ils étaient sous contrat avec un studio rival ; Ils brisaient une grève décidée par le syndicat ; Ils étaient recherchés pour des dettes fiscales || They were Jewish in an occupied country ; They were under contract to a rival studio ; They were breaking a strike called by the union ; They were wanted over unpaid taxes
+e: Film Nazi işgali altında çekildi, kurtuluştan sonra 1945'te gösterildi. Adları jeneriğe "gizli çalıştı" notuyla girdi. || Tourné sous l'Occupation, le film sort en 1945 après la Libération. Leur travail clandestin est signalé au générique. || Shot under the Occupation, the film opened in 1945 after the Liberation. The credits note that they worked in secret.
+#mcq 3 classic,fr-terms
+q: Fransızcada iki plan arasındaki uyumlu geçişe ne denir? || Comment appelle-t-on l'accord entre deux plans successifs ? || What is the French term for the matching fit between two shots?
+o: raccord ; générique ; cadrage ; doublage
+e: Bakış, hareket ya da eksen raccord'u olabilir. Bu uyum bilerek bozulursa faux raccord denir. || Il peut porter sur le regard, le mouvement ou l'axe. Rompu exprès, il devient un faux raccord. || It may match a look, a movement or an axis. When broken on purpose it becomes a faux raccord.
+#tf 3 classic 0
+q: "Auteur" sözünü Hollywood yönetmenleri için ilk kez stüdyo patronları kullandı. || Ce sont les patrons de studio qui appelèrent les premiers les réalisateurs de Hollywood des « auteurs ». || Studio bosses were the first to call Hollywood directors "auteurs".
+e: Bu bakışı 1950'lerde Cahiers du cinéma eleştirmenleri kurdu: Hitchcock ve Hawks'ı filmlerinin yazarı saydılar. || Cette idée vient des critiques des Cahiers du cinéma, qui voient en Hitchcock et Hawks les auteurs de leurs films. || The idea came from the 1950s critics of Cahiers du cinéma, who saw Hitchcock and Hawks as authors of their films.
+#mcq 3 noir
+q: Kara filmde "low-key" aydınlatma ne demektir? || Que veut dire l'éclairage « low-key » dans le film noir ? || In film noir, what does "low-key" lighting mean?
+o: Tek güçlü ışık ve çok az dolgu ışığıyla derin gölge ; Lambaların yere yakın bir hizaya konması ; Sahnenin yalnız mum ışığıyla çekilmesi ; Bütün yüzlerin eşit ve yumuşak ışıklanması || Une source forte et peu d'appoint, pour des ombres profondes ; Des lampes placées tout près du sol ; Une scène tournée à la seule bougie ; Des visages tous éclairés avec douceur || One strong source and little fill, giving deep shadow ; Lamps placed very close to the floor ; A scene shot by candlelight alone ; Every face lit evenly and softly
+e: Tersi high-key'dir: müzikal ve güldürülerdeki parlak, gölgesiz ışık. || Le contraire est le high-key, lumière vive et sans ombres des comédies musicales. || The opposite is high-key, the bright shadowless light of musicals and comedies.
+#mcq 3 noir
+q: Sunset Bulvarı'nın (1950) anlatıcısını sıra dışı yapan nedir? || Qu'a d'insolite le narrateur de Boulevard du crépuscule (1950) ? || What is unusual about the narrator of Sunset Boulevard (1950)?
+o: Filmin başında ölmüş olması ; Hiç Hollywood'a gitmemiş olması ; Olayları rüyasında görmesi ; Aslında bir çocuk olması || Il est mort dès le début du film ; Il n'est jamais allé à Hollywood ; Il voit les événements en rêve ; C'est en réalité un enfant || He is dead at the start of the film ; He has never been to Hollywood ; He sees the events in a dream ; He is really a child
+e: Senarist Joe Gillis havuzda yüzerken hikâyeyi kendi sesiyle (voix off) anlatmaya başlar. || Le scénariste Joe Gillis flotte dans la piscine et raconte tout en voix off. || Screenwriter Joe Gillis floats in the pool and tells it all in voice-over (voix off).
+#tf 2 noir 0
+q: 1940'larda yönetmenler, çektikleri filmleri "film noir" diye tanıtıyordu. || Dans les années 1940, les cinéastes présentaient leurs œuvres comme des « films noirs ». || In the 1940s directors promoted their pictures as "film noir".
+e: Terim Fransız eleştirmenlerden geldi ve ABD'de ancak çok sonra yaygınlaştı. Dönemin insanı bunlara melodram ya da polisiye derdi. || Le terme vient de critiques français et ne s'impose aux États-Unis que bien plus tard. On parlait alors de mélodrame ou de policier. || The term came from French critics and caught on in the US only much later. At the time people said melodrama or crime film.
+#mcq 4 neoreal
+q: Bisiklet Hırsızları'nın da senaristi olan, akımın kuramcısı kimdir? || Quel scénariste du Voleur de bicyclette fut le théoricien du néoréalisme ? || Which writer of Bicycle Thieves was the theorist of neorealism?
+o: Cesare Zavattini ; Umberto Eco ; Italo Calvino ; Alberto Moravia
+e: Zavattini sinemanın olağanüstü olaya değil, sıradan bir günün ayrıntısına bakmasını istiyordu. || Zavattini voulait que le cinéma regarde le détail d'un jour ordinaire plutôt que l'exceptionnel. || Zavattini wanted cinema to look at the detail of an ordinary day rather than the exceptional event.
+#tf 2 neoreal 1
+q: Bisiklet Hırsızları'nda (1948) babayı oynayan kişi profesyonel oyuncu değil, bir fabrika işçisiydi. || Dans Le Voleur de bicyclette (1948), le père est joué par un ouvrier d'usine et non par un acteur. || In Bicycle Thieves (1948) the father is played by a factory worker, not a professional actor.
+e: Doğru: Lamberto Maggiorani. De Sica ünlü bir yıldızla çekme önerisini geri çevirdi. || Vrai : Lamberto Maggiorani. De Sica avait refusé de tourner avec une grande vedette. || True: Lamberto Maggiorani. De Sica turned down an offer to make it with a famous star.
+#mcq 3 japgold
+q: "Raşomon etkisi" deyimi bugün neyi anlatır? || Que désigne aujourd'hui l'« effet Rashōmon » ? || What does the "Rashomon effect" mean today?
+o: Aynı olayın tanıklar tarafından çelişkili anlatılmasını ; Bir filmin yıllar sonra yeniden sevilmesini ; Yağmurun sahneye dram katmasını ; Kötü adamın sonunda haklı çıkmasını || Des témoins qui racontent le même fait de façon contradictoire ; Un film redevenu populaire des années après ; La pluie qui rend une scène dramatique ; Le méchant qui se révèle avoir raison || Witnesses giving contradictory accounts of the same event ; A film becoming popular again years later ; Rain adding drama to a scene ; The villain turning out to be right
+e: Kurosawa'nın filminde haydut, kadın, ölünün ruhu ve oduncu aynı suçu farklı anlatır; hangisinin doğru olduğu söylenmez. || Dans le film de Kurosawa, quatre voix racontent le même crime ; on ne sait pas laquelle dit vrai. || In Kurosawa's film four voices tell the same crime, and we are never told which is true.
+#mcq 4 japgold
+q: Japon sinemasında "jidaigeki" ne tür filmdir? || Dans le cinéma japonais, qu'est-ce qu'un « jidaigeki » ? || In Japanese cinema, what kind of film is a "jidaigeki"?
+o: Geçmişte, çoğunlukla Edo döneminde geçen film ; Bugünün ailelerini anlatan film ; Dev canavarların kenti yıktığı film ; Yalnızca kadınların oynadığı film || Un film situé dans le passé, souvent à l'époque d'Edo ; Un film sur les familles d'aujourd'hui ; Un film où des monstres géants détruisent la ville ; Un film joué seulement par des femmes || A film set in the past, often the Edo period ; A film about families of today ; A film in which giant monsters wreck a city ; A film acted only by women
+e: Günümüzde geçen filme gendaigeki, dev canavar filmine kaiju denir. || Le film contemporain s'appelle gendaigeki, le film de monstres géants kaijū. || A film set today is a gendaigeki, and a giant-monster film is a kaiju film.
+#mcq 3 nv,fr-terms
+q: Oyuncunun doğrudan seyirciye bakmasına Fransızcada ne denir? || Comment dit-on qu'un acteur regarde directement le spectateur ? || What is the French term for an actor looking straight at the audience?
+o: regard caméra ; plan d'ensemble ; hors-champ ; bande-annonce
+e: Serseri Aşıklar'da Belmondo araba sürerken bize döner. Plan d'ensemble genel plan, bande-annonce ise fragmandır. || Dans À bout de souffle, Belmondo se tourne vers nous en conduisant. || In Breathless Belmondo turns to us while driving. A plan d'ensemble is a long shot and a bande-annonce is a trailer.
+#mcq 4 nv
+q: Hangisi Yeni Dalga'nın "Sol Yaka" (Rive gauche) grubundandır? || Qui appartient au groupe « Rive gauche » de la Nouvelle Vague ? || Who belongs to the New Wave's "Left Bank" (Rive gauche) group?
+o: Agnès Varda ; Jean-Luc Godard ; François Truffaut ; Claude Chabrol
+e: Varda, Resnais, Demy ve Marker edebiyata ve belgesele yakındı. Diğer üçü Cahiers du cinéma eleştirmenliğinden geldi. || Varda, Resnais, Demy et Marker sont proches de la littérature et du documentaire. Les trois autres viennent des Cahiers. || Varda, Resnais, Demy and Marker were close to literature and documentary. The other three came from Cahiers du cinéma.
+#mcq 4 nv
+q: Hiroşima Sevgilim'in (1959) senaryosunu hangi yazar yazdı? || Quelle écrivaine signa le scénario de Hiroshima mon amour (1959) ? || Which writer wrote the script of Hiroshima mon amour (1959)?
+o: Marguerite Duras ; Simone de Beauvoir ; Nathalie Sarraute ; Françoise Sagan
+e: Resnais önce Hiroşima üzerine bir belgesel çekecekti; Duras'la iş, bellek üzerine bir aşk filmine dönüştü. || Resnais devait d'abord tourner un documentaire ; avec Duras, il devint un film d'amour sur la mémoire. || Resnais was first meant to make a documentary; with Duras it became a love film about memory.
+#mcq 4 eumod
+q: Tarkovski'nin sinema üzerine kitabının adı nedir? || Quel est le titre du livre de Tarkovski sur le cinéma ? || What is the title of Tarkovsky's book on cinema?
+o: Mühürlenmiş Zaman ; Sinema-Göz ; Film Biçimi ; Sinema Nedir? || Le Temps scellé ; Le Ciné-œil ; La Forme du film ; Qu'est-ce que le cinéma ? || Sculpting in Time ; Kino-Eye ; Film Form ; What Is Cinema?
+e: Tarkovski için yönetmenin malzemesi zamandır. Film Biçimi Eisenstein'ın, Sinema Nedir? André Bazin'indir. || Pour lui, la matière du cinéaste est le temps. La Forme du film est d'Eisenstein, Qu'est-ce que le cinéma ? d'André Bazin. || For him a director's material is time. Film Form is by Eisenstein and What Is Cinema? by André Bazin.
+#tf 3 eumod 1
+q: Antonioni'nin Macera'sı 1960'ta Cannes'da önce yuhalandı, sonra Jüri Ödülü aldı. || L'avventura d'Antonioni fut huée à Cannes en 1960, puis y reçut le Prix du jury. || Antonioni's L'Avventura was booed at Cannes in 1960 and then won the Jury Prize there.
+e: Doğru. Seyirci, kaybolan kadının bulunmamasına ve uzun duraklara öfkelendi; sinemacılar filmi savunan bir metin imzaladı. || Vrai. Le public s'irrita de la disparition jamais résolue ; des cinéastes signèrent un texte de soutien. || True. The audience was angry that the missing woman is never found; filmmakers signed a statement of support.
+#mcq 4 eumod
+q: Yönetmenin "ölü zaman" (temps mort) kullanması ne demektir? || Que signifie utiliser le « temps mort » au cinéma ? || What does using "dead time" (temps mort) mean in film?
+o: Olay bitince de kesmeyip mekânda kalmak ; Karakterin ölümünü ağır çekimle göstermek ; Filmin ortasında perdeyi karartmak ; Çekime ara verip oyuncuyu dinlendirmek || Rester sur le lieu quand l'action est finie ; Montrer la mort d'un personnage au ralenti ; Éteindre l'écran au milieu du film ; Faire une pause pour reposer les acteurs || Staying in the place after the action has ended ; Showing a character's death in slow motion ; Blacking out the screen in mid-film ; Pausing the shoot so actors can rest
+e: Antonioni bununla tanınır: insanlar kadrajdan çıkar, kamera boş sokağa bakmayı sürdürür. || C'est la marque d'Antonioni : les gens sortent du cadre, la caméra regarde encore la rue vide. || Antonioni is known for it: people leave the frame and the camera goes on watching the empty street.
+#mcq 3 cenw
+q: Forman, Chytilová ve Menzel hangi film okulundan geldi? || De quelle école de cinéma sortent Forman, Chytilová et Menzel ? || Which film school did Forman, Chytilová and Menzel come from?
+o: FAMU (Prag) ; VGIK (Moskova) ; IDHEC (Paris) ; Centro Sperimentale (Roma) || FAMU (Prague) ; VGIK (Moscou) ; IDHEC (Paris) ; Centro Sperimentale (Rome) || FAMU (Prague) ; VGIK (Moscow) ; IDHEC (Paris) ; Centro Sperimentale (Rome)
+e: Polonya'da aynı rolü Łódź Film Okulu üstlendi; Wajda ve Polanski oradan mezundur. || En Pologne, l'école de Łódź joue le même rôle ; Wajda et Polanski en sortent. || In Poland the Łódź Film School played the same role; Wajda and Polanski studied there.
+#mcq 3 cenw
+q: "Polonya'nın James Dean'i" diye anılan, Kül ve Elmas'ın (1958) başrol oyuncusu kimdir? || Qui, surnommé le « James Dean polonais », joue le premier rôle de Cendres et Diamant (1958) ? || Who, called "the Polish James Dean", plays the lead in Ashes and Diamonds (1958)?
+o: Zbigniew Cybulski ; Daniel Olbrychski ; Jerzy Stuhr ; Bogusław Linda
+e: Koyu gözlüğü bir kuşağın simgesi oldu. 1967'de, 39 yaşında bir tren kazasında öldü. || Ses lunettes noires devinrent l'emblème d'une génération. Il meurt en 1967, à 39 ans, dans un accident de train. || His dark glasses became the emblem of a generation. He died in a train accident in 1967, aged 39.
+#mcq 3 third
+q: "Üçüncü Sinema" manifestosuna göre birinci ve ikinci sinema nedir? || Selon le manifeste du « troisième cinéma », que sont le premier et le deuxième ? || In the "Third Cinema" manifesto, what are the first and second cinemas?
+o: Hollywood ve yönetmen (auteur) sineması ; Sessiz ve sesli sinema ; Belgesel ve animasyon ; Siyah-beyaz ve renkli sinema || Hollywood et le cinéma d'auteur ; Le muet et le parlant ; Le documentaire et l'animation ; Le noir et blanc et la couleur || Hollywood and auteur cinema ; Silent and sound film ; Documentary and animation ; Black-and-white and colour film
+e: Metni 1969'da Arjantinli Fernando Solanas ve Octavio Getino yazdı: üçüncü sinema tüketim değil, özgürleşme aracı olmalıydı. || Écrit en 1969 par les Argentins Fernando Solanas et Octavio Getino : le troisième cinéma doit libérer, non faire consommer. || Written in 1969 by the Argentinians Fernando Solanas and Octavio Getino: the third cinema should liberate, not sell.
+#tf 3 third 0
+q: Cezayir Savaşı (1966), gerçek haber görüntüleriyle canlandırma sahnelerini birleştirir. || La Bataille d'Alger (1966) mêle de vraies images d'actualités et des scènes jouées. || The Battle of Algiers (1966) combines real newsreel footage with staged scenes.
+e: Filmde hiç arşiv görüntüsü yoktur; gren, el kamerası ve amatör oyuncularla belgesel izlenimi verilir. || Aucune image d'archives : grain, caméra portée et amateurs donnent l'illusion du documentaire. || There is no archive footage: grain, hand-held camera and non-actors create the documentary look.
+#mcq 4 third
+q: Romancı Ousmane Sembène sinemaya neden geçti? || Pourquoi le romancier Ousmane Sembène passa-t-il au cinéma ? || Why did the novelist Ousmane Sembène turn to film?
+o: Okuma bilmeyen kendi halkına da ulaşmak için ; Romanları Fransa'da yasaklandığı için ; Bir Hollywood stüdyosu davet ettiği için ; Yazma yetisini bir kazada yitirdiği için || Pour toucher aussi son peuple, qui lisait peu ; Parce que ses romans étaient interdits en France ; Parce qu'un studio de Hollywood l'avait invité ; Parce qu'un accident l'empêchait d'écrire || To reach his own people, many of whom could not read ; Because his novels were banned in France ; Because a Hollywood studio had invited him ; Because an accident left him unable to write
+e: Kendini çağdaş bir griot (sözlü hikâye anlatıcısı) gibi görüyordu; sonraki filmlerinde Volofça kullandı. || Il se voyait en griot moderne ; ses films suivants parlent wolof. || He saw himself as a modern griot, an oral storyteller; his later films use Wolof.
+#mcq 3 newhw
+q: Meslektaşlarının "karanlıklar prensi" dediği, Baba'nın görüntü yönetmeni kimdir? || Quel chef opérateur du Parrain ses confrères surnommaient-ils « le prince des ténèbres » ? || Which cinematographer of The Godfather was nicknamed "the prince of darkness"?
+o: Gordon Willis ; Vilmos Zsigmond ; Conrad Hall ; Haskell Wexler
+e: Willis ışığı tepeden verip Brando'nun gözlerini gölgede bıraktı; stüdyo önce filmi fazla karanlık buldu. || Willis éclaire par le haut et laisse les yeux de Brando dans l'ombre ; le studio jugea d'abord l'image trop sombre. || Willis lit from above and left Brando's eyes in shadow; the studio at first thought it too dark.
+#mcq 3 newhw
+q: 1968'de Hollywood'un eski yapım kurallarının yerini ne aldı? || En 1968, qu'est-ce qui remplace l'ancien code de production de Hollywood ? || What replaced Hollywood's old production code in 1968?
+o: Yaşa göre film sınıflandırması ; Tam ve sınırsız serbestlik ; Devletin kurduğu sansür kurulu ; Kiliselerin yazdığı yeni kurallar || Une classification des films par âge ; Une liberté totale et sans limite ; Une commission de censure d'État ; De nouvelles règles écrites par les Églises || A film rating system by age ; Total freedom without limits ; A state censorship board ; New rules written by the churches
+e: MPAA sınıflandırması yetişkinlere yönelik filmleri mümkün kıldı; Yeni Hollywood'un sertliği bununla rahatladı. || La classification de la MPAA rend possibles les films pour adultes et libère le Nouvel Hollywood. || The MPAA ratings made films for adults possible and gave New Hollywood its freedom.
+#tf 3 newhw 1
+q: Easy Rider (1969) özgün müzik yerine döneminin rock şarkılarını kullanan ilk etkili filmlerden biridir. || Easy Rider (1969) est l'un des premiers films marquants à remplacer la partition originale par des chansons rock. || Easy Rider (1969) was one of the first influential films to use rock songs of its day instead of an original score.
+e: Doğru. Steppenwolf, The Byrds ve Hendrix şarkıları kurguda geçici olarak konmuştu; öyle kaldı. || Vrai. Steppenwolf, The Byrds et Hendrix avaient été posés au montage à titre provisoire ; ils sont restés. || True. Songs by Steppenwolf, The Byrds and Hendrix were laid in temporarily during editing, and they stayed.
+#mcq 4 sinnw
+q: "Beşinci Kuşak" adı neye dayanır? || D'où vient le nom « Cinquième génération » ? || Where does the name "Fifth Generation" come from?
+o: Pekin Film Akademisi'nin 1982 mezunlarına ; Akımın beşinci filminin adına ; Beş kurucu yönetmenin sayısına ; Çin bayrağındaki beş yıldıza || Aux diplômés de 1982 de l'Académie de cinéma de Pékin ; Au titre du cinquième film du mouvement ; Au nombre de ses cinq fondateurs ; Aux cinq étoiles du drapeau chinois || From the 1982 graduates of the Beijing Film Academy ; From the title of the movement's fifth film ; From the number of its five founders ; From the five stars on China's flag
+e: Çin sinema tarihi yönetmen kuşaklarına ayrılır. Chen Kaige ve Zhang Yimou beşincinin en tanınmış isimleridir. || L'histoire du cinéma chinois se divise en générations ; Chen Kaige et Zhang Yimou sont les plus connus de la cinquième. || Chinese film history is divided into generations of directors; Chen Kaige and Zhang Yimou are the best known of the fifth.
+#mcq 3 sinnw
+q: Hüzün Şehri (1989) hangi yasaklı olaya değinen ilk filmlerdendir? || Quel événement longtemps tabou La Cité des douleurs (1989) aborde-t-il parmi les premiers ? || Which long-forbidden event was A City of Sadness (1989) among the first films to address?
+o: Tayvan'daki 28 Şubat 1947 olayı ; Pekin'deki Tiananmen olayları ; Hong Kong'un İngiltere'ye devri ; Nanjing Antlaşması'nın imzası || L'incident du 28 février 1947 à Taïwan ; Les événements de Tian'anmen à Pékin ; La cession de Hong Kong aux Britanniques ; La signature du traité de Nankin || The 28 February 1947 incident in Taiwan ; The Tiananmen events in Beijing ; The handover of Hong Kong to Britain ; The signing of the Treaty of Nanking
+e: Kuomintang ordusunun bastırdığı ayaklanma sıkıyönetim boyunca konuşulamadı. Sıkıyönetim 1987'de kalktı; film Venedik'te Altın Aslan aldı. || Ce soulèvement réprimé par l'armée du Kuomintang fut tu durant la loi martiale, levée en 1987. Le film reçut le Lion d'or. || The uprising, crushed by the Kuomintang army, could not be discussed under martial law, lifted in 1987. The film won the Golden Lion.
+#mcq 3 irannw
+q: Yakın Plan'da (1990) sanık Sabzian ne yapmıştı? || Qu'avait fait l'accusé Sabzian dans Close-up (1990) ? || What had the accused, Sabzian, done in Close-Up (1990)?
+o: Kendini ünlü bir yönetmen olarak tanıtmıştı ; Bir filmin negatiflerini çalmıştı ; Kaçak sinema salonu işletmişti ; Bir oyuncuyu kaçırmaya kalkmıştı || Il s'était fait passer pour un cinéaste célèbre ; Il avait volé les négatifs d'un film ; Il tenait une salle de cinéma clandestine ; Il avait tenté d'enlever un acteur || He had posed as a famous director ; He had stolen a film's negatives ; He had run an illegal cinema ; He had tried to kidnap an actor
+e: Yönetmen Makhmalbaf olduğunu söylemişti. Kiarostami gerçek duruşmayı çekti ve olayı kişilerin kendisiyle canlandırdı. || Il se disait Makhmalbaf. Kiarostami filma le vrai procès et fit rejouer l'affaire par les personnes concernées. || He claimed to be Makhmalbaf. Kiarostami filmed the real trial and had the people involved re-enact the affair.
+#tf 4 irannw 0
+q: İran Yeni Dalgası 1979 Devrimi'nden sonra başladı. || La Nouvelle Vague iranienne commence après la révolution de 1979. || The Iranian New Wave began after the 1979 Revolution.
+e: İlk dalga Devrim'den on yıl önce, 1969'da İnek (Mehrjui) ve Kayser (Kimiai) ile başlar; 1980'lerde ikinci bir dalga gelir. || La première vague débute dix ans plus tôt, en 1969, avec La Vache (Mehrjui) et Qeysar (Kimiai) ; une seconde suit dans les années 1980. || The first wave began ten years earlier, in 1969, with The Cow (Mehrjui) and Qeysar (Kimiai); a second followed in the 1980s.
+#mcq 3 trcin
+q: Yol (1982), Yılmaz Güney cezaevindeyken onun talimatlarıyla kim tarafından çekildi? || Qui tourna Yol (1982) selon les instructions de Yılmaz Güney, alors en prison ? || Who shot Yol (1982) following the instructions of Yılmaz Güney, who was in prison?
+o: Şerif Gören ; Zeki Ökten ; Atıf Yılmaz ; Erden Kıral
+e: Güney sonra cezaevinden kaçtı ve filmi İsviçre'de kurguladı. Zeki Ökten de aynı yöntemle Sürü'yü (1978) çekmişti. || Évadé, Güney monta ensuite le film en Suisse. Zeki Ökten avait tourné Le Troupeau (1978) de la même façon. || Güney then escaped and edited the film in Switzerland. Zeki Ökten had shot The Herd (1978) in the same way.
+#tf 2 trcin 0
+q: Yeşilçam, 1950'lerde bir grup yönetmenin manifestoyla kurduğu bir sinema akımıdır. || Yeşilçam est un courant fondé par un manifeste de cinéastes dans les années 1950. || Yeşilçam is a film movement founded by directors with a manifesto in the 1950s.
+e: Yeşilçam bir film sektörüdür; adını Beyoğlu'ndaki bir sokaktan alır. Melodram, güldürü ve arabesk aynı sistemde üretildi ama tek bir üslup oluşturmaz. || C'est une industrie, du nom d'une rue de Beyoğlu. Mélodrame, comédie et arabesque y naissent sans former un style unique. || It is a film industry named after a street in Beyoğlu. Melodrama, comedy and arabesque were made in it without forming one style.
+#mcq 4 trcin
+q: Lütfi Ö. Akad'ın Gelin, Düğün ve Diyet'ten oluşan üçlemesinin konusu nedir? || Quel est le sujet de la trilogie de Lütfi Ö. Akad : Gelin, Düğün et Diyet ? || What is the subject of Lütfi Ö. Akad's trilogy Gelin, Düğün and Diyet?
+o: Köyden İstanbul'a göç ; Kurtuluş Savaşı ; Osmanlı sarayı ; Ege'de balıkçılık || L'exode rural vers Istanbul ; La guerre d'indépendance ; Le palais ottoman ; La pêche en mer Égée || Migration from village to Istanbul ; The War of Independence ; The Ottoman palace ; Fishing on the Aegean
+e: 1973–1974'te çekilen filmler, büyük kente gelen ailelerin para ve iş karşısında nasıl değiştiğini anlatır. || Tournés en 1973–1974, ces films montrent comment l'argent et le travail transforment les familles arrivées en ville. || Made in 1973–74, the films show how money and work change families arriving in the big city.
