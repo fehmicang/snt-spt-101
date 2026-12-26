@@ -1,0 +1,30 @@
+afroam|Afro-Amerikan geleneği|Tradition afro-américaine|African American tradition
+afrobr|Afro-Brezilya geleneği|Tradition afro-brésilienne|Afro-Brazilian tradition
+afrocuban|Afro-Küba geleneği|Tradition afro-cubaine|Afro-Cuban tradition
+andalus|Endülüs Roman geleneği|Tradition gitane d'Andalousie|Andalusian Roma tradition
+bbc|BBC|BBC|BBC
+bronx|Bronx sokak kültürü|Culture de rue du Bronx|Bronx street culture
+calcomp|California Computer Products|California Computer Products|California Computer Products
+commodore|Commodore|Commodore|Commodore
+droneteam|Dron filosu ekibi|Équipe de drones|Drone fleet team
+francetelecom|Fransız posta ve telefon idaresi (PTT)|PTT françaises|French post and telephone service (PTT)
+glico|Ezaki Glico|Ezaki Glico|Ezaki Glico
+hktourism|Hong Kong Turizm Kurumu|Office du tourisme de Hong Kong|Hong Kong Tourism Board
+irish|İrlanda geleneği|Tradition irlandaise|Irish tradition
+luxorhotel|Luxor Oteli|Hôtel Luxor|Luxor Hotel
+lyon|Lyon kenti|Ville de Lyon|City of Lyon
+miners|Güney Afrikalı madenciler|Mineurs sud-africains|South African miners
+mysore|Meysor Sultanlığı|Sultanat de Mysore|Sultanate of Mysore
+ncianon|1950'ler ABD fotoğrafı|Photographie américaine des années 1950|1950s American photograph
+piccadilly|Reklam tabelaları|Enseignes publicitaires|Advertising signs
+porteno|Río de la Plata geleneği|Tradition du Río de la Plata|Río de la Plata tradition
+qfront|QFRONT binası|Immeuble QFRONT|QFRONT building
+rca|RCA|RCA|RCA
+romanfest|Papalık şenlikleri|Fêtes pontificales|Papal festivals
+smpte|SMPTE mühendisleri|Ingénieurs de la SMPTE|SMPTE engineers
+spanishclock|İspanyol ya da Alman saat ustası|Horloger espagnol ou allemand|Spanish or German clockmaker
+tributeteam|New York'lu sanatçı ve mimarlar|Artistes et architectes new-yorkais|New York artists and architects
+usairforce|MIT ve ABD Hava Kuvvetleri|MIT et US Air Force|MIT and the US Air Force
+viennese|Viyana geleneği|Tradition viennoise|Viennese tradition
+whitehouse|Beyaz Saray fotoğrafı|Photographie de la Maison-Blanche|White House photograph
+worldsfair|Westinghouse ve fuar mühendisleri|Westinghouse et les ingénieurs de l'Exposition|Westinghouse and the Fair's engineers
