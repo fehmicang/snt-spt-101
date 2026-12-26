@@ -1,0 +1,39 @@
+luis-barragan|Luis Barragán|1902|
+juan-ogorman|Juan O'Gorman|1905|
+carlos-raul-villanueva|Carlos Raúl Villanueva|1900|
+pedro-ramirez-vazquez|Pedro Ramírez Vázquez|1919|
+vittorio-garatti|Vittorio Garatti|1927|
+clorindo-testa|Clorindo Testa|1923|
+rogelio-salmona|Rogelio Salmona|1929|
+alejandro-aravena|Alejandro Aravena|1967|
+siamak-hariri|Siamak Hariri|1958|
+yahya-merchant|Yahya Merchant|1903|
+louis-kahn|Louis Kahn|1901|
+geoffrey-bawa|Geoffrey Bawa|1919|
+vedat-dalokay|Vedat Dalokay|1927|
+charles-correa|Charles Correa|1930|
+balkrishna-doshi|Balkrishna Doshi|1927|
+anna-heringer|Anna Heringer|1977|f
+giuseppe-pettazzi|Giuseppe Pettazzi|1907|
+hassan-fathy|Hassan Fathy|1900|
+hossein-amanat|Hossein Amanat|1942|
+karl-henrik-nostvik|Karl Henrik Nøstvik|1925|
+rinaldo-olivieri|Rinaldo Olivieri|1931|
+malene-bjorn|Malene Bjørn|1914|f
+michel-pinseau|Michel Pinseau|1924|
+mick-pearce|Mick Pearce|1938|
+tom-wright|Tom Wright|1957|
+francis-kere|Francis Kéré|1965|
+snohetta|Snøhetta||
+thomas-heatherwick|Thomas Heatherwick|1970|
+jean-nouvel|Jean Nouvel|1945|
+vann-molyvann|Vann Molyvann|1926|
+ngo-viet-thu|Ngô Viết Thụ|1926|
+tadao-ando|Tadao Ando|1941|
+cesar-pelli|César Pelli|1926|
+toyo-ito|Toyo Ito|1941|
+c-y-lee|C. Y. Lee|1938|
+herzog-de-meuron|Herzog & de Meuron||
+wang-shu|Wang Shu|1963|
+ryue-nishizawa|Ryue Nishizawa|1966|
+rem-koolhaas|Rem Koolhaas|1944|

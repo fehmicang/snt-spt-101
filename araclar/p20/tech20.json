@@ -1,0 +1,173 @@
+{
+"k-cor": {
+"m": "arch",
+"tr": "bindirme tonoz",
+"fr": "voûte en encorbellement",
+"en": "corbelled vault",
+"xtr": "Taş sıraları tepede birleşene kadar içeri doğru kaydırılır; gerçek kemer yoktur, bu yüzden mekânlar dardır.",
+"xfr": "Les assises avancent l'une sur l'autre jusqu'à se rejoindre ; sans vrai arc, les espaces restent étroits.",
+"xen": "Each course of stone steps inwards until they meet; with no true arch, rooms stay narrow."
+},
+"k-mud": {
+"m": "arch",
+"tr": "toprak mimarisi (kerpiç, sıkıştırılmış toprak)",
+"fr": "architecture de terre (adobe, pisé)",
+"en": "earth building (adobe, rammed earth)",
+"xtr": "Toprak ucuzdur ve ısıyı tutar, ama yağmur aşındırır: düzenli sıva gerekir.",
+"xfr": "La terre est peu coûteuse et garde la fraîcheur, mais la pluie l'use : il faut la recrépir.",
+"xen": "Earth is cheap and holds heat well, but rain wears it down, so it needs regular replastering."
+},
+"k-rock": {
+"m": "arch",
+"tr": "kayaya oyma",
+"fr": "creusement dans la roche",
+"en": "rock-cut building",
+"xtr": "Yapı taş eklenerek değil, kaya çıkarılarak ortaya çıkar.",
+"xfr": "On ne pose pas de pierre : on en retire.",
+"xen": "The building appears not by adding stone but by taking rock away."
+},
+"k-pyr": {
+"m": "arch",
+"tr": "basamaklı ya da eğimli dolu kütle",
+"fr": "masse pleine à degrés ou à pente",
+"en": "solid stepped or sloping mass",
+"xtr": "İçi neredeyse tamamen dolu dev bir kütledir; mekân değil yükseklik ve görünürlük aranır.",
+"xfr": "Une masse presque pleine : on cherche la hauteur et la visibilité plus que l'espace.",
+"xen": "An almost solid mass: height and visibility matter more than inner space."
+},
+"k-dou": {
+"m": "arch",
+"tr": "dougong: geçme ahşap konsol sistemi",
+"fr": "dougong : consoles de bois emboîtées",
+"en": "dougong: interlocking timber brackets",
+"xtr": "Kolon ile çatı arasındaki iç içe geçen konsollar geniş saçağı taşır ve sarsıntıyı emer.",
+"xfr": "Entre poteau et toit, des consoles emboîtées portent le large débord et absorbent les secousses.",
+"xen": "Interlocking brackets between post and roof carry the wide eaves and absorb tremors."
+},
+"k-wood": {
+"m": "arch",
+"tr": "ahşap iskelet",
+"fr": "ossature de bois",
+"en": "timber frame",
+"xtr": "Yükü ahşap direk ve kirişler taşır; duvar yalnızca bölmedir.",
+"xfr": "Poteaux et poutres de bois portent tout ; le mur n'est qu'une cloison.",
+"xen": "Wooden posts and beams carry the load; the wall is only a screen."
+},
+"k-post": {
+"m": "arch",
+"tr": "taş sütun ve lento",
+"fr": "colonnes et linteaux de pierre",
+"en": "stone columns and lintels",
+"xtr": "Yatay taş kirişler sık dizilmiş sütunlara oturur; taş uzun açıklık geçemez.",
+"xfr": "Des linteaux de pierre reposent sur des colonnes serrées, car la pierre ne franchit pas de grandes portées.",
+"xen": "Stone beams rest on closely set columns, because stone cannot span far."
+},
+"k-dry": {
+"m": "arch",
+"tr": "harçsız kesme taş",
+"fr": "pierre taillée sans mortier",
+"en": "mortarless cut stone",
+"xtr": "Taşlar birbirine uyacak biçimde yontulur; harç olmadan ağırlıkla ve sürtünmeyle durur.",
+"xfr": "Les pierres sont taillées pour s'ajuster et tiennent par leur poids et le frottement.",
+"xen": "Stones are shaped to fit and hold by weight and friction alone."
+},
+"k-eiv": {
+"m": "arch",
+"tr": "eyvan",
+"fr": "iwan",
+"en": "iwan",
+"xtr": "Üç yanı kapalı, bir yanı büyük bir kemerle avluya açılan tonozlu mekân.",
+"xfr": "Salle voûtée fermée sur trois côtés, ouverte sur le quatrième par un grand arc.",
+"xen": "A vaulted hall closed on three sides and open on the fourth through a great arch."
+},
+"k-muq": {
+"m": "arch",
+"tr": "mukarnas (petek bezeme)",
+"fr": "muqarnas (alvéoles)",
+"en": "muqarnas (honeycomb vaulting)",
+"xtr": "Küçük niş hücreleri üst üste binerek düz duvardan kubbeye ya da kapı kemerine geçişi süse çevirir.",
+"xfr": "De petites niches superposées transforment en décor le passage du mur à la voûte.",
+"xen": "Tiers of small niches turn the passage from wall to vault into ornament."
+},
+"k-tile": {
+"m": "arch",
+"tr": "çini kaplama",
+"fr": "revêtement de céramique",
+"en": "glazed tile cladding",
+"xtr": "Tuğla gövde, renkli sırlı çinilerle kaplanır; yapı uzaktan renk olarak görünür.",
+"xfr": "Le corps de brique est habillé de carreaux émaillés : de loin, l'édifice est une couleur.",
+"xen": "A brick body is covered in glazed tiles, so from afar the building reads as colour."
+},
+"k-dom": {
+"m": "arch",
+"tr": "çift kabuklu kubbe",
+"fr": "coupole à double coque",
+"en": "double-shell dome",
+"xtr": "İçerideki alçak kubbe odaya, dışarıdaki yüksek kubbe siluete hizmet eder.",
+"xfr": "La coque intérieure sert la salle, la coque extérieure, plus haute, la silhouette.",
+"xen": "The low inner shell serves the room, the tall outer one the skyline."
+},
+"k-bri": {
+"m": "arch",
+"tr": "tuğla örgüsü",
+"fr": "appareil de brique",
+"en": "brickwork",
+"xtr": "Tuğla hem taşıyıcı hem süstür: örgünün yönü değiştikçe yüzey canlanır.",
+"xfr": "La brique porte et décore à la fois : l'appareil anime la surface.",
+"xen": "Brick both carries and decorates: changes in the bond bring the surface alive."
+},
+"k-stu": {
+"m": "arch",
+"tr": "stupa: içi dolu kutsal kubbe",
+"fr": "stupa : dôme sacré plein",
+"en": "stupa: solid sacred dome",
+"xtr": "İçine girilmez; kutsal emaneti saklayan dolu gövdenin çevresinde yürünür.",
+"xfr": "On n'y entre pas : on tourne autour d'une masse pleine qui abrite une relique.",
+"xen": "Nobody enters it: people walk around a solid body that holds a relic."
+},
+"k-con": {
+"m": "arch",
+"tr": "kalıba dökülmüş betonarme",
+"fr": "béton armé coulé",
+"en": "cast reinforced concrete",
+"xtr": "Beton kalıbın biçimini alır; içindeki çelik çekme kuvvetini karşılar.",
+"xfr": "Le béton prend la forme du coffrage ; l'acier à l'intérieur résiste à la traction.",
+"xen": "Concrete takes the shape of its mould; the steel inside resists tension."
+},
+"k-she": {
+"m": "arch",
+"tr": "ince beton kabuk",
+"fr": "voile mince de béton",
+"en": "thin concrete shell",
+"xtr": "Dayanım kalınlıktan değil eğrilikten gelir, yumurta kabuğu gibi.",
+"xfr": "La résistance vient de la courbure et non de l'épaisseur, comme une coquille d'œuf.",
+"xen": "Strength comes from curvature, not thickness, like an eggshell."
+},
+"k-exo": {
+"m": "arch",
+"tr": "görünür çelik iskelet",
+"fr": "ossature d'acier apparente",
+"en": "exposed steel frame",
+"xtr": "Taşıyıcı çelik saklanmaz; yapının görüntüsü iskeletin kendisidir.",
+"xfr": "L'acier porteur n'est pas caché : l'image du bâtiment, c'est son squelette.",
+"xen": "The load-bearing steel is not hidden; the skeleton is the image of the building."
+},
+"k-win": {
+"m": "arch",
+"tr": "doğal havalandırma",
+"fr": "ventilation naturelle",
+"en": "natural ventilation",
+"xtr": "Biçim, havayı makinesiz dolaştırmak için tasarlanır: sıcak hava yükselir, serin hava içeri çekilir.",
+"xfr": "La forme fait circuler l'air sans machine : l'air chaud monte, l'air frais entre.",
+"xen": "The form moves air without machines: hot air rises and cool air is drawn in."
+},
+"k-ree": {
+"m": "arch",
+"tr": "kamış ve saz",
+"fr": "roseau et chaume",
+"en": "reed and thatch",
+"xtr": "Bitki demetleri hem taşıyıcı hem örtü olabilir; düzenli yenilenmesi gerekir.",
+"xfr": "Des bottes végétales servent de structure ou de toit ; il faut les renouveler.",
+"xen": "Bundles of plants serve as structure or roof and must be renewed regularly."
+}
+}

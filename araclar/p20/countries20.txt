@@ -1,0 +1,59 @@
+EG|Mısır|Égypte|Egypt
+SD|Sudan|Soudan|Sudan
+IQ|Irak|Irak|Iraq
+IR|İran|Iran|Iran
+SY|Suriye|Syrie|Syria
+ES|İspanya|Espagne|Spain
+MA|Fas|Maroc|Morocco
+TR|Türkiye|Turquie|Turkey
+UZ|Özbekistan|Ouzbékistan|Uzbekistan
+AF|Afganistan|Afghanistan|Afghanistan
+IN|Hindistan|Inde|India
+BD|Bangladeş|Bangladesh|Bangladesh
+PK|Pakistan|Pakistan|Pakistan
+ID|Endonezya|Indonésie|Indonesia
+KH|Kamboçya|Cambodge|Cambodia
+MM|Myanmar|Birmanie|Myanmar
+LA|Laos|Laos|Laos
+TH|Tayland|Thaïlande|Thailand
+CN|Çin|Chine|China
+JP|Japonya|Japon|Japan
+KR|Güney Kore|Corée du Sud|South Korea
+MX|Meksika|Mexique|Mexico
+HN|Honduras|Honduras|Honduras
+PE|Peru|Pérou|Peru
+BO|Bolivya|Bolivie|Bolivia
+ET|Etiyopya|Éthiopie|Ethiopia
+TZ|Tanzanya|Tanzanie|Tanzania
+ML|Mali|Mali|Mali
+NE|Nijer|Niger|Niger
+GH|Gana|Ghana|Ghana
+BF|Burkina Faso|Burkina Faso|Burkina Faso
+UG|Uganda|Ouganda|Uganda
+YE|Yemen|Yémen|Yemen
+US|ABD|États-Unis|United States
+CM|Kamerun|Cameroun|Cameroon
+NZ|Yeni Zelanda|Nouvelle-Zélande|New Zealand
+FM|Mikronezya|Micronésie|Micronesia
+VE|Venezuela|Venezuela|Venezuela
+CU|Küba|Cuba|Cuba
+AR|Arjantin|Argentine|Argentina
+CO|Kolombiya|Colombie|Colombia
+CL|Şili|Chili|Chile
+LK|Sri Lanka|Sri Lanka|Sri Lanka
+ER|Eritre|Érythrée|Eritrea
+KE|Kenya|Kenya|Kenya
+CI|Fildişi Sahili|Côte d'Ivoire|Ivory Coast
+KW|Kuveyt|Koweït|Kuwait
+ZW|Zimbabve|Zimbabwe|Zimbabwe
+AE|Birleşik Arap Emirlikleri|Émirats arabes unis|United Arab Emirates
+ZA|Güney Afrika|Afrique du Sud|South Africa
+QA|Katar|Qatar|Qatar
+VN|Vietnam|Vietnam|Vietnam
+HK|Hong Kong|Hong Kong|Hong Kong
+MY|Malezya|Malaisie|Malaysia
+TW|Tayvan|Taïwan|Taiwan
+JO|Ürdün|Jordanie|Jordan
+TN|Tunus|Tunisie|Tunisia
+AZ|Azerbaycan|Azerbaïdjan|Azerbaijan
+GT|Guatemala|Guatemala|Guatemala

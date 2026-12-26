@@ -1,0 +1,88 @@
+egy|Eski Mısır|Égypte antique|Ancient Egypt
+kush|Kuş Krallığı (Nubya)|Royaume de Koush (Nubie)|Kingdom of Kush (Nubia)
+sum|Sümer (III. Ur Hanedanı)|Sumer (IIIe dynastie d'Ur)|Sumer (Third Dynasty of Ur)
+elam|Elam|Élam|Elam
+ach|Ahameniş Persleri|Perses achéménides|Achaemenid Persians
+parth|Hatra Krallığı (Part dönemi)|Royaume de Hatra (époque parthe)|Kingdom of Hatra (Parthian era)
+sas|Sasaniler|Sassanides|Sasanians
+umay|Emeviler|Omeyyades|Umayyads
+andalus|Endülüs Emevileri|Omeyyades d'al-Andalus|Umayyads of al-Andalus
+fatimid|Fatımiler|Fatimides|Fatimids
+almohad|Muvahhidler|Almohades|Almohads
+ayyubid|Eyyubiler|Ayyoubides|Ayyubids
+marinid|Merinîler|Mérinides|Marinids
+mamluk|Memlukler|Mamelouks|Mamluks
+bselj|Büyük Selçuklular|Grands Seldjoukides|Great Seljuks
+artuqid|Artuklular|Artoukides|Artuqids
+selj|Anadolu Selçukluları|Seldjoukides d'Anatolie|Seljuks of Anatolia
+mengujek|Mengücekliler (Ahlatlı Hürremşah)|Mengoudjékides (Hürremşah d'Ahlat)|Mengujekids (Hürremşah of Ahlat)
+esref|Eşrefoğulları Beyliği|Beylicat des Eşrefoğlu|Eşrefid Beylik
+ilkh|İlhanlılar|Ilkhanides|Ilkhanids
+samanid|Samanîler|Samanides|Samanids
+ziyarid|Ziyârîler|Ziyarides|Ziyarids
+karakh|Karahanlılar|Karakhanides|Karakhanids
+ghurid|Gurlular|Ghorides|Ghurids
+timur|Timurlular|Timourides|Timurids
+safavid|Safeviler|Safavides|Safavids
+qajar|Kaçarlar|Qadjars|Qajars
+satav|Satavahanalar|Satavahana|Satavahanas
+vakat|Vakatakalar|Vakataka|Vakatakas
+gupta|Gupta dönemi|Époque Gupta|Gupta era
+pallava|Pallavalar|Pallava|Pallavas
+chandela|Çandelalar|Chandela|Chandelas
+solanki|Solankiler|Solanki|Solankis
+hoysala|Hoysalalar|Hoysala|Hoysalas
+bengal|Bengal Sultanlığı|Sultanat du Bengale|Bengal Sultanate
+suri|Sûrî Hanedanı|Dynastie des Suri|Suri dynasty
+mughal|Babürler|Moghols|Mughals
+qutbshahi|Kutbşahîler|Qutb Shahi|Qutb Shahis
+adilshahi|Âdilşahîler|Adil Shahi|Adil Shahis
+jaipur|Jaipur Krallığı|Royaume de Jaipur|Kingdom of Jaipur
+mataram|Mataram Krallığı (Cava)|Royaume de Mataram (Java)|Mataram Kingdom (Java)
+khmer|Khmer İmparatorluğu|Empire khmer|Khmer Empire
+bagan|Bagan Krallığı|Royaume de Pagan|Bagan Kingdom
+lao|Lan Xang Krallığı|Royaume de Lan Xang|Lan Xang Kingdom
+burma|Konbaung Hanedanı (Burma)|Dynastie Konbaung (Birmanie)|Konbaung dynasty (Burma)
+siam|Siyam Krallığı|Royaume de Siam|Kingdom of Siam
+nwei|Kuzey Wei|Wei du Nord|Northern Wei
+sui|Sui Hanedanı (Li Chun)|Dynastie Sui (Li Chun)|Sui dynasty (Li Chun)
+tang|Tang Hanedanı|Dynastie Tang|Tang dynasty
+liao|Liao Hanedanı|Dynastie Liao|Liao dynasty
+ming|Ming Hanedanı|Dynastie Ming|Ming dynasty
+qing|Qing Hanedanı|Dynastie Qing|Qing dynasty
+tibet|Tibet (Ganden Phodrang)|Tibet (Ganden Phodrang)|Tibet (Ganden Phodrang)
+asuka|Asuka dönemi|Époque d'Asuka|Asuka period
+silla|Birleşik Silla|Silla unifié|Unified Silla
+heian|Heian dönemi|Époque de Heian|Heian period
+joseon|Joseon Hanedanı|Dynastie Joseon|Joseon dynasty
+edojp|Edo dönemi|Époque d'Edo|Edo period
+zapotec|Zapotekler|Zapotèques|Zapotecs
+maya|Mayalar|Mayas|Maya
+veracruz|Klasik Veracruz kültürü|Culture classique de Veracruz|Classic Veracruz culture
+mixtec|Zapotekler ve Mixtekler|Zapotèques et Mixtèques|Zapotecs and Mixtecs
+aztec|Aztekler (Mexica)|Aztèques (Mexicas)|Aztecs (Mexica)
+caral|Norte Chico uygarlığı|Civilisation de Norte Chico|Norte Chico civilisation
+chavin|Chavín kültürü|Culture de Chavín|Chavín culture
+tiwanaku|Tiwanaku|Tiwanaku|Tiwanaku
+chacha|Chachapoyalar|Chachapoyas|Chachapoya
+chimu|Chimú Krallığı|Royaume chimú|Chimú Kingdom
+inca|İnkalar|Incas|Inca
+aksum|Aksum Krallığı|Royaume d'Aksoum|Kingdom of Aksum
+swahili|Kilva Sultanlığı (Svahili)|Sultanat de Kilwa (swahili)|Kilwa Sultanate (Swahili)
+mali|Mali İmparatorluğu|Empire du Mali|Mali Empire
+songhai|Songhay İmparatorluğu|Empire songhaï|Songhai Empire
+tuareg|Aïr Sultanlığı (Tuareg)|Sultanat de l'Aïr (Touareg)|Sultanate of Aïr (Tuareg)
+gondar|Etiyopya İmparatorluğu (Gondar)|Empire d'Éthiopie (Gondar)|Ethiopian Empire (Gondar)
+sudano|Sudan-Sahel yapı ustaları|Maçons soudano-sahéliens|Sudano-Sahelian master masons
+buganda|Buganda Krallığı|Royaume du Buganda|Kingdom of Buganda
+hadhram|Hadramut ustaları|Maçons du Hadramaout|Hadhrami builders
+pueblo|Pueblo halkları|Peuples pueblos|Pueblo peoples
+amazigh|Amazigh (Berberi) ustalar|Bâtisseurs amazighs (berbères)|Amazigh (Berber) builders
+hakka|Hakka ve Minnan toplulukları|Communautés hakka et minnan|Hakka and Minnan communities
+gassho|Shirakawa köylüleri|Villageois de Shirakawa|Shirakawa villagers
+harran|Harran ustaları|Maçons de Harran|Harran builders
+toraja|Torajalar|Toraja|Toraja
+musgum|Musgumlar|Mousgoum|Musgum
+marsh|Irak'ın Bataklık Arapları|Arabes des marais d'Irak|Marsh Arabs of Iraq
+maori|Māori|Māori|Māori
+pohnpei|Pohnpei'nin Saudeleur yöneticileri|Dynastie Saudeleur de Pohnpei|Saudeleur rulers of Pohnpei
