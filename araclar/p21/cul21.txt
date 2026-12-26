@@ -1,0 +1,34 @@
+agueda|Impactplan (Águeda)|Impactplan (Águeda)|Impactplan (Águeda)
+airforce|Britanya Hava Bakanlığı|Ministère de l'Air britannique|British Air Ministry
+bali|Bali|Bali|Bali
+ballrus|Ballets russes (Cocteau, Satie, Picasso)|Ballets russes (Cocteau, Satie, Picasso)|Ballets Russes (Cocteau, Satie, Picasso)
+bharata|Tamil geleneği|Tradition tamoule|Tamil tradition
+bunraku|Osaka geleneği|Tradition d'Osaka|Osaka tradition
+dogon|Dogonlar|Dogons|Dogon
+guro|Gurolar|Gouros|Guro
+horon|Karadeniz geleneği|Tradition de la mer Noire|Black Sea tradition
+jingju|Çin geleneği|Tradition chinoise|Chinese tradition
+karagoz|Osmanlı gölge oyunu|Théâtre d'ombres ottoman|Ottoman shadow theatre
+kathakali|Kerala geleneği|Tradition du Kerala|Kerala tradition
+khmerdance|Khmer saray geleneği|Tradition de la cour khmère|Khmer court tradition
+khon|Tay saray geleneği|Tradition de la cour siamoise|Siamese court tradition
+kircher|Athanasius Kircher'in kitabı|Livre d'Athanasius Kircher|Athanasius Kircher's book
+maoriperf|Kahurangi Māori topluluğu|Troupe māorie Kahurangi|Kahurangi Māori company
+meddah|Osmanlı kahvehane geleneği|Tradition des cafés ottomans|Ottoman coffeehouse tradition
+mehter|Osmanlı askerî müziği|Musique militaire ottomane|Ottoman military music
+mevlevi|Mevleviler|Derviches mevlevis|Mevlevi order
+nasaames|NASA Ames|NASA Ames|NASA Ames
+noh|Japon geleneği|Tradition japonaise|Japanese tradition
+optics|Optik ders gravürü|Gravure d'un traité d'optique|Optics textbook engraving
+ortaoyunu|Osmanlı halk tiyatrosu|Théâtre populaire ottoman|Ottoman folk theatre
+oruro|Oruro Karnavalı|Carnaval d'Oruro|Oruro Carnival
+purepecha|Purépechalar|Purépechas|Purépecha
+samba|Império Serrano samba okulu|École de samba Império Serrano|Império Serrano samba school
+street|Sokak sanatçısı|Artiste de rue|Street performer
+suleymanname|Süleymannâme ressamı|Peintre du Süleymannâme|Painter of the Süleymannâme
+talchum|Kore köy geleneği|Tradition villageoise coréenne|Korean village tradition
+totonac|Totonaklar|Totonaques|Totonac
+vodun|Vodun inananları|Fidèles du vodoun|Vodun believers
+wayang|Cava geleneği|Tradition javanaise|Javanese tradition
+yoruba|Yorubalar|Yorubas|Yoruba
+zeybek|Ege geleneği|Tradition égéenne|Aegean tradition
