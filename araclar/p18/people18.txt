@@ -1,0 +1,84 @@
+robert-cornelius|Robert Cornelius|1809|
+hippolyte-bayard|Hippolyte Bayard|1801|
+william-henry-fox-talbot|William Henry Fox Talbot|1800|
+hill-adamson|Hill & Adamson||
+anna-atkins|Anna Atkins|1799|f
+southworth-hawes|Southworth & Hawes||
+gustave-le-gray|Gustave Le Gray|1820|
+charles-negre|Charles Nègre|1820|
+nadar|Nadar|1820|
+charles-marville|Charles Marville|1813|
+disderi|André Adolphe-Eugène Disdéri|1819|
+edouard-baldus|Édouard Baldus|1813|
+eugene-atget|Eugène Atget|1857|
+oscar-rejlander|Oscar Gustave Rejlander|1813|
+henry-peach-robinson|Henry Peach Robinson|1830|
+clementina-hawarden|Clementina Hawarden|1822|f
+robert-howlett|Robert Howlett|1831|
+peter-henry-emerson|Peter Henry Emerson|1856|
+frederick-evans|Frederick H. Evans|1853|
+mathew-brady|Mathew Brady|1822|
+alexander-gardner|Alexander Gardner|1821|
+carleton-watkins|Carleton Watkins|1829|
+andrew-russell|Andrew J. Russell|1829|
+william-henry-jackson|William Henry Jackson|1843|
+edward-curtis|Edward S. Curtis|1868|
+john-william-draper|John William Draper|1811|
+etienne-jules-marey|Étienne-Jules Marey|1830|
+wilhelm-rontgen|Wilhelm Conrad Röntgen|1845|
+wilson-bentley|Wilson Bentley|1865|
+russell-kirsch|Russell Kirsch|1929|
+girault-de-prangey|Joseph-Philibert Girault de Prangey|1804|
+maxime-du-camp|Maxime Du Camp|1822|
+james-robertson|James Robertson|1813|
+francis-frith|Francis Frith|1822|
+pascal-sebah|Pascal Sébah|1823|
+abdullah-freres|Abdullah Biraderler;Abdullah Frères;Abdullah Frères||
+felix-bonfils|Félix Bonfils|1831|
+guillaume-berggren|Guillaume Berggren|1835|
+antoin-sevruguin|Antoin Sevruguin||
+felice-beato|Felice Beato|1832|
+raimund-von-stillfried|Raimund von Stillfried|1839|
+kusakabe-kimbei|Kusakabe Kimbei|1841|
+uchida-kuichi|Uchida Kuichi|1844|
+john-thomson|John Thomson|1837|
+lai-afong|Lai Afong||
+samuel-bourne|Samuel Bourne|1834|
+linnaeus-tripe|Linnaeus Tripe|1822|
+lala-deen-dayal|Lala Deen Dayal|1844|
+ogawa-kazumasa|Ogawa Kazumasa|1860|
+militao-augusto-de-azevedo|Militão Augusto de Azevedo|1837|
+marc-ferrez|Marc Ferrez|1843|
+christiano-junior|Christiano Junior|1832|
+tina-modotti|Tina Modotti|1896|f
+guillermo-kahlo|Guillermo Kahlo|1871|
+james-clerk-maxwell|James Clerk Maxwell|1831|
+louis-ducos-du-hauron|Louis Ducos du Hauron|1837|
+sergei-prokudin-gorskii|Sergey Prokudin-Gorski;Sergueï Prokoudine-Gorski;Sergei Prokudin-Gorskii|1863|
+fernand-cuville|Fernand Cuville|1887|
+alfred-palmer|Alfred T. Palmer|1906|
+jack-delano|Jack Delano|1914|
+karl-blossfeldt|Karl Blossfeldt|1865|
+aenne-biermann|Aenne Biermann|1898|f
+jaromir-funke|Jaromír Funke|1896|
+walker-evans|Walker Evans|1903|
+marion-post-wolcott|Marion Post Wolcott|1910|f
+russell-lee|Russell Lee|1903|
+lewis-hine|Lewis Hine|1874|
+nicolas-schoffer|Nicolas Schöffer|1912|m
+leo-villareal|Leo Villareal|1967|m
+edward-ihnatowicz|Edward Ihnatowicz|1926|m
+fleischmann-strauss|Monika Fleischmann & Wolfgang Strauss||m
+theo-jansen|Theo Jansen|1948|m
+eduardo-kac|Eduardo Kac|1962|m
+rafael-lozano-hemmer|Rafael Lozano-Hemmer|1967|m
+random-international|Random International||m
+sun-yuan-peng-yu|Sun Yuan & Peng Yu||m
+desmond-paul-henry|Desmond Paul Henry|1921|m
+samia-halaby|Samia Halaby|1936|fm
+refik-anadol|Refik Anadol|1985|m
+obvious|Obvious (kolektif);Obvious (collectif);Obvious (collective)||m
+jason-allen|Jason M. Allen||m
+krzysztof-wodiczko|Krzysztof Wodiczko|1943|m
+julian-opie|Julian Opie|1958|m
+jaume-plensa|Jaume Plensa|1955|m

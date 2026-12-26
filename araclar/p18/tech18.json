@@ -1,0 +1,290 @@
+{
+"dag": {
+"m": "photo",
+"tr": "dagerreyotipi (gümüş levha)",
+"fr": "daguerréotype (plaque d'argent)",
+"en": "daguerreotype (silver plate)",
+"xtr": "Gümüş kaplı bakır levha üzerinde tek kopya görüntü.",
+"xfr": "Image unique sur une plaque de cuivre argentée.",
+"xen": "A unique image on a silvered copper plate."
+},
+"dir": {
+"m": "photo",
+"tr": "doğrudan pozitif kâğıt",
+"fr": "papier positif direct",
+"en": "direct positive paper",
+"xtr": "Bayard'ın yöntemi negatif kullanmadan kâğıtta tek pozitif verirdi.",
+"xfr": "Le procédé de Bayard donne un positif unique sur papier, sans négatif.",
+"xen": "Bayard's process gave a single positive on paper with no negative."
+},
+"cal": {
+"m": "photo",
+"tr": "kâğıt negatif (kalotip)",
+"fr": "négatif papier (calotype)",
+"en": "paper negative (calotype)",
+"xtr": "Kâğıt negatiften tuzlu kâğıda baskı: yumuşak ama çoğaltılabilir.",
+"xfr": "Tirage sur papier salé à partir d'un négatif papier : doux mais reproductible.",
+"xen": "Salted-paper print from a paper negative: soft but repeatable."
+},
+"alb": {
+"m": "photo",
+"tr": "cam negatiften albümin baskı",
+"fr": "tirage albuminé d'après négatif sur verre",
+"en": "albumen print from a glass negative",
+"xtr": "",
+"xfr": "",
+"xen": ""
+},
+"cya": {
+"m": "photo",
+"tr": "siyanotipi (mavi baskı)",
+"fr": "cyanotype",
+"en": "cyanotype (blueprint)",
+"xtr": "Demir tuzları güneşte maviye döner; suyla yıkamak yeter.",
+"xfr": "Les sels de fer bleuissent au soleil ; un rinçage à l'eau suffit.",
+"xen": "Iron salts turn blue in sunlight; rinsing in water is enough."
+},
+"gel": {
+"m": "photo",
+"tr": "jelatin gümüş baskı",
+"fr": "tirage gélatino-argentique",
+"en": "gelatin silver print",
+"xtr": "",
+"xfr": "",
+"xen": ""
+},
+"pla": {
+"m": "photo",
+"tr": "platin baskı",
+"fr": "tirage au platine",
+"en": "platinum print",
+"xtr": "Platin, kâğıdın içine işler; mat yüzey ve çok geniş gri tonu verir.",
+"xfr": "Le platine pénètre le papier : surface mate et gris très étendus.",
+"xen": "Platinum sinks into the paper: matte surface and a very wide range of greys."
+},
+"han": {
+"m": "photo",
+"tr": "elle renklendirilmiş albümin baskı",
+"fr": "tirage albuminé colorié à la main",
+"en": "hand-coloured albumen print",
+"xtr": "Siyah-beyaz baskı ince fırçayla suluboya gibi boyanır.",
+"xfr": "Le tirage noir et blanc est peint au pinceau, comme à l'aquarelle.",
+"xen": "The black-and-white print is painted with a fine brush, like watercolour."
+},
+"col": {
+"m": "photo",
+"tr": "kolotipi baskı",
+"fr": "phototypie",
+"en": "collotype",
+"xtr": "Jelatinli cam levhadan mürekkeple basılan, noktasız fotoğraf baskısı.",
+"xfr": "Impression à l'encre depuis une plaque de verre gélatinée, sans trame.",
+"xen": "Ink printing from a gelatine-coated glass plate, without dots."
+},
+"tri": {
+"m": "photo",
+"tr": "üç renkli filtreyle ayrı çekim",
+"fr": "trichromie (trois filtres)",
+"en": "three-colour separation",
+"xtr": "Aynı sahne üç filtreyle çekilir, görüntüler birleştirilir.",
+"xfr": "La scène est prise à travers trois filtres, puis les images sont réunies.",
+"xen": "The scene is shot through three filters and the images are combined."
+},
+"aut": {
+"m": "photo",
+"tr": "autochrome levhası",
+"fr": "plaque autochrome",
+"en": "autochrome plate",
+"xtr": "Rengi boyanmış patates nişastası taneleri verir.",
+"xfr": "La couleur vient de grains de fécule de pomme de terre teints.",
+"xen": "The colour comes from dyed grains of potato starch."
+},
+"kod": {
+"m": "photo",
+"tr": "Kodachrome dia filmi",
+"fr": "diapositive Kodachrome",
+"en": "Kodachrome slide film",
+"xtr": "Üç renk katmanı tek filmdedir.",
+"xfr": "Trois couches de couleur dans un seul film.",
+"xen": "Three colour layers in one film."
+},
+"pgm": {
+"m": "photo",
+"tr": "fotogram (makinesiz)",
+"fr": "photogramme (sans appareil)",
+"en": "photogram (camera-less)",
+"xtr": "Nesne duyarlı kâğıda konur ve ışık verilir.",
+"xfr": "L'objet est posé sur le papier sensible puis éclairé.",
+"xen": "An object is placed on sensitive paper and exposed to light."
+},
+"mon": {
+"m": "photo",
+"tr": "çoklu pozlama ve fotomontaj",
+"fr": "surimpression et photomontage",
+"en": "multiple exposure and photomontage",
+"xtr": "Birkaç görüntü tek karede birleştirilir.",
+"xfr": "Plusieurs images sont réunies en une seule.",
+"xen": "Several images are combined in one."
+},
+"xra": {
+"m": "photo",
+"tr": "röntgen ışını",
+"fr": "rayons X",
+"en": "X-rays",
+"xtr": "Işınlar etten geçer, kemik ve metalde durur.",
+"xfr": "Les rayons traversent la chair et s'arrêtent sur l'os et le métal.",
+"xen": "The rays pass through flesh and stop at bone and metal."
+},
+"dig": {
+"m": "photo",
+"tr": "bilgisayarla tarama (piksel)",
+"fr": "numérisation (pixels)",
+"en": "computer scanning (pixels)",
+"xtr": "Görüntü karelere bölünür, her kare bir sayı olur.",
+"xfr": "L'image est découpée en carrés, chacun devient un nombre.",
+"xen": "The image is divided into squares and each becomes a number."
+},
+"spa": {
+"m": "photo",
+"tr": "teleskop verisinden kurulan görüntü",
+"fr": "image construite à partir de données de télescope",
+"en": "image built from telescope data",
+"xtr": "Veri toplanır, renkler sonra atanır.",
+"xfr": "On recueille des données, puis on attribue les couleurs.",
+"xen": "Data are collected and colours assigned afterwards."
+},
+"kin": {
+"m": "newmedia",
+"tr": "hareketli (kinetik) yapı",
+"fr": "structure mobile (cinétique)",
+"en": "moving (kinetic) structure",
+"xtr": "Parçaları rüzgâr, motor ya da ışıkla gerçekten hareket eder.",
+"xfr": "Ses éléments bougent réellement, par le vent, un moteur ou la lumière.",
+"xen": "Its parts really move, by wind, motor or light."
+},
+"neo": {
+"m": "newmedia",
+"tr": "floresan tüp",
+"fr": "tube fluorescent",
+"en": "fluorescent tube",
+"xtr": "Hazır satılan ışık tüpü heykel malzemesi olur.",
+"xfr": "Le tube du commerce devient matériau de sculpture.",
+"xen": "The shop-bought tube becomes a sculptural material."
+},
+"led": {
+"m": "newmedia",
+"tr": "LED ışık",
+"fr": "lumière LED",
+"en": "LED light",
+"xtr": "Tek tek denetlenebilen küçük diyotlar.",
+"xfr": "De petites diodes commandées une à une.",
+"xen": "Small diodes that can be controlled one by one."
+},
+"lam": {
+"m": "newmedia",
+"tr": "binanın pencerelerindeki lambalar",
+"fr": "lampes derrière les fenêtres d'un immeuble",
+"en": "lamps behind a building's windows",
+"xtr": "Her pencere bir piksel gibi yanıp söner.",
+"xfr": "Chaque fenêtre s'allume comme un pixel.",
+"xen": "Each window switches on and off like a pixel."
+},
+"rob": {
+"m": "newmedia",
+"tr": "robot",
+"fr": "robot",
+"en": "robot",
+"xtr": "Programlanmış ya da çevresini algılayan bir makine.",
+"xfr": "Une machine programmée ou qui perçoit son milieu.",
+"xen": "A machine that is programmed or senses its surroundings."
+},
+"vir": {
+"m": "newmedia",
+"tr": "sanal gerçeklik gözlüğü",
+"fr": "casque de réalité virtuelle",
+"en": "virtual reality headset",
+"xtr": "Başa takılan ekranlar başın hareketini izler.",
+"xfr": "Les écrans portés suivent les mouvements de la tête.",
+"xen": "Screens worn on the head follow its movement."
+},
+"bio": {
+"m": "newmedia",
+"tr": "bakteri ve DNA",
+"fr": "bactéries et ADN",
+"en": "bacteria and DNA",
+"xtr": "Biyo-sanat: malzeme canlıdır.",
+"xfr": "Bio-art : le matériau est vivant.",
+"xen": "Bio art: the material is alive."
+},
+"prj": {
+"m": "newmedia",
+"tr": "video projeksiyonu",
+"fr": "projection vidéo",
+"en": "video projection",
+"xtr": "Görüntü bir nesnenin ya da binanın üstüne düşürülür.",
+"xfr": "L'image est projetée sur un objet ou un bâtiment.",
+"xen": "The image is thrown onto an object or building."
+},
+"map": {
+"m": "newmedia",
+"tr": "projeksiyon haritalama",
+"fr": "mapping vidéo",
+"en": "projection mapping",
+"xtr": "Görüntü yapının 3B modeline göre bükülür.",
+"xfr": "L'image est déformée selon le modèle 3D du bâtiment.",
+"xen": "The image is warped to the building's 3D model."
+},
+"sea": {
+"m": "newmedia",
+"tr": "gökyüzü ışıldakları",
+"fr": "projecteurs de ciel",
+"en": "sky searchlights",
+"xtr": "Işık demetleri gökte çizgi gibi görünür.",
+"xfr": "Les faisceaux dessinent des lignes dans le ciel.",
+"xen": "The beams appear as lines in the sky."
+},
+"imm": {
+"m": "newmedia",
+"tr": "içine girilen projeksiyon odası",
+"fr": "salle de projection immersive",
+"en": "walk-in immersive projection room",
+"xtr": "Görüntü yeri, duvarı ve bedeni kaplar.",
+"xfr": "L'image couvre le sol, les murs et le corps.",
+"xen": "The image covers floor, walls and body."
+},
+"sen": {
+"m": "newmedia",
+"tr": "bedeni izleyen algılayıcılar",
+"fr": "capteurs qui suivent le corps",
+"en": "sensors that track the body",
+"xtr": "Kameralar izleyiciyi algılar ve eser yanıt verir.",
+"xfr": "Des caméras détectent le visiteur et l'œuvre répond.",
+"xen": "Cameras detect the visitor and the work responds."
+},
+"plo": {
+"m": "newmedia",
+"tr": "mekanik çizim makinesi",
+"fr": "machine à dessiner mécanique",
+"en": "mechanical drawing machine",
+"xtr": "Kalemi insan eli değil, bir düzenek yürütür.",
+"xfr": "Un mécanisme, et non la main, guide le stylo.",
+"xen": "A mechanism, not a hand, moves the pen."
+},
+"sof": {
+"m": "newmedia",
+"tr": "sanatçının yazdığı bilgisayar programı",
+"fr": "programme écrit par l'artiste",
+"en": "computer program written by the artist",
+"xtr": "Görüntü kodla canlı olarak üretilir.",
+"xfr": "L'image est produite en direct par le code.",
+"xen": "The image is produced live by code."
+},
+"net": {
+"m": "newmedia",
+"tr": "sinir ağı (yapay zekâ)",
+"fr": "réseau de neurones (IA)",
+"en": "neural network (AI)",
+"xtr": "Model binlerce örnekten öğrenir.",
+"xfr": "Le modèle apprend à partir de milliers d'exemples.",
+"xen": "The model learns from thousands of examples."
+}
+}

@@ -1,0 +1,4 @@
+{"f-calo":["f-asia","f-ott","f-nv","f-latin"],"f-paris":["f-asia","f-ott","f-nv","f-latin"],"f-vic":["f-paris","f-west","f-nv","f-latin"],"f-west":["f-asia","f-paris","f-fsa","f-ott"],
+"f-sci":["f-color","f-nv","f-west","f-paris"],"f-ott":["f-asia","f-latin","f-paris","f-west"],"f-asia":["f-ott","f-latin","f-west","f-paris"],"f-latin":["f-asia","f-ott","f-paris","f-fsa"],
+"f-color":["f-nv","f-latin","f-asia","f-vic"],"f-nv":["f-paris","f-color","f-sci","f-fsa"],"f-fsa":["f-west","f-latin","f-nv","f-paris"],
+"n-light":["videoart","netart","n-gen","fluxus"],"n-robot":["n-light","videoart","netart","n-gen"],"n-gen":["n-light","videoart","fluxus","conceptual"],"n-proj":["videoart","netart","conceptual","minimalism"]}
