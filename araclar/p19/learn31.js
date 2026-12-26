@@ -1,0 +1,10 @@
+/* ================= v31 (Parti 19): printmaking clusters on the v30 photography / new media engine (PMB lists the branches) ================= */
+const DATA19=/*__DATA19__*/null;
+LW18.print={
+ tr:{kTrad:'Baskı kümesi',twWorks:'baskı',twNew:'yeni',twAll:'Bu kümenin bütün baskıları',qTrad:'Bu baskı hangi döneme, akıma ya da geleneğe ait?',qOddW:'Hangisi bu kümenin baskılarından biri değil?',idea:'Baskı dili',tech:'Teknik',qDec:'Slaytta gördüğün bu baskı hangi on yıldan?',qTech:'Slaytta gördüğün bu baskı hangi teknikle yapıldı?',qWho:'Slaytta gördüğün bu baskı kimin eseri?'},
+ fr:{kTrad:'Groupe d\'estampes',twWorks:'estampes',twNew:'nouvelle(s)',twAll:'Toutes les estampes du groupe',qTrad:'À quelle période, quel courant ou quelle tradition appartient cette estampe ?',qOddW:'Laquelle de ces estampes n\'appartient pas à ce groupe ?',idea:'Langage de l\'estampe',tech:'Technique',qDec:'De quelle décennie date cette estampe vue sur les diapositives ?',qTech:'Avec quelle technique a été faite cette estampe vue sur les diapositives ?',qWho:'De qui est cette estampe vue sur les diapositives ?'},
+ en:{kTrad:'Print cluster',twWorks:'prints',twNew:'new',twAll:'All prints in this cluster',qTrad:'Which period, movement or tradition does this print belong to?',qOddW:'Which of these prints does not belong to this cluster?',idea:'The language of print',tech:'Technique',qDec:'Which decade is this print from the slides from?',qTech:'Which technique was used for this print from the slides?',qWho:'Who made this print from the slides?'}};
+if(DATA19){ Object.assign(NEAR18,DATA19.near); Object.assign(NEAR15,DATA19.near); Object.assign(TECH18,DATA19.tech); Object.assign(DATA18.conf,DATA19.conf); Object.assign(NOTE15,DATA19.notes);
+  Object.keys(DATA19.tk).forEach(id=>{ if(EW[id]) EW[id].tk=DATA19.tk[id]; });
+  DATA19.clusters.forEach(c=>{ if(CL[c.id]) return; c.pids=[]; c.allP=[]; K25[c.id]='trad'; c._r25={kind:'trad',core:[],r2:[],r3:[]};
+    ['core','w2','w3'].forEach(k=>{ c[k]=(c[k]||[]).filter(id=>EW[id]); }); LEARN.clusters.push(c); CL[c.id]=c; if(DATA19.thumbs[c.id]) CL_THUMB[c.id]=DATA19.thumbs[c.id]; }); }

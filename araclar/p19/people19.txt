@@ -1,0 +1,62 @@
+martin-schongauer|Martin Schongauer|1450|
+antonio-pollaiuolo|Antonio del Pollaiuolo|1432|
+hans-burgkmair|Hans Burgkmair|1473|
+marcantonio-raimondi|Marcantonio Raimondi|1480|
+lucas-van-leyden|Lucas van Leyden|1494|
+ugo-da-carpi|Ugo da Carpi|1480|
+hans-baldung|Hans Baldung Grien|1484|
+hendrick-goltzius|Hendrick Goltzius|1558|
+jacques-callot|Jacques Callot|1592|
+hercules-segers|Hercules Segers|1589|
+claude-mellan|Claude Mellan|1598|
+giovanni-benedetto-castiglione|Giovanni Benedetto Castiglione|1609|
+wenceslaus-hollar|Wenceslaus Hollar|1607|
+jacob-christoph-le-blon|Jacob Christoph Le Blon|1667|
+giovanni-battista-piranesi|Giovanni Battista Piranesi|1720|
+valentine-green|Valentine Green|1739|
+james-gillray|James Gillray|1756|
+richard-parkes-bonington|Richard Parkes Bonington|1802|
+hishikawa-moronobu|Hishikawa Moronobu|1618|
+torii-kiyonobu|Torii Kiyonobu|1664|
+utagawa-toyoharu|Utagawa Toyoharu|1735|
+suzuki-harunobu|Suzuki Harunobu|1725|
+torii-kiyonaga|Torii Kiyonaga|1752|
+toshusai-sharaku|Tōshūsai Sharaku||
+utagawa-sadahide|Utagawa Sadahide|1807|
+utagawa-hiroshige-iii|Utagawa Hiroshige III|1842|
+kobayashi-kiyochika|Kobayashi Kiyochika|1847|
+tsukioka-yoshitoshi|Tsukioka Yoshitoshi|1839|
+ogata-gekko|Ogata Gekkō|1859|
+kanae-yamamoto|Yamamoto Kanae|1882|
+ohara-koson|Ohara Koson|1877|
+hashiguchi-goyo|Hashiguchi Goyō|1880|
+charles-bartlett|Charles W. Bartlett|1860|
+kawase-hasui|Kawase Hasui|1883|
+hiroshi-yoshida|Yoshida Hiroshi|1876|
+felix-bracquemond|Félix Bracquemond|1833|
+charles-meryon|Charles Meryon|1821|
+francis-seymour-haden|Francis Seymour Haden|1818|
+anders-zorn|Anders Zorn|1860|
+james-ensor|James Ensor|1860|
+aubrey-beardsley|Aubrey Beardsley|1872|
+felix-vallotton|Félix Vallotton|1865|
+edouard-vuillard|Édouard Vuillard|1868|
+henri-riviere|Henri Rivière|1864|
+august-macke|August Macke|1887|
+max-beckmann|Max Beckmann|1884|
+ernst-barlach|Ernst Barlach|1870|
+jose-guadalupe-posada|José Guadalupe Posada|1852|
+manuel-manilla|Manuel Manilla|1830|
+paul-revere|Paul Revere|1734|
+john-james-audubon|John James Audubon|1785|
+arthur-wesley-dow|Arthur Wesley Dow|1857|
+george-bellows|George Bellows|1882|
+edna-boies-hopkins|Edna Boies Hopkins|1872|f
+dox-thrash|Dox Thrash|1893|
+anthony-velonis|Anthony Velonis|1911|
+richard-floethe|Richard Floethe|1901|
+vera-bock|Vera Bock|1905|f
+ibrahim-muteferrika|İbrahim Müteferrika|1674|
+sotiris-christidis|Sotiris Christidis|1858|
+cem|Cem (Cemil Cem)|1882|
+giuseppe-castiglione|Giuseppe Castiglione (Lang Shining)|1688|

@@ -1,0 +1,155 @@
+{
+"b-wood": {
+"m": "print",
+"tr": "ağaç baskı",
+"fr": "gravure sur bois",
+"en": "woodcut",
+"xtr": "Kalıbın yüzeyi mürekkeplenir; oyulan yerler kâğıtta beyaz kalır.",
+"xfr": "On encre la surface du bois ; ce qui est creusé reste blanc.",
+"xen": "Ink sits on the surface of the block; whatever is cut away stays white."
+},
+"b-chi": {
+"m": "print",
+"tr": "chiaroscuro ağaç baskı (birkaç ton kalıbı)",
+"fr": "bois en clair-obscur (plusieurs planches de tons)",
+"en": "chiaroscuro woodcut (several tone blocks)",
+"xtr": "Aynı rengin açık ve koyu tonları ayrı kalıplarla üst üste basılır.",
+"xfr": "Les tons clairs et foncés d'une couleur sont imprimés avec des bois séparés.",
+"xen": "Light and dark tones of one colour are printed from separate blocks."
+},
+"b-nis": {
+"m": "print",
+"tr": "çok renkli ağaç baskı",
+"fr": "gravure sur bois en couleurs",
+"en": "colour woodcut",
+"xtr": "Her renk için ayrı bir kalıp (ya da ayrı bir geçiş) gerekir; kâğıt her seferinde aynı yere oturtulur.",
+"xfr": "Chaque couleur demande un bois ou un passage distinct, avec un repérage exact du papier.",
+"xen": "Every colour needs its own block or pass, with the paper placed in exact register each time."
+},
+"b-wen": {
+"m": "print",
+"tr": "ahşap gravür (sert ahşabın kesitinde)",
+"fr": "gravure sur bois de bout",
+"en": "wood engraving (on end grain)",
+"xtr": "Sert ahşabın kesitine ince kalemle kazınır; metal harflerle birlikte gazetede basılabilir.",
+"xfr": "On grave au burin le bois de bout, très dur ; il s'imprime avec les caractères du journal.",
+"xen": "Cut with a fine tool into hard end-grain wood, it could be printed together with newspaper type."
+},
+"b-eng": {
+"m": "print",
+"tr": "bakır gravür (çelik kalemle)",
+"fr": "gravure au burin sur cuivre",
+"en": "copper engraving (burin)",
+"xtr": "Çelik kalem bakırı doğrudan oyar; mürekkep oyuğa girer, pres kâğıdı içine bastırır.",
+"xfr": "Le burin creuse directement le cuivre ; l'encre reste dans le sillon et la presse l'en tire.",
+"xen": "A steel burin cuts straight into copper; ink stays in the groove and the press pulls it out."
+},
+"b-etc": {
+"m": "print",
+"tr": "asitli baskı",
+"fr": "eau-forte",
+"en": "etching",
+"xtr": "Mumlu levhaya iğneyle çizilir, çizgileri asit oyar; bu yüzden çizgi kalem gibi serbesttir.",
+"xfr": "On dessine à l'aiguille dans un vernis, puis l'acide creuse : le trait est libre comme au crayon.",
+"xen": "You draw with a needle through wax and acid bites the lines, so they are as free as pencil."
+},
+"b-dry": {
+"m": "print",
+"tr": "kuru kazı",
+"fr": "pointe sèche",
+"en": "drypoint",
+"xtr": "İğne metali kaldırır; kenardaki çapak mürekkep tutar ve kadifemsi bir çizgi verir. Çapak birkaç düzine baskıda ezilir.",
+"xfr": "La pointe soulève le métal ; ces barbes retiennent l'encre et donnent un trait velouté, vite usé.",
+"xen": "The needle raises a burr that holds ink and gives a velvety line, which wears out after a few dozen prints."
+},
+"b-aqu": {
+"m": "print",
+"tr": "aquatint",
+"fr": "aquatinte",
+"en": "aquatint",
+"xtr": "Levhaya yapıştırılan reçine tozunun arasını asit oyar; suluboya gibi düz gri ya da renkli alanlar çıkar.",
+"xfr": "L'acide mord entre les grains de résine et donne des plages de ton, comme un lavis.",
+"xen": "Acid bites between grains of resin and gives areas of tone, like a wash."
+},
+"b-mez": {
+"m": "print",
+"tr": "mezzotint",
+"fr": "manière noire",
+"en": "mezzotint",
+"xtr": "Levha baştan sona pürüzlendirilir, ışıklar kazınıp parlatılır: karanlıktan aydınlığa çalışılır.",
+"xfr": "La plaque est grainée partout, puis on racle les clairs : on va du noir vers la lumière.",
+"xen": "The whole plate is roughened, then lights are scraped smooth: you work from dark to light."
+},
+"b-car": {
+"m": "print",
+"tr": "karborundum mezzotint",
+"fr": "gravure au carborundum",
+"en": "carborundum mezzotint",
+"xtr": "Metal levha karborundum tozuyla pürüzlendirilir, sonra ışıklar parlatılır.",
+"xfr": "La plaque est grainée à la poudre de carborundum, puis on polit les clairs.",
+"xen": "The plate is roughened with carborundum grit and the lights are then burnished."
+},
+"b-lit": {
+"m": "print",
+"tr": "taşbaskı",
+"fr": "lithographie",
+"en": "lithograph",
+"xtr": "Kireçtaşına yağlı kalemle çizilir; ıslatılan taş suyu, çizgi ise mürekkebi tutar. Hiçbir şey oyulmaz.",
+"xfr": "On dessine au crayon gras sur le calcaire ; la pierre mouillée refuse l'encre, le gras la retient. Rien n'est creusé.",
+"xen": "You draw with greasy crayon on limestone; the wet stone repels ink and the grease holds it. Nothing is carved."
+},
+"b-chl": {
+"m": "print",
+"tr": "renkli taşbaskı",
+"fr": "lithographie en couleurs",
+"en": "colour lithograph",
+"xtr": "Her renk ayrı bir taştan basılır; bazı baskılarda on ya da daha çok taş kullanılır.",
+"xfr": "Chaque couleur vient d'une pierre différente ; il en faut parfois dix ou plus.",
+"xen": "Each colour comes from a separate stone; some prints need ten or more."
+},
+"b-scr": {
+"m": "print",
+"tr": "serigrafi (ipek baskı)",
+"fr": "sérigraphie",
+"en": "screenprint (silkscreen)",
+"xtr": "Boya gerilmiş ipeğin açık gözlerinden lastik bir rakleyle geçirilir; kapatılan yerler boş kalır.",
+"xfr": "La raclette pousse l'encre à travers la soie tendue ; les zones bouchées restent vides.",
+"xen": "A squeegee pushes ink through stretched silk; blocked areas stay empty."
+},
+"b-rel": {
+"m": "print",
+"tr": "çinko ya da kurşun klişeyle kabartma baskı",
+"fr": "gravure en relief sur zinc ou plomb",
+"en": "relief print from zinc or type metal",
+"xtr": "Yüzeyde kalan çizgi basılır, bu yüzden resim gazete harfleriyle aynı preste çıkar.",
+"xfr": "Le trait resté en relief s'imprime, dans la même presse que les caractères.",
+"xen": "The line left standing prints, so the picture runs through the same press as the type."
+},
+"b-lno": {
+"m": "print",
+"tr": "linolyum baskı",
+"fr": "linogravure",
+"en": "linocut",
+"xtr": "Yer muşambası olan linolyum yumuşaktır ve damarsızdır; sanatçılar onu 1900'lerin başında kullanmaya başladı.",
+"xfr": "Tendre et sans veines, ce revêtement de sol est adopté par les artistes au début du XXe siècle.",
+"xen": "Soft and without grain, this floor covering was taken up by artists in the early 1900s."
+},
+"b-lin": {
+"m": "print",
+"tr": "fotoğrafla aktarılmış çizgi klişe",
+"fr": "cliché au trait photomécanique",
+"en": "photomechanical line block",
+"xtr": "Mürekkepli çizim fotoğrafla metal klişeye geçirilir; oymacıya gerek kalmaz.",
+"xfr": "Le dessin à l'encre est reporté par photographie sur un cliché de métal, sans graveur.",
+"xen": "An ink drawing is transferred by photography to a metal block, with no engraver."
+},
+"b-whl": {
+"m": "print",
+"tr": "beyaz çizgili ağaç baskı (tek kalıp)",
+"fr": "bois à ligne blanche (une seule planche)",
+"en": "white-line woodcut (single block)",
+"xtr": "Bütün renkler tek kalıbın üstüne sürülür; aralarındaki oluklar beyaz çizgi olarak kalır.",
+"xfr": "Toutes les couleurs sont posées sur un seul bois ; les sillons restent blancs.",
+"xen": "All colours are painted on one block; the grooves between them stay white."
+}
+}
