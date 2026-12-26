@@ -9,6 +9,8 @@ if(DATA20){ Object.assign(NEAR18,DATA20.near); Object.assign(NEAR15,DATA20.near)
   DATA20.clusters.forEach(c=>{ if(CL[c.id]) return; c.pids=[]; c.allP=[]; K25[c.id]='trad'; c._r25={kind:'trad',core:[],r2:[],r3:[]};
     ['core','w2','w3'].forEach(k=>{ c[k]=(c[k]||[]).filter(id=>EW[id]); }); LEARN.clusters.push(c); CL[c.id]=c; if(DATA20.thumbs[c.id]) CL_THUMB[c.id]=DATA20.thumbs[c.id]; }); }
 tradQ=(tq=>function(c,w,flow,kind){ const id=tq(c,w,flow,kind); const q=id&&BANK.get(id); if(q&&c.br==='architecture') q.medium='arch'; return id; })(tradQ);
+/* ranges that start before the common era read in the user's language */
+if(DATA20) DATA20.clusters.forEach(c=>{ const m=/^-(\d+)–(\d+)$/.exec(c.yr); if(!m) return; const y=()=>({tr:`MÖ ${m[1]}–MS ${m[2]}`,fr:`${m[1]} av. J.-C.–${m[2]}`,en:`${m[1]} BCE–${m[2]}`})[S.lang]; [CL[c.id],EG[c.g]].forEach(o=>{ if(o) Object.defineProperty(o,'yr',{get:y,configurable:true,enumerable:true}); }); });
 /* checks for buildings: method or architect; century, decade or country; odd one out */
 { const mc=makeCheck; makeCheck=function(c){ if(!isPM(c)||c.br!=='architecture') return mc(c); const tw=twList(c).map(id=>EW[id]); const out=[]; const tp=()=>({topics:[c.g,'architecture']});
     const seen=new Set(); const fresh=l=>{ const a=l.filter(w=>!seen.has(w.id)); const w=rnd(a.length?a:l); if(w) seen.add(w.id); return w; };

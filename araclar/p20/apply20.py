@@ -7,7 +7,7 @@ def r(a,b,n=1):
 d=json.load(open(D+'/data20.json',encoding='utf8')); LG=('tr','fr','en')
 d['cc']={l.split('|')[0]:dict(zip(LG,l.rstrip('\n').split('|')[1:])) for l in open(D+'/countries20.txt',encoding='utf8')}
 j=open(D+'/learn32.js',encoding='utf8').read().replace('/*__DATA20__*/null',json.dumps(d,ensure_ascii=False,separators=(',',':')))
-h=h.replace('?v=31"','?v=32"'); r("APP_VER='v31'","APP_VER='v32'")
+h=h.replace('?v=31"','?v=32a"'); r("APP_VER='v31'","APP_VER='v32'")
 r("const PMB=['photo','newmedia','print'];","const PMB=['photo','newmedia','print','architecture','arch'];")
 m='/* ================= boot ================= */'; r(m,j+'\n'+m)
 open(REPO+'/index.html','w',encoding='utf8').write(h); print(len(h))
