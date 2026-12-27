@@ -43,6 +43,8 @@ function scope35(){ const s=S.scope; if(!s||s==='mix') return null; return TOPIC
 function go35(m){ const sc=scope35(); V.menu=false; if(m==='clusters'){ V.view='cllist'; render(); window.scrollTo({top:0}); return; }
   if(m==='learn'){ const c=clOf35(sc); if(c) startTopic('k:'+c.id); return; }
   if(m==='mix'){ startTopic(sc||'mix'); return; } if(!canMode(m,sc)) return; startTopic(sc&&!sc.startsWith('c:')?m+'@'+sc:m); }
+/* a question that has no text in the chosen language stays out (24 old ones have no English) */
+usable=(us=>function(q){ return us(q)&&(S.lang==='tr'||!!SAMPLE||!!(q&&q[S.lang])||!!(q&&!q.tr)); })(usable);
 /* "when?" could offer the same century twice */
 GEN.when=(g=>function(t,l){ for(let i=0;i<6;i++){ const q=g(t,l); if(!q) return q; if(['tr','fr','en'].every(lg=>!q[lg]||!q[lg].opts||new Set(q[lg].opts).size===q[lg].opts.length)) return q; } return null; })(GEN.when);
 /* ---------- 2) colours ---------- */

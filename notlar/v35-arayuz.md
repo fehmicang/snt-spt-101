@@ -21,4 +21,4 @@ Taban v34 (e6a9594). Soru bankası aynı; yalnızca `index.html` değişti (arac
 Bauhaus, De Stijl, Dada, Konstrüktivizm, Harlem, Sosyalist Gerçekçilik, Art Brut, CoBrA, Gutai, Fluxus, Fotogerçekçilik, Mono-ha, Dansaekhwa, D Grubu, Yeniler, 1914 Kuşağı, Türkiye çağdaş, Selçuklu ve Osmanlı dönemleri.
 
 ## v35b
-x-68-25, x-68-29, x-68-32: yinelenen şık "İtalyan Yeni Gerçekçiliği" ile değişti. 24 eski sorunun İngilizcesi hâlâ yok.
+x-68-25, x-68-29, x-68-32: yinelenen şık "İtalyan Yeni Gerçekçiliği" ile değişti. 24 eski sorunun İngilizcesi yok; v35c bunları İngilizce modda gizler.

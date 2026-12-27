@@ -325,7 +325,7 @@ main{max-width:1200px;margin:0 auto;padding:0 20px 120px}
   <div class="acts"><button id="sh-say">Dinle</button><button class="s" id="sh-s">★ Deftere ekle</button></div>
 </div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="data/katalog.js?v=35b"></script><script src="data/sorular-mimari.js?v=35b"></script><script src="data/sorular-resim.js?v=35b"></script><script src="data/sorular-heykel.js?v=35b"></script><script src="data/sorular-baski.js?v=35b"></script><script src="data/sorular-genel.js?v=35b"></script><script src="data/sorular-tasarim.js?v=35b"></script><script src="data/sorular-sahne.js?v=35b"></script><script src="data/sorular-yenimedya.js?v=35b"></script><script src="data/sorular-fotograf.js?v=35b"></script><script src="data/sorular-sinema.js?v=35b"></script><script src="data/sorular-animasyon.js?v=35b"></script>
+<script src="data/katalog.js?v=35c"></script><script src="data/sorular-mimari.js?v=35c"></script><script src="data/sorular-resim.js?v=35c"></script><script src="data/sorular-heykel.js?v=35c"></script><script src="data/sorular-baski.js?v=35c"></script><script src="data/sorular-genel.js?v=35c"></script><script src="data/sorular-tasarim.js?v=35c"></script><script src="data/sorular-sahne.js?v=35c"></script><script src="data/sorular-yenimedya.js?v=35c"></script><script src="data/sorular-fotograf.js?v=35c"></script><script src="data/sorular-sinema.js?v=35c"></script><script src="data/sorular-animasyon.js?v=35c"></script>
 <script>
 const WEB=true;
 const BANK_EXPORT=Object.assign({"atlasBank": 2, "artists": {}, "intros": {}, "exported": "2026-11-18T20:00:00.000Z"},{questions:window.BANKP||[]});
@@ -3927,6 +3927,8 @@ function scope35(){ const s=S.scope; if(!s||s==='mix') return null; return TOPIC
 function go35(m){ const sc=scope35(); V.menu=false; if(m==='clusters'){ V.view='cllist'; render(); window.scrollTo({top:0}); return; }
   if(m==='learn'){ const c=clOf35(sc); if(c) startTopic('k:'+c.id); return; }
   if(m==='mix'){ startTopic(sc||'mix'); return; } if(!canMode(m,sc)) return; startTopic(sc&&!sc.startsWith('c:')?m+'@'+sc:m); }
+/* a question that has no text in the chosen language stays out (24 old ones have no English) */
+usable=(us=>function(q){ return us(q)&&(S.lang==='tr'||!!SAMPLE||!!(q&&q[S.lang])||!!(q&&!q.tr)); })(usable);
 /* "when?" could offer the same century twice */
 GEN.when=(g=>function(t,l){ for(let i=0;i<6;i++){ const q=g(t,l); if(!q) return q; if(['tr','fr','en'].every(lg=>!q[lg]||!q[lg].opts||new Set(q[lg].opts).size===q[lg].opts.length)) return q; } return null; })(GEN.when);
 /* ---------- 2) colours ---------- */
