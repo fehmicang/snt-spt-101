@@ -1,0 +1,15 @@
+bauhaus:dada,socialistrealism,futurism,artdeco
+destijl:suprematism,dada,futurism,orphism
+dada:constructivism,destijl,cubism,expressionism
+constructivism:dada,harlem,cubism,orphism
+suprematism:destijl,dada,orphism,metaphysical
+harlem:dada,socialistrealism,muralism,artdeco
+socialistrealism:harlem,constructivism,muralism,newobjectivity
+artbrut:dada,harlem,surrealism,expressionism
+kusak1914:harlem,socialistrealism,orientalism,fauvism
+ot-classic:safavid,timurid,mughal,seljuk
+ot-late:ot-classic,mughal,safavid,timurid
+seljuk:ot-classic,safavid,timurid,mughal
+timurid:ot-classic,mughal,safavid,seljuk
+safavid:ot-classic,mughal,timurid,seljuk
+mughal:safavid,ot-classic,timurid,ot-late

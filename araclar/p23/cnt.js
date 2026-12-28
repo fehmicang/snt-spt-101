@@ -1,0 +1,2 @@
+(()=>{const F0={src:'https://img.test/a.jpg',r:1.33,w:1200,h:900};CAT.works.forEach(w=>{if(w.src)AUTO[w.src]=F0});
+return 'bauhaus destijl dada constructivism suprematism harlem socialistrealism artbrut kusak1914 ot-classic ot-late seljuk timurid safavid mughal cobra gutai fluxus photorealism monoha dansaekhwa dgrubu yeniler trcont ot-early'.split(' ').map(k=>{const ws=CAT.works.filter(w=>wFits(w,k)&&DET_MED.includes(w.m));return k+' detay '+ws.length+' zoom '+ws.filter(zoomWorkOK).length+' '+canMode('detail',k)+'/'+canMode('zoom',k)+' soru '+topicCount(k)}).join('\n')})()

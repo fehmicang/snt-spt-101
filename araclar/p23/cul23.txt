@@ -1,0 +1,9 @@
+sinosculpt|Çinli heykeltıraşlar ekibi|Équipe de sculpteurs chinois|Team of Chinese sculptors
+nakkas|Osmanlı saray nakkaşhanesi|Atelier de peinture du palais ottoman|Ottoman palace painting workshop
+iznik|İznik çini ustaları|Céramistes d'Iznik|Iznik potters
+seljukstone|Selçuklu taş ustaları|Sculpteurs seldjoukides|Seljuk stone carvers
+kubadabad|Selçuklu çini ustaları|Céramistes seldjoukides|Seljuk tile makers
+konyacarpet|Konyalı halı dokuyucuları|Tisserands de Konya|Weavers of Konya
+herat|Herat saray atölyesi|Atelier princier d'Hérat|Herat court workshop
+shiraz|Şiraz atölyesi|Atelier de Chiraz|Shiraz workshop
+tabriz|Tebriz saray atölyesi|Atelier royal de Tabriz|Tabriz royal workshop
