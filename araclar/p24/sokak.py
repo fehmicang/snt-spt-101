@@ -20,7 +20,10 @@ W=[ # id, sanatci, yil, malzeme, bolge, (tr,fr,en), (yer tr,fr,en), dosya
 ('kobra-etnias','eduardo-kobra',2016,'painting','americas',('Etnikler','Ethnies (Etnias)','Ethnicities (Etnias)'),('Porto Maravilha, Rio de Janeiro',)*3,'Mural Etnias, Panorama (Eduardo Kobra).jpg'),
 ('kobra-niemeyer','eduardo-kobra',2013,'painting','americas',('Oscar Niemeyer Portresi','Portrait d\'Oscar Niemeyer','Oscar Niemeyer'),('Paulista Caddesi, São Paulo','Avenue Paulista, São Paulo','Paulista Avenue, São Paulo'),'Oscar Niemeyer by Eduardo Kobra (mural, 2013).jpg'),
 ('gemeos-estrangeiro','os-gemeos',2009,'painting','americas',('Yabancı','L\'Étranger','O Estrangeiro (The Foreigner)'),('Vale do Anhangabaú, São Paulo (yıkıldı)','Vale do Anhangabaú, São Paulo (détruit)','Vale do Anhangabaú, São Paulo (demolished)'),'O Estrangeiro, graffiti por Os Gêmeos, Vale do Anhangabaú, São Paulo.jpg'),
-('invader-paris','invader',1998,'painting','europe',('Uzay İstilacıları (Paris mozaikleri)','Space Invaders (mosaïques de Paris)','Space Invaders (Paris mosaics)'),('Paris sokakları','Rues de Paris','Streets of Paris'),'Space Invader, Rue Villedo, Paris 2011.jpg'),
+('invader-paris','invader',1998,'painting','europe',('Uzay İstilacıları (Paris mozaikleri)','Space Invaders (mosaïques de Paris)','Space Invaders (Paris mosaics)'),('Paris sokakları','Rues de Paris','Streets of Paris'),'Space Invaders Paris.JPG'),
+('gemeos-lisboa','os-gemeos',2010,'painting','europe',('Lizbon Cephesi (Crono Projesi)','Façade de Lisbonne (projet Crono)','Lisbon Façade (Crono Project)'),('Lizbon','Lisbonne','Lisbon'),'Os Gêmeos.jpg'),
+('invader-whale','invader',2017,'painting','europe',('Málaga Balinası','La Baleine de Malaga','The Whale of Málaga'),('Málaga, İspanya','Malaga, Espagne','Málaga, Spain'),'La ballena de Málaga (Invader, 2017) 01.jpg'),
+('invader-bailaora','invader',2017,'painting','europe',('Flamenkocu','La Bailaora','La Bailaora (Flamenco Dancer)'),('Málaga, İspanya','Malaga, Espagne','Málaga, Spain'),'Bailaora in Santa María Street (Invader, 2017).jpg'),
 ('blek-sybille','blek-le-rat',1991,'painting','europe',('Sybille İçin (Leipzig Madonnası)','Pour Sybille (la Madone de Leipzig)','Pour Sybille (Leipzig Madonna)'),('Karl-Liebknecht-Straße, Leipzig',)*3,'Blek le Rat 1991 »Pour Sybille« in Leipzig.jpg'),
 ]
 L=['tr','fr','en']; o=[]
