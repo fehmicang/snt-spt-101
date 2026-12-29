@@ -36,7 +36,7 @@ const stem37=q=>q.type==='card'?'card':q.type==='mcq'&&!q.gk?'mcq':q.gk==='det'|
 function hist37(){ const s=S.session; const h={n:0,bid:{},sub:{},last:{},ac:{},al:{},st:[],txt:0}; if(!s) return h; const ids=s.list.concat(s.review||[]); ids.forEach(id=>add37(h,BANK.get(id))); return h; }
 function add37(h,q){ if(!q||q.type==='card') return h; const i=h.n++; const sb=subj37(q); sb.forEach(x=>{ h.sub[x]=(h.sub[x]||0)+1; h.last[x]=i; }); ans37(q).forEach(a=>{ h.ac[a]=(h.ac[a]||0)+1; h.al[a]=i; }); h.st.push(stem37(q)); if(!q.gen||q.id.includes('~')) h.bid[bid37(q)]=1; h.txt=sb.length?0:h.txt+1; return h; }
 function cost37(q,h,t){ let c=h.bid[bid37(q)]?70:0; if(isCat(q)&&narrow37(t)) return 999; const cl=clOf(t); if(cl&&!q.kom&&EG[cl.g]&&EG[cl.g].k==='ce'&&(q.gk==='where'||/hangi (şehir|ülke)|şehrindedir/.test((q.tr&&q.tr.q)||''))) return 999; const multi=(q.refs||[]).length>1;
-  subj37(q).forEach(x=>{ const n=h.sub[x]||0; if(!n) return; const gap=h.n-h.last[x]; const v=VIEWS[x]&&n<=VIEWS[x].length&&!multi; c+=(v?5:14)*n*(multi?.4:1)+(gap<=1?60:gap<=4?30:gap<=9?12:0)*(multi?.5:1); });
+  subj37(q).forEach(x=>{ const n=h.sub[x]||0; if(!n) return; const gap=h.n-h.last[x]; const v=VIEWS[x]&&n<=VIEWS[x].length&&!multi; c+=((v?5:14)*n+(h.left&&!multi?18:0))*(multi?.4:1)+(gap<=1?60:gap<=4?30:gap<=9?12:0)*(multi?.5:1); });
   ans37(q).forEach(a=>{ const n=h.ac[a]||0; if(!n) return; const gap=h.n-h.al[a]; c+=3*n+(gap<=1?40:gap<=3?10:0); });
   const st=stem37(q), k=h.st.length; if(h.st[k-1]===st) c+=st==='Bu eser kimin?'?6:11; if(h.st[k-2]===st) c+=4; if((q.type==='match'||q.type==='order')&&!q.gk) c+=12*h.st.filter(x=>x===st).length; if(!subj37(q).length) c+=5+12*h.txt; return c; }
 /* ---------- other angles of buildings and sculptures (Wikimedia Commons file numbers, resolved when shown) ---------- */
@@ -63,6 +63,8 @@ makeWarm=(mw=>function(c){ if(!isTrad(c)) return mw(c); const tw=twList(c); let 
 makeCheck=(mc=>function(c){ return mc(c).filter(id=>!isCat(BANK.get(id))); })(makeCheck);
 function order37(warm,check){ const h=hist37(); const L=warm.concat(check).map(id=>BANK.get(id)).filter(Boolean); const out=[]; while(L.length){ let b=0,bc=1e9; L.forEach((q,i)=>{ const c=cost37(q,h,S.session.topic)+(q.flow==='check'?4:0)+i*.1; if(c<bc){ bc=c; b=i; } }); const q=L.splice(b,1)[0]; add37(h,q); view37(q); out.push(q.id); } return out; }
 Object.assign(LT.tr,{qWarm:'Tanıştığın sanatçılardan biri: bu eser kimin?'}); Object.assign(LT.fr,{qWarm:'Un des artistes que tu viens de rencontrer : de qui est cette œuvre ?'}); Object.assign(LT.en,{qWarm:'One of the artists you just met: who made this work?'});
+/* inside a cluster the 3-day pause for seen works is lifted (a cluster can be replayed); within the round the ban stays */
+sibBlocked=(f=>function(r,x){ return f(r,x||!!clOf(S.session&&S.session.topic)); })(sibBlocked);
 /* ---------- the director: draws several questions, asks the one that repeats least ---------- */
 let PROBE=null, END37=0; const BANK_GC=id=>{ const q=BANK.get(id); if(q&&q.gen&&!(S.session&&S.session.list.includes(id))&&!GENQ[id]) BANK.delete(id); };
 const _nAns37=s=>Object.values(s.ans).filter(a=>a&&!a.card).length;
@@ -75,7 +77,7 @@ const odd37=q=>{ if(!isCat(q)||!q.tr||!q.tr.opts) return false; const w=EW[(q.re
 addToBank=(f=>function(q,s){ if(PROBE&&q&&q.id&&!BANK.has(q.id)) PROBE.add(q.id); return f(q,s); })(addToBank);
 genKeep=(f=>function(q){ if(!PROBE) f(q); })(genKeep);
 maybeCard=(f=>function(id){ return PROBE?null:f(id); })(maybeCard);
-organize=(f=>function(t){ const s=S.session; if(!s||PROBE) return f(t); const h=hist37(); const c=clOf(t); let best=null,bc=1e9; PROBE=new Set();
+organize=(f=>function(t){ const s=S.session; if(!s||PROBE) return f(t); const h=hist37(); const c=clOf(t); if(c) h.left=CAT.works.filter(w=>!h.sub[w.id]&&wFits(w,t)&&wImgOK(w)).length; let best=null,bc=1e9; PROBE=new Set();
   const see=id=>{ const q=id&&BANK.get(id); if(!q||s.list.includes(id)) return; let k=cost37(q,h,t); if(odd37(q)) k+=200; if(q.type==='card') k=900; if(k<bc){ bc=k; best=id; } };
   try{ const nk=s.list.filter(id=>(BANK.get(id)||{}).kom).length, okK=c&&nk<Math.floor(Math.max(0,h.n-8)/3); const share=okK&&h.n>9?.15:0; const go=(n,lim)=>{ for(let i=0;i<n&&bc>lim;i++){ try{ see(f(t)); }catch(e){} } };
     const wide=(n,lim)=>{ WIDE=wide37(c); try{ for(let i=0;i<n&&bc>lim;i++){ const k=rnd(['who','who','which','when','where']); let q=null; try{ q=GEN[k]&&GEN[k](t,Math.min(4,curLevel(t))); }catch(e){} if(q&&(q.refs||[]).length===1&&WIDE.has(q.refs[0])&&!S.seen[q.id]){ q.kom=1; addToBank(q,'gen9'); BANK.get(q.id).kom=1; see(q.id); } } } finally{ WIDE=null; } };
@@ -83,7 +85,7 @@ organize=(f=>function(t){ const s=S.session; if(!s||PROBE) return f(t); const h=
     /* everything has been asked: the least recent bank question of the topic comes back as a fresh copy */
     if(bc>=900||!best){ const L=candidates(t,false).filter(q=>!q.gen).slice(0,400); let b=null,x=1e9; L.forEach(q=>{ const k=cost37(q,h,t)+Math.random(); if(k<x){ x=k; b=q; } }); if(b&&x<bc){ best=s.list.includes(b.id)?fresh35(b.id):b.id; bc=x; } } }
   finally{ const P=PROBE; PROBE=null; P.forEach(id=>{ if(id!==best) BANK.delete(id); }); }
-  if(c&&bc>30&&!s.isReview&&Object.keys(s.ans).length>=10){ END37=1; BANK_GC(best); return null; } if(!best||bc>=900) return null; const q=BANK.get(best); if(q.gen) genKeep(q); view37(q); s.cost=(s.cost||[]).concat(Math.round(bc)).slice(-60); if(q.kom) return best; try{ return maybeCard(best)||best; }catch(e){ return best; } })(organize);
+  if(c&&bc>(h.left?48:30)&&!s.isReview&&Object.keys(s.ans).length>=10){ END37=1; BANK_GC(best); return null; } if(!best||bc>=900) return null; const q=BANK.get(best); if(q.gen) genKeep(q); view37(q); s.cost=(s.cost||[]).concat(Math.round(bc)).slice(-60); if(q.kom) return best; try{ return maybeCard(best)||best; }catch(e){ return best; } })(organize);
 /* label on comparison questions */
 const KOM={tr:'Karşılaştırma: aynı dönemden, kümenin dışından',fr:'Comparaison : même époque, hors du groupe',en:'Comparison: same period, outside the cluster'};
 renderQuiz=(r=>function(){ const x=r.apply(this,arguments); try{ const q=currentQ(); if(q&&q.kom&&V.view==='quiz'&&!V.waiting){ const h=document.querySelector('main .qbody h1, main .qbody .qtitle'); if(h&&!document.querySelector('.kom37')) h.insertAdjacentHTML('beforebegin',`<span class="sh kom37" style="margin-top:0">${esc(KOM[S.lang]||KOM.tr)}</span>`); } }catch(e){} return x; })(renderQuiz);
