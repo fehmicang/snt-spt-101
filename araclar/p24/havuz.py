@@ -7,7 +7,7 @@ EP={p['id']:p for p in C['people']}; EW={w['id']:w for w in C['works']}; EG=C['g
 rows=json.load(open(sys.argv[1])); met=json.load(open(sys.argv[2])) if len(sys.argv)>2 else {}
 TY={'Painting':'painting','Paintings':'painting','Print':'print','Sculpture':'sculpture','Photograph':'photo'}
 CAP={'painting':18,'sculpture':12,'print':12,'photo':16}
-BADT=re.compile(r"^untitled|^study\b|studies|title ?page|frontispiece|verso|recto|^unknown|\[plate|plate \d+ of|unidentified|copy after|attributed|fragment|colophon|text page|cover|wrapper|sheet of|sketchbook|album|page from|reproductive|signature|bookplate|ex libris|table of contents|advert|proof|preface|poem|letter|\bmap\b|coat of arms|ornament|alphabet|initial",re.I)
+BADT=re.compile(r"^untitled|^study\b|studies|title ?page|frontispiece|verso|reverse|obverse|recto|^unknown|\[plate|plate \d+ of|unidentified|copy after|attributed|fragment|colophon|text page|cover|wrapper|sheet of|sketchbook|album|page from|reproductive|signature|bookplate|ex libris|table of contents|advert|proof|preface|poem|letter|\bmap\b|coat of arms|ornament|alphabet|initial",re.I)
 SAFE={'movement','rper'}
 nt=lambda s:re.sub(r'[^a-z0-9]','',re.sub(r'\(.*?\)|\[.*?\]','',s.lower()))
 have=collections.defaultdict(set)
