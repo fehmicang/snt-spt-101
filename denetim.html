@@ -53,5 +53,6 @@ $('g').onclick=e=>{const c=e.target.closest('.c');if(!c)return;const i=c.dataset
 $('k').onclick=async()=>{const t='Alakasız görseller: '+Object.keys(bad).join(', ');try{await navigator.clipboard.writeText(t);$('k').textContent='Kopyalandı ✓';setTimeout(()=>$('k').textContent='Listeyi kopyala',1600)}catch(e){$('o').textContent=t}};
 $('s').innerHTML=`<option value="@">Müze havuzu (${H.length})</option><option value="!">İşaretlediklerim</option>`+opt.map(o=>`<option value="${esc(o[0])}">${esc(o[1])} (${o[2]})</option>`).join('');$('s').value=q.get('g')||'@';
 $('s').onchange=()=>{pg=0;pick();ciz()};$('p').onclick=()=>{if(pg>0){pg--;ciz();scrollTo(0,0)}};$('x').onclick=()=>{if((pg+1)*N<L.length){pg++;ciz();scrollTo(0,0)}};
+if(q.get('m'))document.querySelector('.bar').remove();
 if(q.get('m')==='tara')tara();else if(q.get('m')==='yukle')yukle();else if(q.get('m')==='met')met();else if(q.get('m')==='acilar')acilar();else if(!q.get('m')){pick();ciz()}
 </script></body></html>
