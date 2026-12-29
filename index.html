@@ -4056,7 +4056,7 @@ GEN.which=(g=>function(t,l){ return withBase(()=>g(t,l)); })(GEN.which);
 ['det','zoom'].forEach(k=>{ GEN[k]=(g=>function(t,l){ const q=g(t,l); if(!q||(q.dk||q.zk)!=='which') return q; return withBase(()=>g(t,l)); })(GEN[k]); });
 /* ---------- questions that only ask for the name of the group we are already in ---------- */
 const CATN=new Set(); { const nn=s=>String(s||'').toLowerCase().trim(); Object.values(EG).forEach(g=>g.n&&CATN.add(nn(g.n.tr))); Object.values(TOPIC_BY_KEY).forEach(t=>CATN.add(nn(t.tr))); }
-const CATM=/hang[iı][^?]*(akım|gelene|dönem|ekol|alanına|okul)|ne tür bir|akıma ya da sanat|(akıma|döneme|geleneğe|akımına|dönemine) aittir|^Akımları|^Bu akımları|^Gelenekleri|kendi akım/i;
+const CATM=/hang[iı][^?]*(akım|gelene|dönem|ekol|alanına|okul)|ne tür bir|akıma ya da sanat|(akıma|döneme|geleneğe|akımına|dönemine) aittir|^Akımları|^Bu akımları|^Gelenekleri|kendi akım|grubuna ait değil/i;
 const isCat=q=>{ if(!q||q.type==='card') return false; if(q._cat!==undefined) return q._cat; const t=q.tr||q.en||{}; let r=!!(q.mov||q.ck==='mov'||q.ck==='man'||q.dk==='mov'||q.zk==='mov'||['trad15','mov','smov','mov14','amov','cmov','rper','mat15'].includes(q.gk)||CATM.test(t.q||'')||/^Üçü aynı (dönem|yüzyıl|akım)/.test(t.q||''));
   if(!r&&t.opts) r=t.opts.filter(o=>CATN.has(String(o).toLowerCase().trim())).length>=3; try{ Object.defineProperty(q,'_cat',{value:r,enumerable:false,configurable:true}); }catch(e){} return r; };
 const clOf=t=>typeof t==='string'&&t.startsWith('k:')?CL[t.slice(2)]:null;
