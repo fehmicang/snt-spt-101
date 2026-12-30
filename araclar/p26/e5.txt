@@ -101,7 +101,7 @@ militao-piques|Militão Augusto de Azevedo|1862|Piques duvarı ve Ladeira da Mem
 waite|C. B. Waite|1904|Meksika mutfağında ocak|Fourneau dans une cuisine mexicaine|Brazier in a Mexican Kitchen|México|
 frisch-amazon|Albert Frisch|1867|Japurá Nehri'nde yük kanosu|Pirogue de marchandises sur le Japurá|Trading Canoe on the Japurá River|Amazonas|
 @f-color|photo|europe
-passet-hunter|Stéphane Passet|1913|Moğol avcı (otokrom)|Chasseur mongol (autochrome)|Mongolian Hunter (Autochrome)|Ulaanbaatar|||asia
+passet-hunter|Stéphane Passet|1913|Moğol avcı (otokrom)|Chasseur mongol (autochrome)|Mongolian Hunter (Autochrome)|Ulaanbaatar||||asia
 passet-rider|Stéphane Passet|1913|Bozkırda atlı (otokrom)|Cavalier dans la steppe (autochrome)|Rider on the Steppe (Autochrome)|Ulaanbaatar|
 leon-serb|Auguste Léon|1913|Prizren yakınında bayram giysili kadınlar (otokrom)|Femmes en habits de fête près de Prizren (autochrome)|Women in Festive Dress near Prizren (Autochrome)|Prizren|
 leon-kahn|Auguste Léon|1912|Mostar yakınında bir ev (otokrom)|Maison près de Mostar (autochrome)|House near Mostar (Autochrome)|Mostar|

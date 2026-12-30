@@ -47,3 +47,14 @@ Barranquilla Carnival|Barranquilla Karnavalı|Carnaval de Barranquilla
 Diola|Diola halkı|Peuple diola
 Mardi Gras Indians|Mardi Gras Indians (New Orleans)|Mardi Gras Indians (La Nouvelle-Orléans)
 Ottoman imperial press|Osmanlı devlet matbaası|Imprimerie impériale ottomane
+Ayutthaya Kingdom|Ayutthaya Krallığı|Royaume d'Ayutthaya
+Champa|Champa Krallığı|Royaume du Champa
+Singhasari kingdom|Singhasari Krallığı (Cava)|Royaume de Singhasari (Java)
+Srivijaya|Srivijaya Krallığı|Royaume de Srivijaya
+Sukhothai Kingdom|Sukhothai Krallığı|Royaume de Sukhothai
+Chitrashala Press|Chitrashala Basımevi (Pune)|Chitrashala Press (Pune)
+StyleGAN (NVIDIA)|StyleGAN (NVIDIA)|StyleGAN (NVIDIA)
+Neural style transfer|Sinir ağıyla üslup aktarımı|Transfert de style par réseau de neurones
+ART+COM studio|ART+COM stüdyosu (Berlin)|Studio ART+COM (Berlin)
+Bayreuth Festival|Bayreuth Şenliği|Festival de Bayreuth
+Weimar court theatre|Weimar Saray Tiyatrosu|Théâtre de la cour de Weimar

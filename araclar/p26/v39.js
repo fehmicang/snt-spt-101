@@ -16,3 +16,6 @@ loadView=(lv=>async function(q){ const ref=q.ik.slice(2,q.ik.lastIndexOf(':')), 
 /* stills and Commons numbers never go into the saved image cache under the same key as an older list */
 store=(st=>function(k,v){ if(k==='imgcache10'&&v){ const o={}; for(const x in v) if(!x.startsWith('V:')) o[x]=v[x]; v=o; } return st(k,v); })(store);
 Object.keys(AUTO).forEach(k=>{ if(k.startsWith('V:')) delete AUTO[k]; });
+/* one artist fills the cluster (Posada): the artist behind a "which / when" question no longer counts as a repeated answer */
+const MONO39={}; const mono39=c=>{ if(MONO39[c.id]===undefined){ const n={}; let t=0; CAT.works.forEach(w=>{ if(wFits(w,'k:'+c.id)){ t++; const k=(w.c||[])[0]; if(k) n[k]=(n[k]||0)+1; } }); MONO39[c.id]=t>=8&&Math.max(0,...Object.values(n))>t*.55; } return MONO39[c.id]; };
+ans37=(f=>function(q){ const c=!WIDE&&clOf(S.session&&S.session.topic); if(!c||!mono39(c)) return f(q); const e=q.en||q.tr||{}; return e.opts&&q.answer!=null?[n37(e.opts[q.answer])].filter(Boolean):[]; })(ans37);

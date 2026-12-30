@@ -25,14 +25,14 @@ def place(p):
     return dict.fromkeys(L,p)
 def slug(n): return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',n.replace('ı','i').replace('ł','l').replace('ø','o')).encode('ascii','ignore').decode().lower()).strip('-')
 def per(y): return next((k for m,k in [(500,'ancient'),(1400,'medieval'),(1600,'renaissance'),(1800,'baroque'),(1900,'c19'),(1945,'modern'),(1990,'postwar')] if y<m),'contemporary')
-RT=dict(europe='r-europe',namerica='r-namerica',asia='r-fareast',anatolia='r-anatolia',americas='r-latam',islam='r-islam',southasia='r-southasia',africa='r-africa',middleeast='r-islam',world='r-other')
+RT=dict(europe='r-europe',namerica='r-namerica',asia='r-fareast',anatolia='r-anatolia',americas='r-latam',islam='r-islam',southasia='r-southasia',africa='r-africa',middleeast='r-islam',world='r-other',oceania='r-other')
 ROLE=dict(sculpture='sculptor',arch='architect',design='designer',photo='photographer')
 WC={'Florence':'florence','Berlin':'berlin','Dessau':'dessau','Tokyo':'tokyo','Kyoto':'kyoto','Petra':'petra','Cusco':'cusco','Rio de Janeiro':'rio','São Paulo':'saopaulo','Brasília':'brasilia','Ankara':'ankara','İstanbul':'istanbul','Barcelona':'barcelona','Paris':'paris'}
 # taninan eserler (seviye 2); digerleri 4, kulture bagli olanlar 3
 LV2=set('hohle-fels laussel urfa-man catalhoyuk-seated lewis-chessmen brunswick-lion idia-head mausolus artemision-jockey spinario farnese-bull ankara-palas ziraat-hq pitti strozzi casa-vicens arc-triomf niteroi luxor ad-deir ginkakuji ollantaytambo nuremberg-chronicle moka lettera22 miura isetta tizio manesse orangerie vence minimoog mellotron tr808 dx7 google-glass verity mexico68 lange-la mayakovskaya kabuki guerrilla-girls burning-man graham'.split())
 TRAD={'pf-asia','pf-mask','pf-tr'}
 E={}
-for f in ['e1','e2','e3','e4','e5']:
+for f in ['e1','e2','e3','e4','e5','e6']:
     for l in open(f'{D}/{f}.txt',encoding='utf8'):
         l=l.rstrip('\n')
         if not l: continue
@@ -40,13 +40,16 @@ for f in ['e1','e2','e3','e4','e5']:
         p=l.split('|'); E[p[0]]=(g,p+['']*4)
 def src(f,w=1200): return f'https://commons.wikimedia.org/wiki/Special:FilePath/{urllib.parse.quote(f,safe="")}?width={w}'
 WIKI={'arbus-grenade':1,'sherman96':1,'sherman153':1,'sherman-153':1,'wall-pfw':1,'wall-dead':1,'serrano-pc':1,'sherman48':1,'sherman93':1}
+NEREDE={'namerica':'chicago1933 newyork1939 panama1915 macmurtrie wooden-mirror novachord sackbut rca-mk2 buchla100 minimoog arp2600 bay-lights nauman-neon sensorama eyephone power-glove google-glass vive stalacpipe trimpin sonic-bloom guerrilla-girls burning-man billion-rising mardigras-indians kwakiutl rubins-stainless irwin-scrim pulse-front dx7 echelman-she graham',
+ 'americas':'mexico68 madres barranquilla venado graham-inhotim','asia':'tr808 psvr cloudgate-cursive','southasia':'schmitz-gupta','africa':'gule makishi kumpo','oceania':'baining asaro','middleeast':'echad'}
+NER={k:r for r,v in NEREDE.items() for k in v.split()}
 W=[];P={};V={};GI=[]
 for k,((g,m,r),p) in E.items():
     wiki=p[7][5:] if p[7].startswith('WIKI:') and k in WIKI else None
-    if (k not in SEC and not wiki) or k in('articulated-intersect','nek-chand'): continue
+    if (k not in SEC and not wiki) or k in('articulated-intersect','nek-chand','strandbeest'): continue
     who,y,t,fr,en=p[1],int(p[2]),p[3],p[4],p[5]
     fr=t if fr=='=' else fr; en=fr if en=='=' else en
-    m=p[9] or m; r=p[10] or r
+    m=p[9] or m; r=p[10] or r; r=NER.get(k,'europe') if r=='world' else r
     # tasarimdaki afis/kitap ortamlari ana mecrada kalir
     w=dict(id='w:'+k,t=dict(tr=t,fr=fr,en=en),y=y,yp=1,m=m,r=r,g=[per(y),g],lv=2 if k in LV2 else 3 if who[0]=='=' else 4)
     if g.startswith('ce-'): w['g']=[per(y)]; w['ce']=g
@@ -71,7 +74,7 @@ for k,((g,m,r),p) in E.items():
     topics=w['g']+[m]+([w['ce']] if 'ce' in w else [])+[RT[r]]; w['tp']=list(dict.fromkeys(topics)); W.append(w)
 # var olan eserlere yeni acilar ve ek kumeler
 V.update({'mehter':[76601594,185068077],'sema':[146785652],'zeybek':[162887861]})
-TAG={'rock-garden':'in-obj','articulated-intersect':'n-robot','wrapped-reichstag':'in-thr','arc-wrapped':'in-thr','soto-penetrable':'in-per','cadillac-ranch':'in-obj','sacco':'d-ital','isotype':'d-type2','tres-riches-heures-du-duc-de-berry':'d-mbook','rani-ki-vav':'s-ind','neue-nationalgalerie':'ce-bau'}
+TAG={'strandbeest':'n-kin','rock-garden':'in-obj','articulated-intersect':'n-robot','wrapped-reichstag':'in-thr','arc-wrapped':'in-thr','soto-penetrable':'in-per','cadillac-ranch':'in-obj','sacco':'d-ital','isotype':'d-type2','tres-riches-heures-du-duc-de-berry':'d-mbook','rani-ki-vav':'s-ind','neue-nationalgalerie':'ce-bau'}
 o=dict(works=W,people=list(P.values()),views=V,tag=TAG)
 open(R+'/data/guclendirme.js','w',encoding='utf8').write('window.GUCLU='+json.dumps(o,ensure_ascii=False,separators=(',',':'))+';\n')
 print(len(W),'eser',len(P),'yeni kisi',sum(map(len,V.values())),'ek aci'); print('kisiler.txt fazlasi:',[k for k in WHY if 'p:'+slug(k) not in P and k not in N])
