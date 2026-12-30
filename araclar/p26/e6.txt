@@ -3,7 +3,7 @@ velde-chair|Henry van de Velde|1895|Bloemenwerf sandalyesi|Chaise Bloemenwerf|Bl
 velde-service|Henry van de Velde|1903|Gümüş kahve ve çay takımı|Service à café et à thé en argent|Silver Coffee and Tea Service|Hessisches Landesmuseum, Darmstadt|x
 demorgan-dragon|William De Morgan|1885|Mavi Ejderha çinisi|Carreaux au dragon bleu|Blue Dragon Tiles||x
 lalique-dragonfly|René Lalique|1897|Yusufçuk kadın broşu|La Femme libellule|Dragonfly Woman Corsage Ornament|Museu Calouste Gulbenkian, Lisbon|Lalique dragonfly corsage ornament Gulbenkian
-galle-vase|Émile Gallé|1900|Bitki desenli cam vazo|Vase à décor végétal|Glass Vase with Plant Decoration||Émile Gallé vase glass museum
+galle-vase|Émile Gallé|1896|Bitki desenli cam vazo|Vase à décor végétal|Glass Vase with Plant Decoration||Émile Gallé vase glass museum
 majorelle-lamp|Louis Majorelle|1903|Nilüfer masa lambası|Lampe Nénuphar|Water Lily Lamp|Musée de l'École de Nancy|Majorelle Daum lampe nénuphar
 fouquet-shop|Alphonse Mucha|1901|Fouquet mücevher dükkânı|La bijouterie Fouquet|Fouquet Jewellery Shop|Musée Carnavalet, Paris|bijouterie Fouquet Mucha Carnavalet
 demorgan-tile|William De Morgan|1880|Boyalı çini pano|Panneau de carreaux peints|Painted Tile Panel|London|William De Morgan tile panel
@@ -44,7 +44,7 @@ strandbeest|Theo Jansen|2005|Strandbeest|=|=|Den Haag|Strandbeest Theo Jansen be
 lye-waterwhirler|Len Lye|2006|Su Döndüren|=|Water Whirler|Wellington|Len Lye Water Whirler Wellington|||oceania
 kinetic-rain|=ART+COM studio|2012|Kinetik Yağmur|Pluie cinétique|Kinetic Rain|Singapore|Kinetic Rain Changi Airport|||asia
 agam-fountain|Yaacov Agam|1986|Ateş ve Su Çeşmesi|Fontaine Feu et Eau|Fire and Water Fountain|Tel Aviv|Agam fountain Dizengoff Tel Aviv|||middleeast
-prentice-kinetic|Tim Prentice|2005|Rüzgârda asılı levhalar|Plaques suspendues au vent|Hanging Plates in the Wind||Tim Prentice kinetic sculpture|||namerica
+prentice-kinetic|Tim Prentice|2005|Aurora Place kinetik heykeli|Sculpture cinétique d'Aurora Place|Aurora Place Kinetic Sculpture|Sydney|Tim Prentice kinetic sculpture|||namerica
 rickey-berlin|George Rickey|1969|Dört Dikey Kare|Quatre carrés|Four Squares in Square Arrangement|Berlin|George Rickey vier Vierecke im Geviert Berlin|||europe
 @p-bar|print|europe
 callot-anthony|Jacques Callot|1635|Aziz Antonius'un Ayartılması|La Tentation de saint Antoine|The Temptation of Saint Anthony||Callot Temptation Saint Anthony etching

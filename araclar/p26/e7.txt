@@ -1,0 +1,46 @@
+@ce-chi|arch|namerica
+fisher-bldg|Daniel Burnham|1896|Fisher Binası|=|Fisher Building|Chicago|x
+old-colony|William Holabird|1894|Old Colony Binası|Old Colony Building|=|Chicago|x
+unity-temple|Frank Lloyd Wright|1908|Unity Temple|=|=|Oak Park, Illinois|x
+wright-studio|Frank Lloyd Wright|1889|Wright'ın evi ve atölyesi|Maison et atelier de Wright|Wright Home and Studio|Oak Park, Illinois|x
+guaranty|Louis Sullivan|1896|Guaranty Binası|Guaranty Building|=|Buffalo, New York|x
+manhattan-bldg|William Le Baron Jenney|1891|Manhattan Binası|Manhattan Building|=|Chicago|x
+charnley|Louis Sullivan|1892|Charnley Evi|Maison Charnley|Charnley House|Chicago|x
+owatonna|Louis Sullivan|1908|Ulusal Çiftçiler Bankası|Banque nationale des fermiers|National Farmers' Bank|Owatonna, Minnesota|x
+@in-pub|sculpture|namerica
+cupid-span|Claes Oldenburg and Coosje van Bruggen|2002|Aşk Tanrısının Yayı|L'Arc de Cupidon|Cupid's Span|San Francisco|x
+love-indiana|Robert Indiana|1970|LOVE (heykel)|LOVE (sculpture)|=||x
+urban-light|Chris Burden|2008|Kent Işığı|=|Urban Light|LACMA, Los Angeles|x
+@d-mid|design|europe
+ant-chair|Arne Jacobsen|1952|Karınca Sandalye|Chaise Fourmi|Ant Chair||x
+tulip-chair|Eero Saarinen|1956|Lale Sandalye|Chaise Tulipe|Tulip Chair||x|||namerica
+womb-chair|Eero Saarinen|1948|Womb Koltuk|Fauteuil Womb|Womb Chair||x|||namerica
+diamond-chair|Harry Bertoia|1952|Elmas Koltuk|Fauteuil Diamond|Diamond Chair||x|||namerica
+marshmallow|George Nelson|1956|Marshmallow Kanepe|Canapé Marshmallow|Marshmallow Sofa||x|||namerica
+ball-clock|George Nelson|1948|Toplu saat|Horloge à boules|Ball Clock||x|||namerica
+artichoke|Poul Henningsen|1958|Enginar Lamba|Lampe Artichaut|PH Artichoke Lamp||x
+noguchi-table|Isamu Noguchi|1947|Noguchi sehpası|Table basse Noguchi|Noguchi Coffee Table||x|||namerica
+bubble-chair|Eero Aarnio|1968|Baloncuk Koltuk|Fauteuil Bulle|Bubble Chair||x
+wegner-round|Hans J. Wegner|1949|Yuvarlak Sandalye|Chaise ronde|The Round Chair||x
+flowerpot|Verner Panton|1968|Saksı lambaları|Lampes Flowerpot|Flowerpot Lamps||x
+@n-proj|newmedia|europe
+lyon-lights|=Festival of Lights, Lyon|2008|Işık Bayramı, Lyon|Fête des Lumières, Lyon|Festival of Lights, Lyon|Lyon|x
+atelier-lumieres|=Culturespaces|2018|Işık Atölyesi|Atelier des Lumières|=|Paris|x
+giza-sound|=Giza Sound and Light Show|1961|Gize ses ve ışık gösterisi|Son et lumière de Gizeh|Giza Sound and Light Show|Giza|x|||middleeast
+sphere-vegas|=Sphere Entertainment|2023|Las Vegas Küresi|La Sphère de Las Vegas|Las Vegas Sphere|Las Vegas|x|||namerica
+tokyo-station|=Caretta Shiodome|2013|Caretta Shiodome ışıkları|Illuminations de Caretta Shiodome|Caretta Shiodome Illuminations|Tokyo|x|||asia
+@d-couture|design|europe
+schiap-1939|Elsa Schiaparelli|1939|Mor gece elbisesi|Robe du soir violette|Purple Evening Dress||x
+schiap-tears|Elsa Schiaparelli|1938|Gözyaşı elbisesi (Dalí ile)|Robe aux larmes (avec Dalí)|Tears Dress (with Dalí)|Philadelphia Museum of Art|x
+dior-bar|Christian Dior|1947|Bar takımı (New Look)|Tailleur Bar (New Look)|Bar Suit (New Look)||x
+courreges-coat|André Courrèges|1966|Uzay çağı elbise ve palto|Robe et manteau de l'ère spatiale|Space Age Dress and Coat|RISD Museum, Providence|x
+rabanne|Paco Rabanne|1967|Plakalı elbise|Robe en plaques|Dress of Linked Plates||x
+callot-green|Callot Soeurs|1925|Yeşil püsküllü elbise|Robe verte à franges|Green Fringed Dress||x
+doucet-visit|Jacques Doucet|1900|Ziyaret elbisesi|Robe de visite|Visiting Dress|The Met, New York|x
+gres-1948|Madame Grès|1948|Pileli elbise|Robe plissée|Pleated Dress||x
+paquin-1926|Jeanne Paquin|1926|Sarı şifon gece elbisesi|Robe du soir en mousseline jaune|Yellow Chiffon Evening Dress||x
+@d-mod|design|europe
+paimio|Alvar Aalto|1932|Paimio Koltuk|Fauteuil Paimio|Paimio Chair||x
+stool60|Alvar Aalto|1933|Tabure 60|Tabouret 60|Stool 60||x
+mr-chair|Ludwig Mies van der Rohe|1927|MR Sandalye|Chaise MR|MR Chair||x
+lc2|Charlotte Perriand|1928|LC2 Koltuk|Fauteuil LC2|LC2 Armchair||x

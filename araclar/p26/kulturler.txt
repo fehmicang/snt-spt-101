@@ -58,3 +58,8 @@ Neural style transfer|Sinir ağıyla üslup aktarımı|Transfert de style par r�
 ART+COM studio|ART+COM stüdyosu (Berlin)|Studio ART+COM (Berlin)
 Bayreuth Festival|Bayreuth Şenliği|Festival de Bayreuth
 Weimar court theatre|Weimar Saray Tiyatrosu|Théâtre de la cour de Weimar
+Festival of Lights, Lyon|Lyon Işık Bayramı|Fête des Lumières de Lyon
+Culturespaces|Culturespaces|Culturespaces
+Giza Sound and Light Show|Gize ses ve ışık gösterisi|Son et lumière de Gizeh
+Sphere Entertainment|Sphere Entertainment|Sphere Entertainment
+Caretta Shiodome|Caretta Shiodome|Caretta Shiodome

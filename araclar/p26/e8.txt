@@ -1,0 +1,9 @@
+@s-mes|sculpture|middleeast
+bull-lyre|=Sumer|-2600|Ur'dan altın boğa başı (lir)|Tête de taureau en or, lyre d'Ur|Golden Bull's Head from a Lyre of Ur|British Museum, London|x
+ishtar-lion|=Babylonia|-575|Tören Yolu'nun yürüyen aslanı|Lion passant de la Voie processionnelle|Striding Lion of the Processional Way|Pergamonmuseum, Berlin|x
+ebih-il|=Sumer|-2400|Ebih-İl heykeli|Statue d'Ebih-Il|Statue of Ebih-Il|Musée du Louvre, Paris|x
+susa-archers|=Achaemenid Persia|-510|Susa okçuları|Frise des archers de Suse|Archers of Susa|Musée du Louvre, Paris|x
+lion-bull|=Achaemenid Persia|-500|Boğaya saldıran aslan (Persepolis)|Lion attaquant un taureau (Persépolis)|Lion Attacking a Bull (Persepolis)|Persepolis|x
+@s-egy|sculpture|africa
+senusret-head|=Ancient Egypt|-1850|III. Senusret'in başı|Tête de Sésostris III|Head of Senusret III|Luxor Museum|x
+amenhotep-hapu|=Ancient Egypt|-1370|Hapu oğlu Amenhotep yazıcı olarak|Amenhotep fils de Hapou en scribe|Amenhotep Son of Hapu as a Scribe|Luxor Museum|x

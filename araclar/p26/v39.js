@@ -19,3 +19,8 @@ Object.keys(AUTO).forEach(k=>{ if(k.startsWith('V:')) delete AUTO[k]; });
 /* one artist fills the cluster (Posada): the artist behind a "which / when" question no longer counts as a repeated answer */
 const MONO39={}; const mono39=c=>{ if(MONO39[c.id]===undefined){ const n={}; let t=0; CAT.works.forEach(w=>{ if(wFits(w,'k:'+c.id)){ t++; const k=(w.c||[])[0]; if(k) n[k]=(n[k]||0)+1; } }); MONO39[c.id]=t>=8&&Math.max(0,...Object.values(n))>t*.55; } return MONO39[c.id]; };
 ans37=(f=>function(q){ const c=!WIDE&&clOf(S.session&&S.session.topic); if(!c||!mono39(c)) return f(q); const e=q.en||q.tr||{}; return e.opts&&q.answer!=null?[n37(e.opts[q.answer])].filter(Boolean):[]; })(ans37);
+/* a round only ends early when every work of the cluster has been shown and at least 16 different works were on screen;
+   until then an unseen work is asked directly, first from the cluster, then a neighbour with the comparison label */
+organize=(f=>function(t){ const id=f(t); if(id||!END37||PROBE) return id; const c=clOf(t), s=S.session; if(!c||!s) return id; const h=hist37(); let kom=0, L=shuffle(CAT.works.filter(w=>!h.sub[w.id]&&wFits(w,t)&&wImgOK(w))); if(!L.length&&Object.keys(h.sub).length<17){ kom=1; L=shuffle([...wide37(c)].map(x=>EW[x]).filter(w=>w&&!h.sub[w.id]&&wImgOK(w))); } let b=null, bc=1e9; const tried=[];
+  for(const w of L.slice(0,8)){ const i=on37(c,w,shuffle(['which','who','when','where'])); const q=i&&BANK.get(i); if(!q||s.list.includes(i)) continue; delete q.flow; const k=cost37(q,h,t); tried.push(i); if(k<bc){ bc=k; b=i; } }
+  tried.forEach(i=>{ if(i!==b){ delete GENQ[i]; BANK_GC(i); } }); if(!b||bc>90) return id; END37=0; const q=BANK.get(b); if(kom) q.kom=1; view37(q); return b; })(organize);

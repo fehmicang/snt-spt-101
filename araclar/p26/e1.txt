@@ -20,7 +20,7 @@ lewis-chessmen|=Romanesque Europe|1150|Lewis satranç taşları|Les Figurines de
 renier-font|Renier de Huy|1118|Liège vaftiz kurnası|Les Fonts baptismaux de Liège|Baptismal Font of Liège|Église Saint-Barthélemy, Liège|fonts baptismaux Saint-Barthélemy Liège
 conques-tympanum|=Romanesque Europe|1110|Conques Kıyamet Günü timpanonu|Tympan du Jugement dernier de Conques|Last Judgement tympanum, Conques|Conques|Conques tympan Jugement dernier
 @s-afr|sculpture|africa
-idia-head|=Kingdom of Benin|1520|Ana Kraliçe İdia'nın bronz başı|Tête en bronze de la reine mère Idia|Bronze Head of Queen Idia|British Museum, London; Ethnologisches Museum|Bronze head Queen Idia Benin
+idia-head|=Kingdom of Benin|1520|Ana Kraliçe İdia'nın bronz başı|Tête en bronze de la reine mère Idia|Bronze Head of Queen Idia|British Museum, London|Bronze head Queen Idia Benin
 tada-figure|=Ife (Yoruba)|1300|Tada'nın oturan figürü|La Figure assise de Tada|Seated Figure from Tada|National Museum, Lagos|Tada seated figure Ife copper
 buli-stool|=Luba people|1880|Karyatidli tabure (Buli Ustası)|Tabouret à cariatide (Maître de Buli)|Caryatid Stool (Buli Master)|The Metropolitan Museum of Art, New York|Luba caryatid stool Buli
 chibinda-ilunga|=Chokwe people|1850|Avcı kahraman Chibinda Ilunga|Le Héros chasseur Chibinda Ilunga|Hunter hero Chibinda Ilunga|Kimbell Art Museum, Fort Worth|Chibinda Ilunga Chokwe
