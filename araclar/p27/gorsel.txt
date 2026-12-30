@@ -38,7 +38,7 @@ argile|61807120|marbre;bronze;verre
 bois|22478177|marbre;verre;bronze
 moule|2032394|socle;ciseau;cadre
 pierre|133096|bois;bronze;verre
-voile|176648749|aile;crâne;torse
+voile|176648749|aile;crâne;bougie
 héros|134406942|déesse;danseuse;ange
 aquarelle|21866146|gravure;mosaïque;fresque
 dessin|11230253|mosaïque;vitrail;collage
@@ -108,6 +108,6 @@ naufrage|17456087|bataille;conte;pèlerinage
 danseuse|99773734|paysan;roi;ange
 dieu|57997345|paysan;roi;ange
 paysan|20111149|
-aile|198693125|crâne;voile;torse
+aile|198693125|crâne;voile;bougie
 empâtement|34321054|
 regard|58524042|
