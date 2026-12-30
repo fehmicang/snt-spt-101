@@ -1,0 +1,173 @@
+@ce-ank|arch|anatolia
+ankara-palas|Mimar Kemaleddin|1928|Ankara Palas|=|=|Ankara|Ankara Palas
+turk-ocagi|Arif Hikmet Koyunoğlu|1930|Türk Ocağı (Devlet Resim ve Heykel Müzesi)|Foyer turc (musée de Peinture et de Sculpture)|Turkish Hearth (State Art and Sculpture Museum)|Ankara|Ankara Resim ve Heykel Müzesi
+ziraat-hq|Giulio Mongeri|1929|Ziraat Bankası Genel Müdürlüğü|Siège de la Ziraat Bankası|Ziraat Bank Headquarters|Ankara|Ziraat Bankası Ulus Ankara Mongeri
+isbank-ulus|Giulio Mongeri|1929|İş Bankası, Ulus|İş Bankası, Ulus|İş Bankası Building, Ulus|Ankara|İş Bankası müzesi Ulus Ankara
+sirkeci-post|Vedat Tek|1909|Büyük Postane|La Grande Poste d'Istanbul|Istanbul Grand Post Office|İstanbul|Büyük Postane Sirkeci
+tayyare-apt|Mimar Kemaleddin|1922|Harikzedegan (Tayyare) Apartmanları|Immeubles Harikzedegan (Tayyare)|Harikzedegan (Tayyare) Apartments|İstanbul|Tayyare Apartmanları Laleli
+first-parliament|Hasip Bey|1920|I. TBMM Binası|Première Assemblée nationale|First Parliament Building|Ankara|Kurtuluş Savaşı Müzesi Ankara building
+dtcf|Bruno Taut|1940|Dil ve Tarih-Coğrafya Fakültesi|Faculté des lettres d'Ankara|Faculty of Languages, History and Geography|Ankara|Dil ve Tarih Coğrafya Fakültesi Ankara
+haydarpasa-pier|Vedat Tek|1917|Haydarpaşa Vapur İskelesi|L'Embarcadère de Haydarpaşa|Haydarpaşa Ferry Terminal|İstanbul|Haydarpaşa iskelesi
+bebek-mosque|Mimar Kemaleddin|1913|Bebek Camii|La Mosquée de Bebek|Bebek Mosque|İstanbul|Bebek Camii
+@ce-flo|arch|europe
+santo-spirito|Filippo Brunelleschi|1487|Santo Spirito Bazilikası|La Basilique Santo Spirito|Basilica of Santo Spirito|Florence|Santo Spirito Firenze interior
+pitti|Luca Fancelli|1458|Pitti Sarayı|Le Palais Pitti|Palazzo Pitti|Florence|Palazzo Pitti Firenze facade
+san-marco-library|Michelozzo|1444|San Marco Manastırı kütüphanesi|La Bibliothèque de San Marco|Library of San Marco|Florence|San Marco Firenze biblioteca Michelozzo
+prato-carceri|Giuliano da Sangallo|1495|Santa Maria delle Carceri|=|=|Prato|Santa Maria delle Carceri Prato
+strozzi|Benedetto da Maiano|1489|Strozzi Sarayı|Le Palais Strozzi|Palazzo Strozzi|Florence|Palazzo Strozzi Firenze
+rucellai-sepulchre|Leon Battista Alberti|1467|Rucellai Kutsal Mezar Tapınakçığı|Le Tempietto Rucellai du Saint-Sépulcre|Rucellai Holy Sepulchre|Florence|Tempietto Santo Sepolcro Rucellai
+gondi|Giuliano da Sangallo|1490|Gondi Sarayı|Le Palais Gondi|Palazzo Gondi|Florence|Palazzo Gondi Firenze
+@ce-bcn|arch|europe
+casa-vicens|Antoni Gaudí|1885|Casa Vicens|=|=|Barcelona|Casa Vicens
+bellesguard|Antoni Gaudí|1909|Bellesguard Kulesi|Tour Bellesguard|Bellesguard|Barcelona|Bellesguard Gaudí
+casa-calvet|Antoni Gaudí|1900|Casa Calvet|=|=|Barcelona|Casa Calvet
+tres-dragons|Lluís Domènech i Montaner|1888|Üç Ejderha Şatosu|Le Château des Trois Dragons|Castle of the Three Dragons|Barcelona|Castell dels Tres Dragons
+lleo-morera|Lluís Domènech i Montaner|1905|Casa Lleó Morera|=|=|Barcelona|Casa Lleó Morera
+casaramona|Josep Puig i Cadafalch|1911|Casaramona Fabrikası (CaixaForum)|L'Usine Casaramona (CaixaForum)|Casaramona Factory (CaixaForum)|Barcelona|Fàbrica Casaramona CaixaForum
+palau-macaya|Josep Puig i Cadafalch|1901|Palau Macaya|=|=|Barcelona|Palau Macaya
+arc-triomf|Josep Vilaseca|1888|Barselona Zafer Takı|L'Arc de triomphe de Barcelone|Arc de Triomf|Barcelona|Arc de Triomf Barcelona
+@ce-bau|arch|europe
+haus-am-horn|Georg Muche|1923|Haus am Horn|=|=|Weimar|Haus am Horn Weimar
+march-dead|Walter Gropius|1922|Mart Şehitleri Anıtı|Monument aux morts de Mars|Monument to the March Dead|Weimar|Denkmal der Märzgefallenen Weimar
+arbeitsamt-dessau|Walter Gropius|1929|Dessau İş Bulma Kurumu|L'Office du travail de Dessau|Dessau Employment Office|Dessau|Arbeitsamt Dessau Gropius
+kornhaus|Carl Fieger|1930|Kornhaus lokantası|Le Restaurant Kornhaus|Kornhaus Restaurant|Dessau|Kornhaus Dessau
+onkel-tom|Bruno Taut|1931|Tom Amca'nın Kulübesi Sitesi|La Cité de l'Oncle Tom|Uncle Tom's Cabin Estate|Berlin|Waldsiedlung Zehlendorf Onkel Toms Hütte Taut
+mossehaus|Erich Mendelsohn|1923|Mossehaus|=|=|Berlin|Mossehaus Berlin
+schocken-chemnitz|Erich Mendelsohn|1930|Schocken Mağazası|Le Grand Magasin Schocken|Schocken Department Store|Chemnitz|Kaufhaus Schocken Chemnitz
+@ce-bra|arch|americas
+canoas|Oscar Niemeyer|1953|Canoas Evi|La Maison de Canoas|Casa das Canoas|Rio de Janeiro|Casa das Canoas Niemeyer
+niteroi|Oscar Niemeyer|1996|Niterói Çağdaş Sanat Müzesi|Le Musée d'art contemporain de Niterói|Niterói Contemporary Art Museum|Niterói|MAC Niterói Niemeyer
+itamaraty|Oscar Niemeyer|1970|Itamaraty Sarayı|Le Palais Itamaraty|Itamaraty Palace|Brasília|Palácio Itamaraty Brasília
+pedregulho|Affonso Eduardo Reidy|1952|Pedregulho Toplu Konutu|L'Ensemble Pedregulho|Pedregulho Housing Complex|Rio de Janeiro|Conjunto Pedregulho Reidy
+casa-vidro|Lina Bo Bardi|1951|Cam Ev (Casa de Vidro)|La Maison de verre|Casa de Vidro (Glass House)|São Paulo|Casa de Vidro Lina Bo Bardi
+fau-usp|João Batista Vilanova Artigas|1969|USP Mimarlık Fakültesi|La Faculté d'architecture de l'USP|FAU-USP Architecture School|São Paulo|FAU USP Artigas interior
+oca|Oscar Niemeyer|1954|Oca (Ibirapuera Parkı)|L'Oca (parc d'Ibirapuera)|Oca (Ibirapuera Park)|São Paulo|Oca Ibirapuera
+@ce-tok|arch|asia
+shizuoka-press|Kenzo Tange|1967|Shizuoka Basın ve Yayın Merkezi|Le Centre de presse Shizuoka|Shizuoka Press and Broadcasting Center|Tokyo|Shizuoka Press and Broadcasting Center
+fuji-tv|Kenzo Tange|1996|Fuji Televizyon Binası|Le Siège de Fuji TV|Fuji TV Building|Tokyo|Fuji TV headquarters Odaiba
+kyoto-icc|Sachio Otani|1966|Kyoto Uluslararası Konferans Merkezi|Le Centre de conférences de Kyoto|Kyoto International Conference Center|Kyoto|Kyoto International Conference Center
+hillside-terrace|Fumihiko Maki|1969|Hillside Terrace|=|=|Tokyo|Hillside Terrace Daikanyama
+mito|Arata Isozaki|1990|Mito Sanat Kulesi|La Tour d'art de Mito|Art Tower Mito|Mito|Art Tower Mito
+kitakyushu|Arata Isozaki|1974|Kitakyushu Belediye Sanat Müzesi|Le Musée d'art de Kitakyūshū|Kitakyushu Municipal Museum of Art|Kitakyushu|Kitakyushu Municipal Museum of Art
+nact|Kisho Kurokawa|2007|Tokyo Ulusal Sanat Merkezi|Le Centre national des arts de Tokyo|The National Art Center, Tokyo|Tokyo|National Art Center Tokyo
+@a-mes|arch|middleeast
+all-nations|=Achaemenid Persians|-475|Bütün Uluslar Kapısı (Persepolis)|La Porte des Nations (Persépolis)|Gate of All Nations (Persepolis)|Persepolis|Gate of All Nations Persepolis
+ad-deir|=Nabataeans|50|Manastır (Ed-Deyr), Petra|Le Monastère (Ed-Deir), Pétra|The Monastery (Ad Deir), Petra|Petra|Ad Deir Petra
+royal-tombs-petra|=Nabataeans|70|Petra Kral Mezarları|Les Tombeaux royaux de Pétra|Royal Tombs of Petra|Petra|Royal tombs Petra Urn Tomb
+qasr-farid|=Nabataeans|75|Kasr el-Ferid (Hegra)|Qasr al-Farid (Hégra)|Qasr al-Farid (Hegra)|Al-'Ula|Qasr al Farid Madain Saleh
+dur-kurigalzu|=Kassite Babylonia|-1400|Dur-Kurigalzu Zigguratı|La Ziggourat de Dur-Kurigalzu|Ziggurat of Dur-Kurigalzu|Bağdat yakınları;Près de Bagdad;Near Baghdad|Dur-Kurigalzu ziggurat Aqar Quf
+ardashir-palace|=Sasanians|224|Ardeşir Sarayı (Firuzabad)|Le Palais d'Ardachir (Firouzabad)|Palace of Ardashir (Firuzabad)|Firuzabad|Palace of Ardashir Firuzabad
+kaba-zartosht|=Achaemenid Persians|-500|Kâbe-i Zerdüşt|La Kaaba de Zoroastre|Ka'ba-ye Zartosht|Nakş-ı Rüstem;Naqsh-e Rostam;Naqsh-e Rostam|Ka'ba-ye Zartosht
+@a-egy|arch|africa
+luxor|=Ancient Egypt|-1380|Luksor Tapınağı|Le Temple de Louxor|Luxor Temple|Luxor|Luxor Temple pylon
+ramesseum|=Ancient Egypt|-1250|Ramesseum|Le Ramesséum|Ramesseum|Luxor|Ramesseum
+dendera|=Ancient Egypt|-50|Dendera Hathor Tapınağı|Le Temple d'Hathor à Dendérah|Temple of Hathor, Dendera|Dendera|Dendera temple Hathor facade
+kom-ombo|=Ancient Egypt|-150|Kom Ombo Tapınağı|Le Temple de Kôm Ombo|Temple of Kom Ombo|Kom Ombo|Kom Ombo temple
+medinet-habu|=Ancient Egypt|-1170|Medinet Habu|Médinet Habou|Medinet Habu|Luxor|Medinet Habu temple
+@a-jpk|arch|asia
+ginkakuji|=Muromachi period|1490|Ginkaku-ji (Gümüş Köşk)|Le Ginkaku-ji (Pavillon d'argent)|Ginkaku-ji (Silver Pavilion)|Kyoto|Ginkakuji
+matsumoto|=Azuchi-Momoyama period|1594|Matsumoto Kalesi|Le Château de Matsumoto|Matsumoto Castle|Matsumoto|Matsumoto Castle
+bulguksa|=Unified Silla|774|Bulguksa Tapınağı|Le Temple Bulguksa|Bulguksa Temple|Gyeongju|Bulguksa
+haeinsa|=Joseon dynasty|1488|Haeinsa'nın sutra deposu (Janggyeong Panjeon)|Le Dépôt des tablettes du Haeinsa|Haeinsa Sutra Depository|Hapcheon|Haeinsa Janggyeong Panjeon
+yakushiji-pagoda|=Nara period|730|Yakushi-ji Doğu Pagodası|La Pagode est du Yakushi-ji|East Pagoda of Yakushi-ji|Nara|Yakushiji east pagoda
+yomeimon|=Edo period|1636|Nikkō Tōshō-gū'nun Yōmeimon kapısı|La Porte Yōmeimon du Nikkō Tōshō-gū|Yōmeimon Gate, Nikkō Tōshō-gū|Nikkō|Yomeimon Nikko Toshogu
+@a-and|arch|americas
+huaca-luna|=Moche culture|500|Ay Tapınağı (Huaca de la Luna)|Le Temple de la Lune (Huaca de la Luna)|Temple of the Moon (Huaca de la Luna)|Trujillo, Peru|Huaca de la Luna
+huaca-pucllana|=Lima culture|500|Huaca Pucllana|=|=|Lima|Huaca Pucllana
+ollantaytambo|=Inca|1450|Ollantaytambo|=|=|Ollantaytambo, Peru|Ollantaytambo temple of the sun
+twelve-angled|=Inca|1450|On İki Köşeli Taş|La Pierre aux douze angles|Twelve-angled Stone|Cusco|Twelve angled stone Cusco
+raqchi|=Inca|1450|Viracocha Tapınağı (Raqchi)|Le Temple de Viracocha (Raqchi)|Temple of Viracocha (Raqchi)|Raqchi, Peru|Raqchi temple Wiracocha
+@d-type1|design|europe
+mainz-psalter|Peter Schöffer|1457|Mainz Mezmurlar Kitabı|Le Psautier de Mayence|Mainz Psalter|Mainz|Mainz Psalter 1457
+jenson-eusebius|Nicolas Jenson|1470|Jenson'ın Roman harfleri (Eusebius)|Le romain de Jenson (Eusèbe)|Jenson's Roman Type (Eusebius)|Venice|Nicolas Jenson 1470 Eusebius type
+nuremberg-chronicle|Anton Koberger|1493|Nürnberg Kroniği|La Chronique de Nuremberg|Nuremberg Chronicle|Nürnberg|Nuremberg Chronicle page Schedel
+poliphili|Aldus Manutius|1499|Hypnerotomachia Poliphili|=|=|Venice|Hypnerotomachia Poliphili page
+aldine-virgil|Aldus Manutius|1501|Aldus'un italik Vergilius'u|Le Virgile en italique d'Alde|Aldine Virgil in Italic|Venice|Aldus Manutius Vergil 1501 italic
+durer-letters|Albrecht Dürer|1525|Harflerin geometrik yapısı|Construction géométrique des lettres|Geometric Construction of Letters|Nürnberg|Dürer Underweysung letters alphabet
+champ-fleury|Geoffroy Tory|1529|Champ Fleury|=|=|Paris|Champ Fleury Geoffroy Tory
+plantin-polyglot|Christophe Plantin|1572|Çok Dilli Kutsal Kitap (Biblia Regia)|La Bible polyglotte d'Anvers|Antwerp Polyglot Bible|Antwerp|Plantin Polyglot Bible Antwerp
+romain-du-roi|=Imprimerie royale|1702|Romain du roi (Kralın harfi)|Le Romain du roi|Romain du Roi|Paris|Romain du roi Simonneau
+caslon-specimen|William Caslon|1734|Caslon harf kataloğu|Le Spécimen de Caslon|Caslon Type Specimen|London|William Caslon specimen
+fournier-manuel|Pierre-Simon Fournier|1764|Tipografi El Kitabı (Manuel typographique)|Manuel typographique|Manuel typographique|Paris|Fournier Manuel typographique
+@d-ital|design|europe
+moka|Alfonso Bialetti|1933|Moka Express|=|=||Moka Express Bialetti
+lettera22|Marcello Nizzoli|1950|Olivetti Lettera 22|=|=||Olivetti Lettera 22
+isetta|Ermenegildo Preti|1953|Iso Isetta|=|=||Iso Isetta
+superleggera|Gio Ponti|1957|Superleggera sandalyesi|La Chaise Superleggera|Superleggera Chair||Superleggera chair Gio Ponti
+algol-tv|Marco Zanuso|1964|Brionvega Algol televizyonu|Téléviseur Brionvega Algol|Brionvega Algol Television||Brionvega Algol television
+programma101|Mario Bellini|1965|Olivetti Programma 101|=|=||Olivetti Programma 101
+cifra3|Gino Valle|1965|Cifra 3 saati|L'Horloge Cifra 3|Cifra 3 Clock||Cifra 3 clock Solari
+miura|Marcello Gandini|1966|Lamborghini Miura|=|=||Lamborghini Miura P400
+tizio|Richard Sapper|1972|Tizio lambası|La Lampe Tizio|Tizio Lamp||Tizio lamp Artemide
+divisumma|Mario Bellini|1973|Olivetti Divisumma 18|=|=||Olivetti Divisumma 18
+@d-mbook|design|europe
+ebbo|=Carolingian art|825|Ebbo İncilleri: Aziz Matta|Évangiles d'Ebbon : saint Matthieu|Ebbo Gospels: Saint Matthew|Bibliothèque municipale, Épernay|Ebbo Gospels Matthew
+emmeram|=Carolingian art|870|Aziz Emmeram Altın Kodeksi|Codex Aureus de Saint-Emmeran|Codex Aureus of St. Emmeram|Bayerische Staatsbibliothek, München|Codex Aureus of St. Emmeram
+morgan-beatus|=Mozarabic Spain|945|Morgan Beatus'u|Le Beatus de Morgan|Morgan Beatus|Morgan Library, New York|Morgan Beatus
+winchester-bible|=Romanesque Europe|1160|Winchester Kutsal Kitabı|La Bible de Winchester|Winchester Bible|Winchester Cathedral|Winchester Bible initial
+aberdeen-bestiary|=Romanesque Europe|1200|Aberdeen Hayvanlar Kitabı|Le Bestiaire d'Aberdeen|Aberdeen Bestiary|University of Aberdeen|Aberdeen Bestiary
+morgan-bible|=Gothic illumination workshops|1250|Haçlı Kutsal Kitabı (Morgan)|La Bible de Maciejowski|Morgan Crusader Bible|Morgan Library, New York|Maciejowski Bible leaf
+manesse|=Gothic illumination workshops|1310|Codex Manesse|=|=|Universitätsbibliothek, Heidelberg|Codex Manesse
+rohan-hours|=Gothic illumination workshops|1430|Rohan Saatler Kitabı|Les Grandes Heures de Rohan|Rohan Hours|Bibliothèque nationale de France, Paris|Grandes Heures de Rohan
+black-hours|=Gothic illumination workshops|1475|Kara Saatler Kitabı|Les Heures noires|Black Hours|Morgan Library, New York|Black Hours Morgan MS 493
+@d-isl|design|islam
+ibn-bawwab|Ibn al-Bawwab|1000|İbnü'l-Bevvab Kur'an'ı|Le Coran d'Ibn al-Bawwab|Qur'an of Ibn al-Bawwab|Chester Beatty Library, Dublin|Ibn al-Bawwab Quran
+qarmathian|=Seljuk period|1180|Karmati Kur'an yaprağı|Feuillet du « Coran qarmate »|Leaf from the "Qarmathian" Qur'an|The Metropolitan Museum of Art, New York|Qarmathian Quran folio
+pink-quran|=Al-Andalus and the Maghreb|1250|Pembe Kur'an|Le Coran rose|Pink Qur'an||Pink Quran Andalusian Maghribi
+baybars-quran|=Mamluk period|1305|Sultan Baybars'ın Kur'an'ı|Le Coran du sultan Baybars|Sultan Baybars' Qur'an|British Library, London|Sultan Baybars Quran
+karahisari|Ahmed Karahisarî|1550|Karahisarî'nin zincirleme besmelesi|La Basmala enchaînée de Karahisarî|Karahisari's Chained Basmala|Türk ve İslam Eserleri Müzesi, İstanbul|Ahmed Karahisari besmele|anatolia
+calligraphic-galleon|Abdülkadir Hisarî|1766|Hatla çizilmiş kalyon|Le Galion calligraphié|Calligraphic Galleon|The Metropolitan Museum of Art, New York|Calligraphic Galleon|anatolia
+calligraphic-lion|=Mughal and Deccan courts|1690|Hatla çizilmiş aslan|Lion calligraphique|Calligraphic Lion||calligraphic lion Nad Ali
+rakim-tugra|Mustafa Râkım|1810|II. Mahmud'un tuğrası|La Tughra de Mahmoud II|Tughra of Mahmud II|İstanbul|Tughra Mahmud II|anatolia
+@d-easia|design|asia
+leifeng-sutra|=Wuyue kingdom China|975|Leifeng Pagodası sutrası|Le Soutra de la pagode Leifeng|Leifeng Pagoda Sutra||Leifeng Pagoda sutra 975
+yongle|=Ming dynasty China|1408|Yongle Ansiklopedisi|L'Encyclopédie de Yongle|Yongle Encyclopedia||Yongle Encyclopedia
+samgang|=Joseon Korea|1434|Üç Bağın Resimli Örnekleri (Samgang Haengsil)|Samgang Haengsil-do|Samgang Haengsil-do||Samganghaengsildo
+chengshi|Cheng Dayue|1606|Cheng Ailesinin Mürekkep Bahçesi|Le Jardin d'encre de la famille Cheng|Ink Garden of the Cheng Family||Cheng Dayue Chengshi moyuan
+ise-saga|Hon'ami Kōetsu|1608|İse Hikâyeleri (Saga-bon)|Les Contes d'Ise (Saga-bon)|Tales of Ise (Saga-bon)||Ise monogatari 1608 Saga-bon
+tiangong|Song Yingxing|1637|Doğanın Eserlerinin İşlenişi (Tiangong Kaiwu)|Tiangong Kaiwu|The Exploitation of the Works of Nature||Tiangong Kaiwu illustration
+western-chamber|Min Qiji|1640|Batı Odası'nın Romansı|Le Pavillon de l'Ouest|Romance of the Western Chamber|Museum für Ostasiatische Kunst, Köln|Min Qiji Romance of the Western Chamber
+kinmo-zui|Nakamura Tekisai|1666|Resimli ansiklopedi (Kinmō zui)|Encyclopédie illustrée (Kinmō zui)|Illustrated Encyclopaedia (Kinmō zui)||Kinmo zui
+@d-avant|design|europe
+schmidt-poster|Joost Schmidt|1923|Bauhaus Sergisi afişi, Weimar|Affiche de l'exposition du Bauhaus, Weimar|Bauhaus Exhibition Poster, Weimar|Weimar|Joost Schmidt Bauhaus Ausstellung 1923 poster
+dada-soiree|Theo van Doesburg|1922|Küçük Dada Gecesi afişi|Affiche « Kleine Dada Soirée »|Kleine Dada Soirée Poster||Kleine Dada Soirée van Doesburg Schwitters
+mecano|Theo van Doesburg|1922|Mécano dergisi|La Revue Mécano|Mécano Magazine||Mécano van Doesburg 1922
+abeceda|Karel Teige|1926|Abeceda (Alfabe)|Abeceda (Alphabet)|Abeceda (Alphabet)|Prag;Prague;Prague|Abeceda Nezval Teige
+pelikan-lissitzky|El Lissitzky|1924|Pelikan mürekkebi reklamı|Publicité pour l'encre Pelikan|Pelikan Ink Advertisement||Lissitzky Pelikan
+bauhaus-ausstellung|Fritz Schleifer|1923|Bauhaus Sergisi afişi (yüz)|Affiche de l'exposition du Bauhaus (visage)|Bauhaus Exhibition Poster (Face)||Fritz Schleifer Bauhaus Ausstellung
+bayer-kandinsky|Herbert Bayer|1923|Thüringen acil para banknotu|Billet d'urgence de Thuringe|Thuringia Emergency Banknote||Herbert Bayer banknote Thuringia 1923
+red-teige|Karel Teige|1927|ReD dergisi|La Revue ReD|ReD Magazine|Prag;Prague;Prague|ReD Revue Devětsil Teige
+@d-sov|design|europe
+rodchenko-books|Aleksandr Rodchenko|1924|Kitaplar! (Lengiz)|Livres ! (Lengiz)|Books! (Lengiz)||Rodchenko Lengiz books poster Lilya Brik
+rodchenko-lef|Aleksandr Rodchenko|1923|LEF dergisi kapağı|Couverture de la revue LEF|LEF Magazine Cover||Rodchenko LEF cover
+stenberg-camera|Stenberg brothers|1929|"Kameralı Adam" afişi|Affiche de « L'Homme à la caméra »|Man with a Movie Camera Poster||Stenberg Man with a Movie Camera poster
+moor-help|Dmitry Moor|1921|Yardım Et!|Au secours !|Help!||Dmitry Moor Help Pomogi poster
+klutsis-spartakiada|Gustav Klutsis|1928|Spartakiada kartpostalı|Carte postale de la Spartakiade|Spartakiada Postcard||Klutsis Spartakiada postcard
+kruglikova|Elizaveta Kruglikova|1923|Kadın! Okuma yazma öğren|Femme ! Apprends à lire|Woman! Learn to Read and Write||Kruglikova literacy poster 1923
+stepanova-sport|Varvara Stepanova|1923|Spor giysisi tasarımı|Projet de vêtements de sport|Designs for Sports Clothing||Varvara Stepanova sports clothing design
+rodchenko-dobrolet|Aleksandr Rodchenko|1923|Dobrolet afişi|Affiche Dobrolet|Dobrolet Poster||Rodchenko Dobrolet poster
+@d-olymp|design|world
+stockholm1912|Olle Hjortzberg|1912|1912 Stockholm Olimpiyatları afişi|Affiche des Jeux de Stockholm 1912|1912 Stockholm Olympics Poster|Stockholm|1912 Summer Olympics poster
+helsinki1952|Ilmari Sysimetsä|1952|1952 Helsinki Olimpiyatları afişi|Affiche des Jeux d'Helsinki 1952|1952 Helsinki Olympics Poster|Helsinki|Helsinki 1952 Olympics poster Sysimetsä
+chicago1933|Weimer Pursell|1933|Chicago Dünya Fuarı afişi (1933)|Affiche de l'Exposition de Chicago (1933)|Chicago World's Fair Poster (1933)|Chicago|Century of Progress poster 1933 Pursell
+newyork1939|Joseph Binder|1939|New York Dünya Fuarı afişi (1939)|Affiche de l'Exposition de New York (1939)|New York World's Fair Poster (1939)|New York|New York World's Fair 1939 poster Binder
+mexico68|Lance Wyman|1968|Mexico 68 kimliği|L'Identité visuelle de Mexico 68|Mexico 68 Identity|Mexico City|Mexico 68 Olympics Wyman
+amsterdam1928|Jos Rovers|1928|1928 Amsterdam Olimpiyatları afişi|Affiche des Jeux d'Amsterdam 1928|1928 Amsterdam Olympics Poster|Amsterdam|1928 Olympics Amsterdam poster
+panama1915|Perham Nahl|1915|Herkül'ün On Üçüncü Görevi (Panama–Pasifik Fuarı)|Le Treizième Travail d'Hercule|The Thirteenth Labor of Hercules|San Francisco|Thirteenth Labor of Hercules Perham Nahl
+@d-usgov|design|namerica
+pennell-liberty|Joseph Pennell|1918|Özgürlük Yeryüzünden Silinmesin|Que la liberté ne périsse pas|That Liberty Shall Not Perish||Pennell That liberty shall not perish
+enlist-spear|Fred Spear|1915|Askere Yazıl (Lusitania)|Enrôlez-vous (Lusitania)|Enlist (Lusitania)||Fred Spear Enlist poster
+flagg-victory|James Montgomery Flagg|1918|Zaferin Tohumlarını Ek|Semez les graines de la victoire|Sow the Seeds of Victory||Flagg Sow the seeds of victory
+wake-up-america|James Montgomery Flagg|1917|Uyan Amerika!|Réveille-toi, Amérique !|Wake Up, America!||Flagg Wake up America
+raleigh-blood|Henry Patrick Raleigh|1917|Kan ya da Ekmek|Du sang ou du pain|Blood or Bread||Raleigh Blood or bread
+wpa-yellowstone|=WPA Federal Art Project|1938|Yellowstone Milli Parkı (WPA)|Parc national de Yellowstone (WPA)|Yellowstone National Park (WPA)||WPA Yellowstone National Park poster Old Faithful
+wpa-zoo|=WPA Federal Art Project|1937|Hayvanat Bahçesini Ziyaret Et (WPA)|Visitez le zoo (WPA)|Visit the Zoo (WPA)||WPA poster zoo Philadelphia
+carlu-production|Jean Carlu|1942|Amerika'nın Yanıtı: Üretim!|La Réponse de l'Amérique : la production !|America's Answer! Production||Jean Carlu America's answer production
+@d-type2|design|europe
+akzidenz|=Berthold type foundry|1898|Akzidenz-Grotesk|=|=|Berlin|filetype:drawing Akzidenz Grotesk
+din1451|=German Institute for Standardization|1936|DIN 1451|=|=|Berlin|filetype:drawing DIN 1451
+optima|Hermann Zapf|1958|Optima|=|=||filetype:drawing Optima font specimen
+palatino|Hermann Zapf|1949|Palatino|=|=||filetype:drawing Palatino specimen
+eurostile|Aldo Novarese|1962|Eurostile|=|=|Torino|filetype:drawing Eurostile specimen
+ocrb|Adrian Frutiger|1968|OCR-B|=|=||filetype:drawing OCR-B
+rail-alphabet|Jock Kinneir & Margaret Calvert|1965|Rail Alphabet (İngiliz demiryolu harfleri)|Rail Alphabet|Rail Alphabet||Rail Alphabet British Rail sign

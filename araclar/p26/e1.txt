@@ -1,0 +1,129 @@
+@s-pre|sculpture|europe
+hohle-fels|=Upper Palaeolithic Europe|-38000|Hohle Fels Venüsü|La Vénus de Hohle Fels|Venus of Hohle Fels|Urgeschichtliches Museum, Blaubeuren|
+lespugue|=Upper Palaeolithic Europe|-23000|Lespugue Venüsü|La Vénus de Lespugue|Venus of Lespugue|Musée de l'Homme, Paris|
+laussel|=Upper Palaeolithic Europe|-23000|Boynuzlu Venüs (Laussel)|La Vénus à la corne (Laussel)|Venus of Laussel|Musée d'Aquitaine, Bordeaux|
+tuc-audoubert|=Upper Palaeolithic Europe|-13000|Tuc d'Audoubert'in kil bizonları|Les Bisons d'argile du Tuc d'Audoubert|Clay Bison of Tuc d'Audoubert|Ariège|bisons Tuc d'Audoubert
+bison-licking|=Upper Palaeolithic Europe|-13000|Böğrünü yalayan bizon|Bison se léchant le flanc|Bison Licking Its Side|Musée national de Préhistoire, Les Eyzies|bison se léchant La Madeleine
+swimming-reindeer|=Upper Palaeolithic Europe|-11000|Yüzen Ren Geyikleri|Les Rennes nageant|Swimming Reindeer|British Museum, London|Swimming Reindeer British Museum
+urfa-man|=Neolithic Anatolia|-9000|Urfa Adamı (Balıklıgöl heykeli)|L'Homme d'Urfa|Urfa Man|Şanlıurfa Müzesi|Urfa man statue|anatolia
+catalhoyuk-seated|=Neolithic Anatolia|-6000|Çatalhöyük'ün oturan kadını|La Dame aux fauves de Çatalhöyük|Seated Woman of Çatalhöyük|Anadolu Medeniyetleri Müzesi, Ankara|Seated woman Çatalhöyük|anatolia
+lepenski-vir|=Mesolithic Danube (Lepenski Vir)|-6500|Lepenski Vir balık yüzlü heykeli|Sculpture à visage de poisson de Lepenski Vir|Fish-faced Sculpture of Lepenski Vir|National Museum of Serbia, Belgrade|Lepenski Vir sculpture
+sleeping-lady|=Neolithic Malta|-3100|Uyuyan Kadın (Hal Saflieni)|La Dame endormie (Hal Saflieni)|Sleeping Lady (Hal Saflieni)|National Museum of Archaeology, Valletta|Sleeping Lady Hal Saflieni
+@s-rmq|sculpture|europe
+essen-madonna|=Ottonian Germany|980|Essen'in Altın Meryem'i|La Vierge d'or d'Essen|Golden Madonna of Essen|Essen|Goldene Madonna Essen
+souillac-isaiah|=Romanesque Europe|1130|Souillac'ın dans eden İşaya'sı|Le Prophète Isaïe de Souillac|Prophet Isaiah of Souillac|Souillac|Souillac Isaïe
+silos-relief|=Romanesque Europe|1100|Silos manastırı kabartması: Tomas'ın şüphesi|Relief du cloître de Silos : le doute de Thomas|Silos cloister relief: the Doubt of Thomas|Santo Domingo de Silos|Silos claustro duda Santo Tomás
+chartres-royal|=Romanesque Europe|1145|Chartres Kral Kapısı'nın sütun heykelleri|Statues-colonnes du Portail royal de Chartres|Column statues of the Royal Portal, Chartres|Chartres|Chartres portail royal statues colonnes
+modena-genesis|Wiligelmo|1106|Modena Katedrali'nin Yaratılış kabartmaları|Reliefs de la Genèse, cathédrale de Modène|Genesis reliefs, Modena Cathedral|Modena|Wiligelmo Genesi Duomo Modena
+brunswick-lion|=Romanesque Europe|1166|Braunschweig Aslanı|Le Lion de Brunswick|Brunswick Lion|Braunschweig|Braunschweiger Löwe Original Burg Dankwarderode
+lewis-chessmen|=Romanesque Europe|1150|Lewis satranç taşları|Les Figurines de Lewis|Lewis Chessmen|British Museum, London|Lewis chessmen
+renier-font|Renier de Huy|1118|Liège vaftiz kurnası|Les Fonts baptismaux de Liège|Baptismal Font of Liège|Église Saint-Barthélemy, Liège|fonts baptismaux Saint-Barthélemy Liège
+conques-tympanum|=Romanesque Europe|1110|Conques Kıyamet Günü timpanonu|Tympan du Jugement dernier de Conques|Last Judgement tympanum, Conques|Conques|Conques tympan Jugement dernier
+@s-afr|sculpture|africa
+idia-head|=Kingdom of Benin|1520|Ana Kraliçe İdia'nın bronz başı|Tête en bronze de la reine mère Idia|Bronze Head of Queen Idia|British Museum, London; Ethnologisches Museum|Bronze head Queen Idia Benin
+tada-figure|=Ife (Yoruba)|1300|Tada'nın oturan figürü|La Figure assise de Tada|Seated Figure from Tada|National Museum, Lagos|Tada seated figure Ife copper
+buli-stool|=Luba people|1880|Karyatidli tabure (Buli Ustası)|Tabouret à cariatide (Maître de Buli)|Caryatid Stool (Buli Master)|The Metropolitan Museum of Art, New York|Luba caryatid stool Buli
+chibinda-ilunga|=Chokwe people|1850|Avcı kahraman Chibinda Ilunga|Le Héros chasseur Chibinda Ilunga|Hunter hero Chibinda Ilunga|Kimbell Art Museum, Fort Worth|Chibinda Ilunga Chokwe
+ngil-mask|=Fang people (Gabon)|1880|Fang ngil maskesi|Masque ngil fang|Fang Ngil Mask|Paris|Fang mask ngil
+kota-reliquary|=Kota people|1880|Kota emanet bekçisi|Gardien de reliquaire kota|Kota Reliquary Guardian||Kota reliquary figure
+ciwara|=Bamana people|1900|Bamana çi vara başlığı|Cimier ci wara bamana|Bamana Ci Wara Headdress||Chiwara headdress Bamana
+ndop|=Kuba kingdom|1760|Ndop: bir Kuba kralının heykeli|Ndop : statue d'un roi kuba|Ndop: Portrait of a Kuba King|Brooklyn Museum|Ndop Kuba king
+behanzin-shark|Sossa Dede|1890|Köpekbalığı kral: Behanzin|Le Roi requin : Béhanzin|The Shark King: Behanzin|Musée du quai Branly, Paris|Behanzin statue requin homme quai Branly
+benin-leopard|=Kingdom of Benin|1600|Benin leopar su kabı|Aquamanile léopard du Bénin|Benin Leopard Water Vessel||Benin bronze leopard
+@s-anat|sculpture|anatolia
+yazilikaya-twelve|=Hittites|-1250|Yazılıkaya'nın on iki tanrısı|Les Douze Dieux de Yazılıkaya|The Twelve Gods of Yazılıkaya|Boğazkale, Çorum|Yazılıkaya twelve gods
+hattusa-kinggate|=Hittites|-1350|Kral Kapısı'nın savaşçı tanrısı (Hattuşa)|Le Dieu guerrier de la Porte du Roi (Hattusa)|Warrior God of the King's Gate (Hattusa)|Anadolu Medeniyetleri Müzesi, Ankara|Hattusa King's Gate relief god
+ivriz|=Neo-Hittite states|-730|İvriz kaya kabartması|Le Relief d'İvriz|İvriz Relief|Halkapınar, Konya|İvriz relief
+eflatunpinar|=Hittites|-1250|Eflatunpınar su anıtı|Le Sanctuaire d'eau d'Eflatunpınar|Eflatunpınar Spring Monument|Beyşehir, Konya|Eflatunpınar
+tarhunza-malatya|=Neo-Hittite states|-710|Aslantepe'nin dev kral heykeli (Tarhunza)|Statue colossale du roi Tarhunza (Arslantepe)|Colossal Statue of King Tarhunza (Arslantepe)|Anadolu Medeniyetleri Müzesi, Ankara|Tarhunza statue Malatya Aslantepe
+harpy-tomb|=Lycia|-480|Harpy Anıtı kabartmaları (Ksanthos)|Le Tombeau des Harpies (Xanthos)|Harpy Tomb reliefs (Xanthos)|British Museum, London|Harpy Tomb Xanthos
+nereid-monument|=Lycia|-385|Nereidler Anıtı (Ksanthos)|Le Monument des Néréides (Xanthos)|Nereid Monument (Xanthos)|British Museum, London|Nereid Monument British Museum
+mausolus|=Classical Halicarnassus|-350|Halikarnassos Mozolesi'nden "Mausolos"|« Mausole », Mausolée d'Halicarnasse|"Maussollos" from the Mausoleum of Halicarnassus|British Museum, London|Maussollos statue Mausoleum Halicarnassus
+cybele-bogazkoy|=Phrygia|-600|Boğazköy Kybelesi ve çalgıcıları|La Cybèle de Boğazköy et ses musiciens|Cybele of Boğazköy with Musicians|Anadolu Medeniyetleri Müzesi, Ankara|Cybele Boğazköy statue Phrygian
+@s-ind|sculpture|southasia
+deogarh-vishnu|=Gupta Empire|500|Yılan üzerinde uyuyan Vişnu (Deogarh)|Vishnou couché sur le serpent (Deogarh)|Vishnu Asleep on the Serpent (Deogarh)|Deogarh|Deogarh Anantashayana Vishnu
+badami-vishnu|=Medieval India|578|Badami mağarasının Vişnu'su|Le Vishnou de la grotte de Badami|Vishnu of the Badami Cave|Badami|Badami cave 3 Vishnu
+durga-mahabalipuram|=Pallava dynasty|650|Manda iblisiyle savaşan Durga (Mahabalipuram)|Durga combattant le démon-buffle (Mahabalipuram)|Durga Fighting the Buffalo Demon (Mahabalipuram)|Mahabalipuram|Mahishasuramardini cave Mahabalipuram relief
+khajuraho-varaha|=Medieval India|930|Khajuraho'nun dev Varahası|Le Varaha monumental de Khajuraho|Colossal Varaha of Khajuraho|Khajuraho|Varaha Khajuraho statue
+vrishabhavahana|=Chola dynasty|1011|Boğaya yaslanan Şiva (Vrishabhavahana)|Shiva au taureau (Vrishabhavahana)|Shiva as Vrishabhavahana|Thanjavur Art Gallery|Vrishabhavahana Thanjavur bronze
+belur-bracket|=Medieval India|1117|Belur'un dansçı konsol figürü|Danseuse en console de Belur|Bracket Dancer of Belur|Belur|Belur Chennakeshava madanika bracket
+halebidu|=Medieval India|1150|Halebidu tapınağının kabartma duvarı|Les Frises sculptées de Halebidu|Carved Walls of Halebidu|Halebidu|Halebidu Hoysaleswara sculpture wall
+@s-ibe|sculpture|europe
+gran-poder|Juan de Mesa|1620|Büyük Kudretin İsa'sı|Jésus du Grand Pouvoir|Jesús del Gran Poder|Seville|Jesús del Gran Poder Sevilla
+macarena|=Seville Baroque workshops|1680|Macarena Meryemi|La Vierge de la Macarena|Virgin of the Macarena|Seville|Esperanza Macarena Sevilla imagen
+mena-francis|Pedro de Mena|1663|Aziz Francesco (Toledo)|Saint François d'Assise (Tolède)|Saint Francis of Assisi (Toledo)|Toledo|Pedro de Mena San Francisco Toledo
+mena-dolorosa|Pedro de Mena|1675|Acılı Meryem|Vierge des Douleurs|Mater Dolorosa||Pedro de Mena Dolorosa
+roldana-entombment|Luisa Roldán|1700|İsa'nın Mezara Konuluşu|La Mise au tombeau|The Entombment of Christ|The Metropolitan Museum of Art, New York|Luisa Roldán Entombment of Christ
+transparente|Narciso Tomé|1732|Toledo Katedrali'nin Transparente'si|Le Transparente de la cathédrale de Tolède|El Transparente, Toledo Cathedral|Toledo|Transparente Catedral de Toledo
+altar-kings|Jerónimo de Balbás|1737|Krallar Altarı (Mexico City)|L'Autel des Rois (Mexico)|Altar of the Kings (Mexico City)|Mexico City|Altar de los Reyes Catedral de México|americas
+congonhas-daniel|Aleijadinho|1805|Peygamber Daniel, Congonhas|Le Prophète Daniel, Congonhas|Prophet Daniel, Congonhas|Congonhas|Aleijadinho profeta Daniel Congonhas|americas
+@s-gand|sculpture|southasia
+bharhut-maya|=Shunga period|-100|Kraliçe Maya'nın rüyası (Bharhut)|Le Rêve de la reine Maya (Bharhut)|Queen Maya's Dream (Bharhut)|Indian Museum, Kolkata|Bharhut Maya dream
+sanchi-yakshi|=Satavahana period|-20|Sanchi doğu kapısının yakşisi|La Yakshi de la porte est de Sanchi|Yakshi of the East Gate, Sanchi|Sanchi|Sanchi yakshi east gateway
+kanishka-statue|=Mathura (Kushan period)|130|Başsız Kanişka heykeli|La Statue sans tête de Kanishka|Headless Statue of Kanishka|Government Museum, Mathura|Kanishka statue Mathura headless
+kanishka-casket|=Gandhara|127|Kanişka emanet kutusu|Le Reliquaire de Kanishka|Kanishka Casket|Peshawar Museum|Kanishka casket
+gandhara-maitreya|=Gandhara|200|Gandhara'dan ayakta Bodhisattva Maitreya|Le Bodhisattva Maitreya debout du Gandhara|Standing Bodhisattva Maitreya from Gandhara|The Metropolitan Museum of Art, New York|Standing Bodhisattva Maitreya Gandhara
+hadda-head|=Gandhara|400|Hadda'dan alçı Buda başı|Tête de Bouddha en stuc de Hadda|Stucco Buddha Head from Hadda||Hadda Buddha head stucco
+mathura-buddha-gupta|=Gupta Empire|435|Mathura'nın ayakta Gupta Budası|Le Bouddha debout gupta de Mathura|Standing Gupta Buddha of Mathura|Rashtrapati Bhavan, New Delhi|Standing Buddha Mathura Gupta
+sultanganj|=Gupta Empire|550|Sultanganj Budası|Le Bouddha de Sultanganj|Sultanganj Buddha|Birmingham Museum and Art Gallery|Sultanganj Buddha
+@s-jpn|sculpture|asia
+haniwa-dancers|=Kofun period (Japan)|550|Dans eden haniwa çifti|Haniwa : couple de danseurs|Haniwa: Dancing Figures|Tokyo National Museum|haniwa dancing people
+koryuji-miroku|=Asuka period (Japan)|620|Kōryū-ji'nin düşünen Miroku'su|Le Miroku pensif du Kōryū-ji|Pensive Miroku of Kōryū-ji|Kyoto|Miroku Bosatsu Koryuji
+kudara-kannon|=Asuka period (Japan)|650|Kudara Kannon|=|=|Hōryū-ji, Nara|Kudara Kannon
+yakushiji-triad|=Nara period (Japan)|700|Yakushi-ji Üçlüsü|La Triade du Yakushi-ji|Yakushi Triad|Nara|Yakushi triad Yakushiji
+ganjin|=Nara period (Japan)|763|Rahip Ganjin'in portresi|Portrait du moine Ganjin|Portrait of the Monk Ganjin|Tōshōdai-ji, Nara|Ganjin wajyo portrait
+byodoin-amida|Jōchō|1053|Byōdō-in'in Amida Budası|Le Bouddha Amida du Byōdō-in|Amida Buddha of Byōdō-in|Uji|Amida Nyorai Byodoin Jocho
+kuya|Kōshō|1207|Ağzından Budalar çıkan Kūya|Le Moine Kūya|Kūya Chanting|Rokuharamitsu-ji, Kyoto|Kuya Rokuharamitsuji
+kofukuji-tentoki|Kōben|1215|Fener taşıyan iblis (Tentōki)|Démon porteur de lanterne (Tentōki)|Lantern-bearing Demon (Tentōki)|Kōfuku-ji, Nara|Tentoki Kofukuji
+@s-hel|sculpture|europe
+tyche-antioch|Eutychides|-300|Antakya Tykhesi|La Tyché d'Antioche|Tyche of Antioch|Musei Vaticani|Tyche of Antioch Vatican
+crouching-venus|=Hellenistic world|-200|Çömelmiş Afrodit|Vénus accroupie|Crouching Venus|Musée du Louvre, Paris|Crouching Venus Louvre
+drunken-old-woman|=Hellenistic world|-200|Sarhoş Yaşlı Kadın|La Vieille Femme ivre|Drunken Old Woman|Glyptothek, München|Drunken old woman Glyptothek
+boy-goose|=Hellenistic world|-200|Kaz Boğan Çocuk|L'Enfant à l'oie|Boy with a Goose|Glyptothek, München|Boy strangling goose
+artemision-jockey|=Hellenistic world|-140|Artemision Binicisi|Le Jockey de l'Artémision|Jockey of Artemision|National Archaeological Museum, Athens|Jockey of Artemision
+farnese-bull|=Hellenistic world|-120|Farnese Boğası|Le Taureau Farnèse|Farnese Bull|Museo Archeologico Nazionale, Napoli|Farnese Bull Naples
+terme-ruler|=Hellenistic world|-150|Helenistik Prens (Terme Hükümdarı)|Le Prince des Thermes|Hellenistic Prince (Terme Ruler)|Palazzo Massimo, Roma|Hellenistic Prince Palazzo Massimo
+spinario|=Hellenistic world|-50|Dikenini Çıkaran Çocuk (Spinario)|Le Tireur d'épine|Boy with Thorn (Spinario)|Musei Capitolini, Roma|Spinario Capitoline
+@s-rom|sculpture|europe
+via-labicana|=Ancient Rome|-10|Başrahip Augustus (Via Labicana)|L'Auguste de la Via Labicana|Augustus of Via Labicana|Palazzo Massimo, Roma|Via Labicana Augustus
+fonseca-bust|=Ancient Rome|100|Fonseca Büstü (Flavius saçlı kadın)|Le Buste Fonseca|Fonseca Bust|Musei Capitolini, Roma|Fonseca bust Capitoline
+commodus-hercules|=Ancient Rome|192|Herakles kılığında Commodus|Commode en Hercule|Commodus as Hercules|Musei Capitolini, Roma|Commodus Hercules Capitoline
+marcus-column|=Ancient Rome|193|Marcus Aurelius Sütunu|La Colonne de Marc Aurèle|Column of Marcus Aurelius|Roma|Column of Marcus Aurelius relief
+constantine-arch|=Ancient Rome|315|Konstantin Takı'nın kabartmaları|Les Reliefs de l'arc de Constantin|Reliefs of the Arch of Constantine|Roma|Arch of Constantine relief frieze
+junius-bassus|=Ancient Rome|359|Junius Bassus Lahdi|Le Sarcophage de Junius Bassus|Sarcophagus of Junius Bassus|Vaticano|Sarcophagus Junius Bassus
+@artepovera|sculpture|europe
+merz-igloo|Mario Merz|1985|İglo|Igloo|Igloo||Mario Merz igloo
+merz-fibonacci|Mario Merz|2000|Sayıların Uçuşu (Fibonacci)|Le Vol des nombres (Fibonacci)|The Flight of Numbers (Fibonacci)|Mole Antonelliana, Torino|Mario Merz volo dei numeri Mole Antonelliana
+kounellis-untitled|Jannis Kounellis|1990|İsimsiz (çelik ve kömür)|Sans titre (acier et charbon)|Untitled (steel and coal)||Jannis Kounellis
+penone-stone|Giuseppe Penone|2010|Taş Fikirleri|Idées de pierre|Ideas of Stone|Kassel|Penone Ideas of Stone
+penone-tree|Giuseppe Penone|1980|Ağacın İçindeki Ağaç|L'Arbre dans la poutre|Tree within the Beam||Giuseppe Penone tree beam sculpture
+pistoletto-paradise|Michelangelo Pistoletto|2003|Üçüncü Cennet|Le Troisième Paradis|The Third Paradise||Pistoletto Terzo Paradiso
+pistoletto-mirror|Michelangelo Pistoletto|1966|Ayna Resimleri|Tableaux-miroirs|Mirror Paintings||Pistoletto quadri specchianti mirror
+fabro-italia|Luciano Fabro|1971|İtalya|Italie|Italia||Luciano Fabro sculpture
+zorio-star|Gilberto Zorio|1980|Yıldız|Étoile|Star||Gilberto Zorio
+boetti-self|Alighiero Boetti|1993|Otoportre (Başım Dumanlı)|Autoportrait (Mi fuma il cervello)|Self-Portrait (Mi fuma il cervello)||Alighiero Boetti autoritratto mi fuma il cervello
+@socialistrealism|painting|europe
+treptow|Yevgeny Vuchetich|1949|Treptow Sovyet Savaş Anıtı|Le Mémorial soviétique de Treptow|Soviet War Memorial, Treptow|Berlin|Treptower Park Soviet War Memorial soldier||sculpture
+mayakovskaya|Aleksandr Deineka|1938|Mayakovskaya metrosunun tavan mozaikleri|Mosaïques de la station Maïakovskaïa|Mayakovskaya Metro Ceiling Mosaics|Moskova;Moscou;Moscow|Mayakovskaya metro mosaic Deineka
+womacka-frieze|Walter Womacka|1964|Hayatımız (Öğretmenler Evi frizi)|Notre vie (frise de la Maison des enseignants)|Our Life (House of Teachers frieze)|Alexanderplatz, Berlin|Haus des Lehrers Berlin mosaic Womacka Unser Leben
+founding-ceremony|Dong Xiwen|1953|Ulusun Kuruluş Töreni|La Cérémonie de fondation de la nation|The Founding Ceremony of the Nation|National Museum of China, Beijing|Founding Ceremony of the Nation Dong Xiwen|asia
+gerasimov-lenin|Aleksandr Gerasimov|1930|Lenin Kürsüde|Lénine à la tribune|Lenin on the Tribune|State Historical Museum, Moscow|Gerasimov Lenin tribune
+samokhvalov-girl|Aleksandr Samokhvalov|1932|Futbol Formalı Kız|La Jeune Fille au maillot|Girl in a Football Jersey|Russian Museum, St Petersburg|Samokhvalov girl jersey
+@p-mex|print|americas
+posada-madero|José Guadalupe Posada|1910|Madero calavera'sı|La Calavera de Madero|Calavera of Francisco Madero||Posada calavera Madero
+posada-cyclists|José Guadalupe Posada|1895|Bisikletli calavera'lar|Calaveras à bicyclette|Calaveras Riding Bicycles||Posada calaveras bicycles
+posada-jarabe|José Guadalupe Posada|1910|Öte dünyada eğlence (Gran fandango)|Grand fandango des squelettes|Happy Dance and Wild Party of All the Skeletons||Posada gran fandango francachela calaveras
+posada-huertista|José Guadalupe Posada|1913|Calavera Huertista|=|=||Posada calavera Huertista
+posada-world-end|José Guadalupe Posada|1899|Dünyanın Sonu|La Fin du monde|The End of the World||Posada fin del mundo
+posada-41|José Guadalupe Posada|1901|Kırk Birlerin Balosu|Le Bal des quarante et un|The Dance of the Forty-One||Posada 41 maricones baile
+posada-dragon|José Guadalupe Posada|1900|Yedi günah|Les Sept Péchés|The Seven Vices||Posada siete vicios
+posada-corrido|José Guadalupe Posada|1911|Zapatista ozanın şarkısı (corrido sayfası)|Feuille de corrido|Corrido Broadside||Posada corrido broadside
+@p-ott|print|anatolia
+cihannuma-anatolia|İbrahim Müteferrika|1732|Cihannüma: dünya haritası|Cihannüma : carte du monde|Cihannüma: World Map||Cihannüma world map Müteferrika
+vankulu|İbrahim Müteferrika|1729|Vankulu Lügati|Dictionnaire de Vankulu|Vankulu Dictionary||Vankulu Lügati
+takvim-vekayi|=Ottoman imperial press|1831|Takvim-i Vekayi|=|=|İstanbul|Takvim-i Vekayi
+servet-funun|Ahmed İhsan|1891|Servet-i Fünun|=|=|İstanbul|Servet-i Fünun magazine
+sharaf-newspaper|=Qajar Iran|1882|Şeref gazetesi|Le Journal Sharaf|Sharaf Newspaper|Tahran;Téhéran;Tehran|Sharaf newspaper Qajar lithograph|middleeast
+khamsa-litho|=Qajar Iran|1848|Taşbaskı Nizami Hamsesi|Khamsa de Nizami lithographiée|Lithographed Khamsa of Nizami|Tahran;Téhéran;Tehran|Persian lithograph book illustration Qajar|middleeast
+cem-dergi|Cem (Cemil Cem)|1911|Cem dergisi|La Revue Cem|Cem Magazine|İstanbul|Cem dergisi 1911
+cihannuma-sky|İbrahim Müteferrika|1732|Cihannüma: gök küreleri şeması|Cihannüma : schéma des sphères célestes|Cihannüma: Diagram of the Heavens||Cihannüma Katip Çelebi diagram

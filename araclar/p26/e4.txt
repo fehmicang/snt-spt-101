@@ -1,0 +1,187 @@
+@pf-pub|performance|world
+sultans-elephant|Royal de Luxe|2005|Sultan'ın Fili|L'Éléphant du sultan|The Sultan's Elephant||Sultan's Elephant Royal de Luxe
+longma|La Machine|2014|Ejderha-at Long Ma|Long Ma Jing Shen|Long Ma, the Dragon Horse||Long Ma La Machine dragon
+minotaure|La Machine|2018|Minotor Asterion|Astérion le Minotaure|Asterion the Minotaur|Toulouse|Minotaure La Machine Toulouse
+fura|La Fura dels Baus|1992|La Fura dels Baus sokak gösterisi|Spectacle de rue de La Fura dels Baus|Street Spectacle by La Fura dels Baus||La Fura dels Baus
+pillow-fight|=Flash mob organisers|2008|Dünya Yastık Savaşı Günü|Journée mondiale de la bataille d'oreillers|World Pillow Fight Day||World Pillow Fight Day
+madres|Madres de Plaza de Mayo|1977|Mayıs Meydanı Anneleri'nin yürüyüşü|La Ronde des Mères de la place de Mai|March of the Mothers of Plaza de Mayo|Buenos Aires|Madres de Plaza de Mayo march
+guerrilla-girls|Guerrilla Girls|1985|Goril maskeli Guerrilla Girls|Les Guerrilla Girls masquées|Guerrilla Girls in Gorilla Masks|New York|Guerrilla Girls
+burning-man|Larry Harvey|1986|Burning Man: yanan adam|Burning Man : l'homme qui brûle|Burning Man: the Burning Figure|Black Rock Desert, Nevada|Burning Man burn man effigy
+wood-street|=Living statue tradition|2015|Havada duran sokak sanatçısı|Artiste de rue en lévitation|Levitating Street Performer||levitating street performer living statue
+billion-rising|One Billion Rising|2013|One Billion Rising dansı|Danse One Billion Rising|One Billion Rising Dance||One Billion Rising dance flash mob
+@pf-post|performance|world
+bejart-bolero|Maurice Béjart|1961|Boléro|=|=|Bruxelles|Béjart Boléro ballet
+cafe-muller|Pina Bausch|1978|Café Müller|=|=|Wuppertal|Pina Bausch Café Müller
+nelken|Pina Bausch|1982|Nelken (Karanfiller)|Nelken (Les Œillets)|Nelken (Carnations)|Wuppertal|Pina Bausch Nelken
+may-b|Maguy Marin|1981|May B|=|=||Maguy Marin May B
+rosas|Anne Teresa De Keersmaeker|1983|Rosas danst Rosas|=|=|Bruxelles|Rosas danst Rosas
+echad|Ohad Naharin|1990|Echad Mi Yodea|=|=|Tel Aviv|Batsheva Ohad Naharin
+korper|Sasha Waltz|2000|Körper (Bedenler)|Körper (Corps)|Körper (Bodies)|Berlin|Sasha Waltz dance
+sutra|Sidi Larbi Cherkaoui|2008|Sutra|=|=|London|Sidi Larbi Cherkaoui Sutra
+petite-mort|Jiří Kylián|1991|Petite Mort|=|=||Kylián Petite Mort ballet
+cloudgate-cursive|Lin Hwai-min|2001|Kursiv (Cloud Gate Dans Tiyatrosu)|Cursive (Cloud Gate Dance Theatre)|Cursive (Cloud Gate Dance Theatre)|Taipei|Cloud Gate Dance Theatre
+dairakudakan|Akaji Maro|1990|Dairakudakan butoh topluluğu|La Compagnie de butō Dairakudakan|Dairakudakan Butoh Company|Tokyo|butoh Dairakudakan
+@pf-tr|performance|anatolia
+surname-levni|Levnî|1720|Surnâme-i Vehbî'de çalgıcı ve oyuncular|Musiciens et danseurs du Surnâme-i Vehbî|Musicians and Dancers in the Surname-i Vehbi|Topkapı Sarayı, İstanbul|Surname-i Vehbi Levni
+cambaz|=Ottoman court festival|1720|İp cambazları (Surnâme)|Funambules (Surnâme)|Tightrope Walkers (Surname)|Topkapı Sarayı, İstanbul|Surname-i Hümayun acrobats Ottoman miniature
+semah|=Alevi tradition|2012|Semah|=|=||Semah Alevi
+halay|=Anatolian tradition|2010|Halay|=|=||Halay dance Turkey
+kilickalkan|=Bursa tradition|2010|Kılıç-kalkan|Danse de l'épée et du bouclier|Sword and Shield Dance|Bursa|Kılıç Kalkan Bursa
+afife|Afife Jale|1920|Afife Jale|=|=|İstanbul|Afife Jale
+asik|Âşık Veysel|1960|Âşık Veysel, sazıyla|Âşık Veysel et son saz|Âşık Veysel with his Saz|Sivas|Aşık Veysel
+kasik|=Anatolian tradition|2010|Kaşık oyunu|Danse des cuillères|Spoon Dance|Konya;Konya;Konya|Kaşık oyunu Turkish spoon dance
+@pf-avant|performance|europe
+hugo-ball|Hugo Ball|1916|Karawane: kübist kostümle|Karawane en costume cubiste|Karawane in Cubist Costume|Cabaret Voltaire, Zürich|Hugo Ball Cabaret Voltaire
+taeuber-hirsch|Sophie Taeuber-Arp|1918|"Geyik Kral" kuklaları|Marionnettes du « Roi-Cerf »|King Stag Marionettes|Zürich|Sophie Taeuber-Arp König Hirsch marionette
+parade-curtain|Pablo Picasso|1917|"Parade": sahne perdesi|« Parade » : rideau de scène|Parade: Stage Curtain|Paris|Picasso Parade curtain
+parade-manager|=Ballets Russes (Cocteau, Satie, Picasso)|1917|"Parade": Yönetici kostümü|« Parade » : costume du Manager|Parade: Manager Costume|Paris|Picasso Parade costume manager
+salome-exter|Alexandra Exter|1917|"Salome" için kostüm tasarımı|Costume pour « Salomé »|Costume Design for Salome|Moskova;Moscou;Moscow|Alexandra Exter Salome costume
+malevich-costume|Kazimir Malevich|1913|"Güneşe Karşı Zafer" için kostüm|Costume pour « La Victoire sur le Soleil »|Costume for Victory over the Sun|St Petersburg|Malevich costume Victory over the Sun
+lissitzky-newman|El Lissitzky|1923|Yeni Adam (kukla tasarımı)|L'Homme nouveau (figurine)|New Man (Figurine)||Lissitzky New Man Victory over the Sun
+schlemmer-stick|Oskar Schlemmer|1928|Sopa Dansı|Danse des bâtons|Slat Dance|Bauhaus, Dessau|Schlemmer Stäbetanz Bauhaus
+stepanova-tarelkin|Varvara Stepanova|1922|"Tarelkin'in Ölümü" dekor ve kostümleri|« La Mort de Tarelkine »|The Death of Tarelkin|Moskova;Moscou;Moscow|Stepanova Death of Tarelkin
+@pf-asia|performance|asia
+kabuki|=Japanese tradition|2006|Kabuki|=|=||Kabuki performance stage
+gagaku|=Japanese court tradition|2010|Bugaku saray dansı|Bugaku, danse de cour|Bugaku Court Dance||Bugaku dance
+pansori|=Korean tradition|2010|Pansori|=|=||Pansori
+odissi|=Odisha tradition|2014|Odissi|=|=||Odissi dance performance
+kutiyattam|=Kerala tradition|2012|Kutiyattam|=|=||Kutiyattam
+water-puppets|=Vietnamese tradition|2010|Su kuklası (múa rối nước)|Marionnettes sur l'eau|Water Puppetry|Hanoi|Vietnam water puppet theatre
+legong|=Bali|2010|Legong dansı|Danse Legong|Legong Dance||Legong dance Bali
+cham|=Himalayan Buddhist tradition|2013|Cham maskeli dansı|Danse masquée Cham|Cham Mask Dance||Cham dance mask Bhutan
+kunqu|=Kunshan tradition|2010|Kunqu operası|L'Opéra kunqu|Kunqu Opera||Kunqu
+@pf-mask|performance|world
+gule|=Chewa|2010|Gule Wamkulu|=|=|Malavi;Malawi;Malawi|Gule Wamkulu
+makishi|=Luvale and Chokwe|2010|Makishi maskeleri|Masques makishi|Makishi Masquerade|Zambiya;Zambie;Zambia|Makishi Zambia
+venado|=Yaqui and Mayo|2012|Geyik Dansı|La Danse du cerf|Deer Dance|Sonora|Danza del Venado
+kwakiutl|=Kwakwaka'wakw|1914|Kwakwaka'wakw kış töreni dansçıları|Danseurs masqués kwakwaka'wakw|Masked Kwakwaka'wakw Dancers|British Columbia|Curtis Kwakiutl masked dancers
+baining|=Baining|2008|Baining ateş dansı|La Danse du feu des Baining|Baining Fire Dance|Papua Yeni Gine;Papouasie-Nouvelle-Guinée;Papua New Guinea|Baining fire dance
+asaro|=Asaro|2008|Asaro çamur adamları|Les Hommes de boue d'Asaro|Asaro Mudmen|Papua Yeni Gine;Papouasie-Nouvelle-Guinée;Papua New Guinea|Asaro mudmen
+barranquilla|=Barranquilla Carnival|2012|Barranquilla Karnavalı: marimonda|Carnaval de Barranquilla : marimonda|Barranquilla Carnival: Marimonda|Barranquilla|Marimonda Carnaval de Barranquilla
+kumpo|=Diola|2008|Kumpo|=|=|Casamance, Senegal|Kumpo Casamance
+mardigras-indians|=Mardi Gras Indians|2010|Mardi Gras Indians, tüylü kostümle|Mardi Gras Indians en costume de plumes|Mardi Gras Indians in Feathered Suits|New Orleans|Mardi Gras Indians Super Sunday
+@pf-dance|performance|europe
+nijinsky-petrushka|Vaslav Nijinsky|1911|"Petruşka" rolünde|En Pétrouchka|As Petrushka|Paris|Nijinsky Petrushka
+karsavina-firebird|Tamara Karsavina|1911|"Ateş Kuşu"nda|Dans « L'Oiseau de feu »|In The Firebird|Paris|Karsavina Firebird
+rubinstein|Ida Rubinstein|1910|Şehrazat|Schéhérazade|Scheherazade|Paris|Ida Rubinstein Scheherazade
+maud-allan|Maud Allan|1908|Salome'nin Dansı|La Danse de Salomé|Vision of Salomé|London|Maud Allan Salome
+shawn|Ted Shawn|1919|Ted Shawn, Denishawn topluluğunda|Ted Shawn, compagnie Denishawn|Ted Shawn of the Denishawn Company|Los Angeles|Ted Shawn Denishawn dancer
+wiesenthal|Grete Wiesenthal|1908|Viyana valsi|Valse viennoise|Viennese Waltz|Vienna|Grete Wiesenthal
+hellerau|Émile Jaques-Dalcroze|1912|Hellerau'da ritmik beden eğitimi|La Rythmique à Hellerau|Eurhythmics at Hellerau|Hellerau, Dresden|Dalcroze Hellerau Rhythmus
+graham|Martha Graham|1930|Martha Graham|=|=|New York|Martha Graham dance
+laban|Rudolf von Laban|1914|Monte Verità'da açık hava dansı|Danse en plein air au Monte Verità|Open-Air Dance at Monte Verità|Ascona|Laban Monte Verità dance
+@pf-cir|performance|europe
+zazel|Zazel|1877|Zazel: insan gülle|Zazel, la femme-canon|Zazel, the Human Cannonball|London|Zazel human cannonball
+grimaldi|Joseph Grimaldi|1810|Palyaço Joey|Le Clown Joey|Joey the Clown|London|Joseph Grimaldi clown
+buffalo-bill|Buffalo Bill|1899|Buffalo Bill'in Vahşi Batı gösterisi|Le Wild West Show de Buffalo Bill|Buffalo Bill's Wild West||Buffalo Bill's Wild West poster
+thurston|Howard Thurston|1914|Thurston'ın sihirbazlık afişi|Affiche du magicien Thurston|Thurston Magic Poster||Thurston magician poster
+leitzel|Lillian Leitzel|1925|Halkada Lillian Leitzel|Lillian Leitzel aux anneaux|Lillian Leitzel on the Rings||Lillian Leitzel
+chung-ling-soo|Chung Ling Soo|1908|Chung Ling Soo afişi|Affiche de Chung Ling Soo|Chung Ling Soo Poster|London|Chung Ling Soo poster
+fratellini|Fratellini brothers|1923|Fratellini palyaçoları|Les Clowns Fratellini|The Fratellini Clowns|Paris|Fratellini clowns
+@pf-bal|performance|europe
+noverre|Jean-Georges Noverre|1781|Jason ve Medea|Jason et Médée|Jason et Médée|London|Noverre Jason et Médée ballet
+barberina|Barbara Campanini|1745|La Barberina|=|=|Berlin|Barbara Campanini Barberina Pesne
+cerrito|Fanny Cerrito|1843|"Ondine"de Fanny Cerrito|Fanny Cerrito dans « Ondine »|Fanny Cerrito in Ondine|London|Fanny Cerrito
+livry|Emma Livry|1861|"Kelebek"te Emma Livry|Emma Livry dans « Le Papillon »|Emma Livry in Le Papillon|Paris|Emma Livry
+cecchetti|Enrico Cecchetti|1890|Mavi Kuş, "Uyuyan Güzel"|L'Oiseau bleu, « La Belle au bois dormant »|The Bluebird, The Sleeping Beauty|St Petersburg|Cecchetti Bluebird Sleeping Beauty
+grahn|Lucile Grahn|1836|"La Sylphide"de Lucile Grahn|Lucile Grahn dans « La Sylphide »|Lucile Grahn in La Sylphide|København|Lucile Grahn
+excelsior|Luigi Manzotti|1881|Excelsior|=|=|Teatro alla Scala, Milano|ballo Excelsior Manzotti
+zucchi|Virginia Zucchi|1886|"Esmeralda"da Virginia Zucchi|Virginia Zucchi dans « La Esmeralda »|Virginia Zucchi in La Esmeralda|St Petersburg|Virginia Zucchi
+@f-con|photo|namerica
+arbus-grenade|Diane Arbus|1962|Oyuncak El Bombalı Çocuk|Enfant avec une grenade en plastique|Child with Toy Hand Grenade in Central Park||WIKI:Child with Toy Hand Grenade in Central Park
+sherman96|Cindy Sherman|1981|İsimsiz #96|=|=||WIKI:Untitled 96
+wall-pfw|Jeff Wall|1979|Kadınlar İçin Resim|Picture for Women|Picture for Women||WIKI:Picture for Women
+wall-mimic|Jeff Wall|1982|Taklit|Mimic|Mimic||WIKI:Mimic (Jeff Wall)
+wall-dead|Jeff Wall|1992|Ölü Askerler Konuşuyor|Dead Troops Talk|Dead Troops Talk||WIKI:Dead Troops Talk
+serrano-pc|Andres Serrano|1987|Piss Christ|=|=||WIKI:Piss Christ
+sander-farmers|Richard Prince|1989|İsimsiz (Kovboy)|Sans titre (Cowboy)|Untitled (Cowboy)||WIKI:Untitled (Cowboy)
+wall-destroyed|Jeff Wall|1978|Yıkılmış Oda|The Destroyed Room|The Destroyed Room||WIKI:The Destroyed Room (photograph)
+gursky-chicago|Andreas Gursky|1999|Chicago Ticaret Borsası II|Chicago Board of Trade II|Chicago Board of Trade II||WIKI:Chicago Board of Trade II
+sherman-153|Cindy Sherman|1985|İsimsiz #153|=|=||WIKI:Untitled 153
+@f-afr|photo|africa
+mcgill|Augustus Washington|1855|Urias McGill|Urias McGill|Urias McGill|Library of Congress, Washington|Augustus Washington daguerreotype McGill
+ovonramwen|Jonathan Adagogo Green|1897|Benin Kralı Ovonramwen Ivy yatında|L'Oba Ovonramwen à bord de l'Ivy|Oba Ovonramwen aboard the Ivy||Ovonramwen Green 1897 photograph
+fortier-timbuktu|Edmond Fortier|1906|Timbuktu'da bir sokak|Une rue de Tombouctou|A Street in Timbuktu|Tombouctou|Fortier Tombouctou carte postale
+fortier-dakar|Edmond Fortier|1908|Senegalli kadın (kartpostal)|Femme du Sénégal (carte postale)|Senegalese Woman (Postcard)|Dakar|Edmond Fortier Sénégal femme
+accolatse|Alex Accolatse|1910|Lomé'den portre|Portrait de Lomé|Portrait from Lomé|Lomé|Accolatse Lomé photographer
+gomes-zanzibar|A. C. Gomes|1890|Zanzibar kapısı ve sokağı|Rue de Zanzibar|Zanzibar Street|Zanzibar|A.C. Gomes Zanzibar photograph
+duggan-cronin|Alfred Duggan-Cronin|1925|Güney Afrikalı genç kadın|Jeune femme d'Afrique du Sud|Young South African Woman||Duggan-Cronin photograph
+barnard-sanle|Neils Walwin Holm|1900|Lagos'ta tekne yarışı|Lagos vers 1900|Lagos around 1900|Lagos|N. W. Holm Lagos photograph
+lisk-carew-freetown|Alphonso Lisk-Carew|1910|Freetown sokağı|Une rue de Freetown|Street in Freetown|Freetown|Lisk-Carew Freetown Sierra Leone
+zagourski-woman|Casimir Zagourski|1930|Mangbetu kadını|Femme mangbetu|Mangbetu Woman|Kongo;Congo;Congo|Zagourski Mangbetu woman
+@f-latin|photo|americas
+chambi-giant|Martín Chambi|1925|Paruro'lu dev|Le Géant de Paruro|The Giant of Paruro|Cusco|Martín Chambi gigante Paruro
+modotti-sickle|Tina Modotti|1927|Mermi kemeri, mısır, orak|Cartouchière, maïs, faucille|Bandolier, Corn, Sickle|México|Tina Modotti sickle bandolier corn
+modotti-parade|Tina Modotti|1926|İşçilerin yürüyüşü|Défilé de travailleurs|Workers Parade|México|Tina Modotti workers parade
+brehme-popo|Hugo Brehme|1920|Popocatépetl Yanardağı|Le Popocatépetl|Popocatépetl|México|Hugo Brehme Popocatepetl
+brehme-zapata|Hugo Brehme|1911|Emiliano Zapata, Cuernavaca'da|Emiliano Zapata à Cuernavaca|Emiliano Zapata in Cuernavaca|Cuernavaca|Emiliano Zapata Cuernavaca 1911 photograph
+soldadera|=Casasola Archive|1912|Trendeki soldadera (Adelita)|Soldadera dans le train (Adelita)|Soldadera on the Train (Adelita)|México|Adelita soldadera tren Casasola
+courret|Eugène Courret|1870|Lima'nın örtülü kadını (tapada)|Tapada de Lima|Tapada Limeña|Lima|Courret Lima tapada fotografía
+frisch-amazon|Albert Frisch|1867|Amazon'dan bir görünüm|Vue de l'Amazone|View of the Amazon|Amazonas|Albert Frisch Amazonas 1867
+ferrez-corcovado|Marc Ferrez|1890|Botafogo Koyu ve Şeker Ekmeği|Baie de Botafogo et Pain de Sucre|Botafogo Bay and Sugarloaf|Rio de Janeiro|Marc Ferrez Botafogo Pão de Açúcar
+waite|C. B. Waite|1904|Meksikalı satıcılar|Vendeurs mexicains|Mexican Vendors|México|C. B. Waite photograph Mexico
+@f-color|photo|europe
+joly-lily|John Joly|1898|Yılan yastığı ve antoryumlar|Arum et anthuriums|Arum Lily and Anthuriums|Dublin|John Joly colour photograph
+lumiere-umbrella|=Lumière brothers|1907|Şemsiyeli genç kadın (otokrom)|Jeune femme à l'ombrelle (autochrome)|Young Lady with an Umbrella (Autochrome)|Lyon|Lumière autochrome 1907
+kuhn-kids|Heinrich Kühn|1908|Yamaçta Mary Warner ve çocuklar|Miss Mary et les enfants (autochrome)|Miss Mary and the Children (Autochrome)||Heinrich Kühn autochrome
+ogorman-christina|Mervyn O'Gorman|1913|Kırmızılı Christina|Christina en rouge|Christina in Red|Lulworth Cove|Mervyn O'Gorman Christina red
+castelnau|Paul Castelnau|1917|Senegalli tirailleur (otokrom)|Tirailleur sénégalais (autochrome)|Senegalese Tirailleur (Autochrome)||Paul Castelnau autochrome 1917
+passet-mongolia|Stéphane Passet|1913|Moğolistan, otokrom|Mongolie, autochrome|Mongolia, Autochrome|Musée Albert-Kahn, Boulogne|Stéphane Passet autochrome 1913
+leon-kahn|Auguste Léon|1913|Kahn Arşivi: Balkanlar'dan otokrom|Archives de la Planète : autochrome des Balkans|Archives of the Planet: Balkan Autochrome|Musée Albert-Kahn, Boulogne|Auguste Léon autochrome
+coburn-twain|Alvin Langdon Coburn|1908|Kırmızı cübbeli yazar (Mark Twain)|L'Écrivain en rouge (Mark Twain)|The Writer in Red (Mark Twain)||Mark Twain autochrome Coburn 1908
+nilov|Sergei Prokudin-Gorskii|1910|Nil Manastırı, Seliger Gölü|Monastère de Nil, lac Seliger|Nilov Monastery, Lake Seliger||Prokudin-Gorskii Nilova monastery
+lee-homesteader|Russell Lee|1940|Pie Town'lı çiftçi ailesi (Kodachrome)|Famille de Pie Town (Kodachrome)|Homesteader Family, Pie Town (Kodachrome)|Pie Town, New Mexico|Jack Whinery homesteader family Pie Town
+@f-nv|photo|europe
+moholy-balconies|László Moholy-Nagy|1926|Bauhaus Balkonları|Les Balcons du Bauhaus|Bauhaus Balconies|Dessau|Moholy-Nagy Bauhaus balconies
+rodchenko-stairs|Aleksandr Rodchenko|1930|Merdivenler|L'Escalier|Stairs|Moskova;Moscou;Moscow|Rodchenko stairs photograph
+rodchenko-mother|Aleksandr Rodchenko|1924|Annemin Portresi|Portrait de ma mère|Portrait of My Mother|Moskova;Moscou;Moscow|Rodchenko portrait of mother photograph
+rodchenko-trumpet|Aleksandr Rodchenko|1930|Borazan çalan öncü|Pionnier à la trompette|Pioneer with a Trumpet|Moskova;Moscou;Moscow|Rodchenko pioneer trumpet
+blossfeldt-adiantum|Karl Blossfeldt|1928|Baldırıkara eğreltisi|Adiantum pedatum|Maidenhair Fern||Karl Blossfeldt Adiantum pedatum
+blossfeldt-equisetum|Karl Blossfeldt|1928|Atkuyruğu (Equisetum)|Prêle (Equisetum)|Horsetail (Equisetum)||Karl Blossfeldt Equisetum
+blossfeldt-delph|Karl Blossfeldt|1928|Hezaren yaprağı|Feuille de delphinium|Larkspur Leaf||Karl Blossfeldt Delphinium
+stone-files|Sasha Stone|1926|Dosyalar|Fichiers|Files||Sasha Stone photograph Berlin
+funke-glass|Jaromír Funke|1923|Camlı natürmort|Composition au verre|Composition with Glass||Jaromír Funke photograph
+@f-calo|photo|europe
+talbot-haystack|William Henry Fox Talbot|1844|Saman Yığını|La Meule de foin|The Haystack||Talbot haystack
+talbot-ladder|William Henry Fox Talbot|1844|Merdiven|L'Échelle|The Ladder||Fox Talbot The Ladder Pencil of Nature
+talbot-window|William Henry Fox Talbot|1835|Lacock Manastırı'nın kafesli penceresi|Fenêtre à croisillons, Lacock|Latticed Window, Lacock Abbey|Lacock|Talbot latticed window Lacock
+daguerre-atelier|Louis Daguerre|1837|Sanatçının Atölyesi|L'Atelier de l'artiste|The Artist's Studio|Société française de photographie, Paris|Daguerre Atelier de l'artiste 1837
+negre-sweeps|Charles Nègre|1851|Yürüyen Baca Temizleyicileri|Les Ramoneurs en marche|Chimney Sweeps Walking|Paris|Charles Nègre ramoneurs
+negre-stryge|Charles Nègre|1853|Stryge (Notre-Dame)|Le Stryge|The Stryge|Paris|Charles Nègre Stryge
+lesecq-chartres|Henri Le Secq|1852|Chartres Katedrali'nden heykeller|Sculptures de la cathédrale de Chartres|Sculptures of Chartres Cathedral|Chartres|Henri Le Secq Chartres
+legray-carcassonne|Gustave Le Gray|1851|Carcassonne surları|Remparts de Carcassonne|Ramparts of Carcassonne|Carcassonne|Le Gray Carcassonne Mission héliographique
+baldus-arles|Édouard Baldus|1851|Saint-Trophime Manastırı, Arles|Cloître Saint-Trophime, Arles|Cloister of Saint-Trophime, Arles|Arles|Baldus cloître Saint-Trophime Arles
+fenton-moscow|Roger Fenton|1852|Kremlin'in kubbeleri|Les Coupoles du Kremlin|Domes of the Kremlin|Moskova;Moscou;Moscow|Roger Fenton Moscow Kremlin 1852
+@f-ott|photo|anatolia
+pesce-persepolis|Luigi Pesce|1858|Persepolis harabeleri|Ruines de Persépolis|Ruins of Persepolis|Persepolis|Luigi Pesce Persepolis|middleeast
+naser-shah|=Qajar court|1865|Nasıreddin Şah ve sarayı|Nassereddine Chah et sa cour|Naser al-Din Shah and his Court|Tahran;Téhéran;Tehran|Naser al-Din Shah photograph Golestan 19th century|middleeast
+sevruguin-dome|Antoin Sevruguin|1890|Zurhane pehlivanları|Lutteurs du zourkhaneh|Zurkhaneh Wrestlers|Tahran;Téhéran;Tehran|Sevruguin wrestlers pahlavan|middleeast
+sevruguin-dervish|Antoin Sevruguin|1890|Derviş|Derviche|Dervish|İran;Iran;Iran|Sevruguin dervish|middleeast
+abdullah-aziz|Abdullah Frères|1869|Sultan Abdülaziz'in portresi|Portrait du sultan Abdülaziz|Portrait of Sultan Abdülaziz|İstanbul|Abdullah Frères Abdülaziz
+abdullah-fire|Abdullah Frères|1890|İstanbul itfaiyesi|Pompiers d'Istanbul|Istanbul Fire Brigade|İstanbul|Abdullah Frères fire brigade
+robertson-fountain|James Robertson|1854|III. Ahmed Çeşmesi|La Fontaine d'Ahmet III|Fountain of Ahmed III, Constantinople|İstanbul|James Robertson fountain Constantinople 1850s
+frith-philae|Francis Frith|1857|Philae'de Traianus Köşkü|Le Kiosque de Trajan, Philae|Trajan's Kiosk, Philae|Aswan|Francis Frith Philae
+bonfils-dome|Félix Bonfils|1870|Kubbetü's-Sahra|Le Dôme du Rocher|View of the Dome of the Rock|Kudüs;Jérusalem;Jerusalem|Bonfils Dome of the Rock
+sebah-dervishes|Pascal Sébah|1875|Mevlevi dervişleri|Derviches tourneurs|Whirling Dervishes|İstanbul|Sébah dervishes Constantinople
+@f-fsa|photo|namerica
+evans-stand|Walker Evans|1936|Yol Kenarı Tezgâhı|Étal au bord de la route|Roadside Stand near Birmingham|Alabama|Walker Evans roadside stand Birmingham
+evans-bethlehem|Walker Evans|1935|Bethlehem: mezarlık ve çelik fabrikası|Bethlehem : cimetière et aciérie|Bethlehem Graveyard and Steel Mill|Pennsylvania|Walker Evans Bethlehem graveyard steel mill
+lange-la|Dorothea Lange|1937|Los Angeles'a Doğru|Vers Los Angeles|Toward Los Angeles|California|Dorothea Lange Toward Los Angeles
+lange-tractored|Dorothea Lange|1938|Traktörlerin Sürdüğü Tarla|Terres labourées au tracteur|Tractored Out|Texas|Dorothea Lange tractored out Childress
+rothstein-skull|Arthur Rothstein|1936|Kurumuş toprakta sığır kafatası|Crâne de bœuf sur la terre craquelée|Steer Skull on Parched Earth|South Dakota|Arthur Rothstein skull
+wolcott-juke|Marion Post Wolcott|1939|Juke joint'te dans|Danse dans un juke joint|Jitterbugging in a Juke Joint|Clarksdale, Mississippi|Wolcott jitterbugging juke joint
+delano-station|Jack Delano|1943|Chicago Union İstasyonu|Union Station, Chicago|Union Station, Chicago|Chicago|Jack Delano Union Station Chicago 1943
+lee-cooler|Russell Lee|1939|Ayrılmış su sebili|La Fontaine d'eau de la ségrégation|Segregated Water Cooler|Oklahoma City|Russell Lee water cooler Oklahoma City 1939
+vachon-elevators|John Vachon|1938|Omaha'nın tahıl siloları|Silos à grain, Omaha|Grain Elevators, Omaha|Omaha, Nebraska|John Vachon Omaha 1938
+@f-west|photo|namerica
+osullivan-shoshone|Timothy O'Sullivan|1874|Shoshone Şelalesi|Les Chutes Shoshone|Shoshone Falls|Idaho|O'Sullivan Shoshone Falls
+osullivan-dunes|Timothy O'Sullivan|1867|Carson Çölü'nün kum tepeleri|Dunes du désert de Carson|Sand Dunes, Carson Desert|Nevada|O'Sullivan sand dunes Carson desert
+gardner-cracked|Alexander Gardner|1865|Başkanın çatlak cam portresi|Portrait à la plaque fêlée|The Cracked-plate Portrait||Lincoln cracked plate portrait Gardner
+brady-sherman|Mathew Brady|1865|General Sherman|Le général Sherman|General Sherman||Brady William Tecumseh Sherman portrait
+barnard-atlanta|George N. Barnard|1864|Atlanta harabeleri|Ruines d'Atlanta|Ruins in Atlanta|Atlanta|George N. Barnard Atlanta 1864
+russell-river|Andrew J. Russell|1868|Green River Geçici Köprüsü|Pont provisoire, Green River|Temporary Bridge, Green River|Wyoming|Andrew J. Russell Green River citadel rock
+jackson-geyser|William Henry Jackson|1871|Mammoth Kaplıcaları|Sources de Mammoth|Mammoth Hot Springs|Yellowstone|William Henry Jackson Mammoth Hot Springs Yellowstone
+muybridge-yosemite|Eadweard Muybridge|1872|Yosemite Vadisi|Vallée de Yosemite|Yosemite Valley, Mammoth Plate|California|Muybridge Yosemite 1872
+butcher-sod|Solomon D. Butcher|1886|Çim evin önünde çiftçi ailesi|Famille devant sa maison de terre|Family in front of a Sod House|Nebraska|Solomon Butcher sod house
+curtis-vanishing|Edward S. Curtis|1904|Yok Olan Irk|La Race qui disparaît|The Vanishing Race||Curtis Vanishing Race Navaho
+fly-geronimo|C. S. Fly|1886|Geronimo ve savaşçıları|Geronimo et ses guerriers|Geronimo and his Warriors|Sonora|C. S. Fly Geronimo 1886

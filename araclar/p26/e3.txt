@@ -1,0 +1,114 @@
+@in-thr|concept|world
+key-hand|Chiharu Shiota|2015|Eldeki Anahtar|La Clé dans la main|The Key in the Hand|Venedik Bienali;Biennale de Venise;Venice Biennale|Chiharu Shiota Key in the Hand
+uncertain-journey|Chiharu Shiota|2016|Belirsiz Yolculuk|Voyage incertain|Uncertain Journey|Blain Southern, Berlin|Chiharu Shiota Uncertain Journey
+saraceno-orbit|Tomás Saraceno|2013|Yörüngede (in orbit)|En orbite (in orbit)|in orbit|K21, Düsseldorf|Saraceno in orbit K21
+echelman-she|Janet Echelman|2005|Değişen Kadın (She Changes)|She Changes|She Changes|Porto|Janet Echelman She Changes Porto
+umbrellas|Christo and Jeanne-Claude|1991|Şemsiyeler|Les Parapluies|The Umbrellas|Japonya ve Kaliforniya;Japon et Californie;Japan and California|Christo Umbrellas 1991
+neto-leviathan|Ernesto Neto|2006|Leviathan Thot|=|=|Panthéon, Paris|Ernesto Neto Leviathan Thot Panthéon
+dawe-plexus|Gabriel Dawe|2015|Plexus A1|=|=|Renwick Gallery, Washington|Gabriel Dawe Plexus
+macadam-net|Toshiko Horiuchi MacAdam|2009|Ağ Ormanı (Woods of Net)|La Forêt de filets|Woods of Net|Hakone Open-Air Museum|Hakone Open Air Museum net Toshiko Horiuchi
+@chinacont|sculpture|asia
+aiww-zodiac|Ai Weiwei|2010|Hayvanlar Çemberi / Zodyak Başları|Cercle d'animaux / Têtes du zodiaque|Circle of Animals/Zodiac Heads||Ai Weiwei Circle of Animals Zodiac Heads
+aiww-journey|Ai Weiwei|2017|Yolculuğun Yasası|La Loi du voyage|Law of the Journey|Národní galerie, Praha|Ai Weiwei Law of the Journey
+laughter|Yue Minjun|2009|A-maze-ing Laughter|=|=|Vancouver|A-maze-ing Laughter Vancouver
+xubing-phoenix|Xu Bing|2010|Anka|Phénix|Phoenix||Xu Bing Phoenix
+zhang-buddha|Zhang Huan|2007|Üç Bacaklı Buda|Bouddha à trois jambes|Three Legged Buddha|Storm King, New York|Zhang Huan Three Legged Buddha
+huang-serpent|Huang Yong Ping|2012|Okyanus Yılanı|Serpent d'océan|Ocean Serpent|Saint-Brevin-les-Pins|Serpent d'océan Huang Yong Ping
+sui-mao|Sui Jianguo|1997|Miras Ceketi (Mao ceketi)|Veste de l'héritage (veste Mao)|Legacy Mantle (Mao Jacket)||Sui Jianguo Mao jacket
+sui-dinosaur|Sui Jianguo|1999|Made in China (dinozor)|Made in China (dinosaure)|Made in China (Dinosaur)||Sui Jianguo dinosaur Made in China
+cai-headon|Cai Guo-Qiang|2006|Kafa Kafaya|Head On|Head On|Deutsche Guggenheim, Berlin|Cai Guo-Qiang Head On wolves
+@in-mon|concept|europe
+marsyas|Anish Kapoor|2002|Marsyas|=|=|Tate Modern, London|Kapoor Marsyas Tate Modern
+test-site|Carsten Höller|2006|Deneme Alanı (kaydıraklar)|Test Site (toboggans)|Test Site (slides)|Tate Modern, London|Carsten Höller Test Site slides Tate Modern
+walker-fons|Kara Walker|2019|Fons Americanus|=|=|Tate Modern, London|Kara Walker Fons Americanus
+huang-empires|Huang Yong Ping|2016|İmparatorluklar|Empires|Empires|Grand Palais, Paris|Huang Yong Ping Empires Monumenta Grand Palais
+buren-excentrique|Daniel Buren|2012|Excentrique(s)|=|=|Grand Palais, Paris|Buren Excentrique(s) Monumenta
+serra-promenade|Richard Serra|2008|Gezinti|Promenade|Promenade|Grand Palais, Paris|Richard Serra Promenade Monumenta 2008
+boltanski-personnes|Christian Boltanski|2010|Personnes|=|=|Grand Palais, Paris|Boltanski Personnes Monumenta
+eliasson-versailles|Olafur Eliasson|2016|Versailles Şelalesi|Waterfall, Versailles|Waterfall, Versailles|Versailles|Eliasson Waterfall Versailles
+balka|Mirosław Bałka|2009|Nasıl Olduğu (How It Is)|How It Is|How It Is|Tate Modern, London|Balka How It Is Tate Modern
+@in-per|concept|world
+upside-mushroom|Carsten Höller|2000|Baş Aşağı Mantar Odası|Upside-Down Mushroom Room|Upside-Down Mushroom Room|Fondazione Prada, Milano|Carsten Höller Upside Down Mushroom Room
+cruzdiez|Carlos Cruz-Diez|1995|Chromosaturation|=|=||Cruz-Diez Chromosaturation
+erlich-batiment|Leandro Erlich|2004|Bina (Bâtiment)|Bâtiment|Bâtiment (Building)||Leandro Erlich Bâtiment
+graham-pavilion|Dan Graham|1996|Yeni Uzay (cam pavyon)|Pavillon de verre sans tain|Two-Way Mirror Pavilion||Dan Graham pavilion two-way mirror
+aitken-mirage|Doug Aitken|2017|Serap|Mirage|Mirage||Doug Aitken Mirage
+eliasson-tunnel|Olafur Eliasson|2007|Tek Yönlü Renk Tüneli|One-way colour tunnel|One-Way Colour Tunnel||Eliasson One-way colour tunnel
+nakaya-bilbao|Fujiko Nakaya|1998|Sis Heykeli #08025 (F.O.G.)|Sculpture de brouillard (F.O.G.)|Fog Sculpture #08025 (F.O.G.)|Guggenheim Bilbao|Fujiko Nakaya fog sculpture Guggenheim Bilbao
+@in-tot|concept|europe
+abstract-cabinet|El Lissitzky|1927|Soyut Kabine|Le Cabinet abstrait|Abstract Cabinet|Hannover|Kabinett der Abstrakten Hannover
+orangerie|Claude Monet|1927|Nilüferler Odası (Orangerie)|Les Salles des Nymphéas (Orangerie)|The Water Lilies Rooms (Orangerie)|Musée de l'Orangerie, Paris|Orangerie Nymphéas salle
+vence|Henri Matisse|1951|Vence Şapeli|La Chapelle du Rosaire de Vence|Rosary Chapel, Vence|Vence|Chapelle du Rosaire Vence Matisse
+brancusi-atelier|Constantin Brancusi|1957|Brancusi'nin atölyesi|L'Atelier Brancusi|Brancusi's Studio|Centre Pompidou, Paris|Atelier Brancusi
+hon|Niki de Saint Phalle|1966|Hon – bir katedral|Hon – en katedral|Hon – en katedral|Moderna Museet, Stockholm|Hon en katedral Niki de Saint Phalle
+fontana-neon|Lucio Fontana|1951|Uzamsal Işık (neon)|Structure au néon|Neon Structure for the 9th Milan Triennale|Museo del Novecento, Milano|Lucio Fontana neon Triennale Museo del Novecento
+vasarely-foundation|Victor Vasarely|1976|Vasarely Vakfı salonları|La Fondation Vasarely|Fondation Vasarely|Aix-en-Provence|Fondation Vasarely intérieur
+nevelson-chapel|Louise Nevelson|1977|İyi Çoban Şapeli|La Chapelle du Bon Pasteur|Chapel of the Good Shepherd|New York|Nevelson Chapel Saint Peter's Church
+@yba|sculpture|europe
+verity|Damien Hirst|2012|Verity|=|=|Ilfracombe|Damien Hirst Verity Ilfracombe
+virgin-mother|Damien Hirst|2005|Bakire Anne|The Virgin Mother|The Virgin Mother||Damien Hirst Virgin Mother
+alison-lapper|Marc Quinn|2005|Alison Lapper Hamile|Alison Lapper enceinte|Alison Lapper Pregnant|Trafalgar Square, London|Alison Lapper Pregnant
+quinn-planet|Marc Quinn|2008|Gezegen|Planet|Planet|Gardens by the Bay, Singapore|Marc Quinn Planet Gardens by the Bay
+embankment|Rachel Whiteread|2005|Embankment|=|=|Tate Modern, London|Rachel Whiteread Embankment
+water-tower|Rachel Whiteread|1998|Su Kulesi|Water Tower|Water Tower|New York|Rachel Whiteread Water Tower
+emin-foryou|Tracey Emin|2008|Senin İçin|For You|For You|Liverpool Cathedral|Tracey Emin For You Liverpool Cathedral
+turk-nail|Gavin Turk|2011|Çivi|Nail|Nail|London|Gavin Turk Nail London
+lucas-perceval|Sarah Lucas|2006|Perceval|=|=||Sarah Lucas Perceval
+@in-obj|concept|world
+carhenge|Jim Reinders|1987|Carhenge|=|=|Alliance, Nebraska|Carhenge
+arman-peace|Arman|1995|Barış Umudu|Espoir de paix|Hope for Peace|Yarze, Beyrut;Yarzé, Beyrouth;Yarze, Beirut|Hope for Peace Arman Lebanon
+nek-chand|Nek Chand|1976|Kaya Bahçesi|Rock Garden|Rock Garden|Chandigarh|Rock Garden Chandigarh sculptures
+parker-colddark|Cornelia Parker|1991|Soğuk Karanlık Madde|Cold Dark Matter|Cold Dark Matter|Tate, London|Cornelia Parker Cold Dark Matter
+rubins-bigedge|Nancy Rubins|2009|Büyük Kenar|Big Edge|Big Edge|Las Vegas|Nancy Rubins Big Edge
+choi-doors|Choi Jeong Hwa|2009|1000 Kapı|1000 portes|1000 Doors|Seul;Séoul;Seoul|Choi Jeong Hwa 1000 doors
+schmitz-gupta|Subodh Gupta|2008|Kontrol Hattı|Line of Control|Line of Control|New Delhi|Subodh Gupta Line of Control
+@n-robot|newmedia|world
+legible-city|Jeffrey Shaw|1989|Okunabilir Kent|La Ville lisible|The Legible City|ZKM, Karlsruhe|Jeffrey Shaw Legible City
+wooden-mirror|Daniel Rozin|1999|Ahşap Ayna|Miroir de bois|Wooden Mirror||Daniel Rozin mirror
+text-rain|Camille Utterback|1999|Harf Yağmuru|Pluie de lettres|Text Rain||Text Rain Utterback
+pulse-room|Rafael Lozano-Hemmer|2006|Nabız Odası|Pulse Room|Pulse Room||Lozano-Hemmer Pulse Room
+body-movies|Rafael Lozano-Hemmer|2001|Beden Filmleri|Body Movies|Body Movies||Lozano-Hemmer Body Movies
+third-hand|Stelarc|1980|Üçüncü El|Troisième main|Third Hand||Stelarc third hand
+robotlab-bible|robotlab|2007|bios [İncil]|bios [Bible]|bios [bible]|ZKM, Karlsruhe|robotlab bios bible
+tresset|Patrick Tresset|2011|İnsan Çalışması #1|Human Study #1|Human Study #1||Patrick Tresset robot drawing
+aida|Aidan Meller|2019|Ai-Da|=|=||Ai-Da robot artist
+macmurtrie|Chico MacMurtrie|2010|Şişme mimari bedenler|Corps architecturaux gonflables|Inflatable Architectural Body||Chico MacMurtrie
+@n-syn|newmedia|world
+rhythmicon|Henry Cowell and Leon Theremin|1931|Rhythmicon|=|=||Rhythmicon
+novachord|Laurens Hammond|1939|Novachord|=|=||Hammond Novachord
+sackbut|Hugh Le Caine|1948|Elektronik Sackbut|Sacqueboute électronique|Electronic Sackbut||Electronic sackbut Le Caine
+rca-mk2|Harry Olson and Herbert Belar|1957|RCA Mark II|=|=|Columbia University, New York|RCA Mark II synthesizer
+mellotron|Bradley brothers|1963|Mellotron|=|=||Mellotron M400
+buchla100|Don Buchla|1965|Buchla 100|=|=||Buchla 100 series
+minimoog|Robert Moog|1970|Minimoog|=|=||Minimoog
+arp2600|Alan R. Pearlman|1971|ARP 2600|=|=||ARP 2600
+tr808|Ikutaro Kakehashi (Roland)|1980|Roland TR-808|=|=||Roland TR-808
+dx7|John Chowning (Yamaha)|1983|Yamaha DX7|=|=||Yamaha DX7
+@n-light|newmedia|world
+urban-light|Chris Burden|2008|Kent Işığı|Urban Light|Urban Light|LACMA, Los Angeles|Urban Light Chris Burden LACMA
+bay-lights|Leo Villareal|2013|Körfez Işıkları|The Bay Lights|The Bay Lights|San Francisco|Bay Lights Bay Bridge Villareal
+munro-field|Bruce Munro|2016|Işık Tarlası|Field of Light|Field of Light|Uluru|Bruce Munro Field of Light
+twilight-epiphany|James Turrell|2012|Alacakaranlık Epifanisi|Twilight Epiphany|Twilight Epiphany|Rice University, Houston|Turrell Twilight Epiphany Rice
+sonnier-munich|Keith Sonnier|1992|Işık Yolu|Lichtweg|Lichtweg|Münih Havalimanı;Aéroport de Munich;Munich Airport|Keith Sonnier Lichtweg Munich airport
+piene-ballet|Otto Piene|1961|Işık Balesi|Ballet de lumière|Light Ballet||Otto Piene Lichtballett
+nannucci-ring|Maurizio Nannucci|2002|Bütün Sanat Çağdaş Olmuştur|All Art Has Been Contemporary|All Art Has Been Contemporary||Nannucci All art has been contemporary
+irwin-light|Robert Irwin|2007|Işık ve Mekân|Light and Space|Light and Space|MCASD, San Diego|Robert Irwin Light and Space fluorescent
+nauman-neon|Bruce Nauman|1983|Neon yazılar|Néons|Neon Works||Bruce Nauman neon
+@n-vr|newmedia|world
+sensorama|Morton Heilig|1962|Sensorama|=|=||Sensorama Heilig
+aspen-map|MIT Architecture Machine Group|1978|Aspen Film Haritası|Aspen Movie Map|Aspen Movie Map||Aspen Movie Map
+eyephone|Jaron Lanier (VPL)|1989|VPL veri eldiveni ve gözlüğü|Gant et casque VPL|VPL DataGlove and EyePhone||VPL Dataglove EyePhone
+power-glove|=Mattel and Nintendo|1989|Power Glove|=|=||Nintendo Power Glove
+virtuality|Jonathan Waldern|1991|Virtuality oyun salonu makinesi|Borne d'arcade Virtuality|Virtuality Arcade Machine||Virtuality VR arcade
+google-glass|=Google X|2013|Google Glass|=|=||Google Glass
+vive|=HTC and Valve|2016|HTC Vive|=|=||HTC Vive headset
+psvr|=Sony|2016|PlayStation VR|=|=||PlayStation VR headset
+@n-snd|newmedia|world
+stalacpipe|Leland Sprinkle|1956|Büyük Sarkıt Orgu|Le Grand Orgue de stalactites|Great Stalacpipe Organ|Luray, Virginia|Great Stalacpipe Organ
+baschet|Bernard and François Baschet|1970|Ses Heykelleri (Structures sonores)|Structures sonores|Sound Structures||Baschet structures sonores
+blackpool-organ|Liam Curtin and John Gooding|2002|Yüksek Gelgit Orgu|High Tide Organ|High Tide Organ|Blackpool|High Tide Organ Blackpool
+tvisongur|Lukas Kühne|2012|Tvísöngur|=|=|Seyðisfjörður|Tvísöngur Seyðisfjörður
+trimpin|Trimpin|2000|IF VI WAS IX|=|=|Museum of Pop Culture, Seattle|Trimpin If VI was IX
+cylindre-sonore|Bernhard Leitner|1987|Ses Silindiri|Le Cylindre sonore|Le Cylindre Sonore|Parc de la Villette, Paris|Cylindre sonore Villette
+sonic-bloom|Dan Corson|2013|Sonic Bloom|=|=|Seattle|Sonic Bloom Dan Corson Seattle
+philipsz|Susan Philipsz|2012|Yaylı Çalgılar İçin Çalışma|Study for Strings|Study for Strings|Kassel Hauptbahnhof|Susan Philipsz
