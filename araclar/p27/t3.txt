@@ -1,0 +1,63 @@
+# cin|Sinema|Cinéma|Cinema|#1F2A44
+réalisateur|m|director|yönetmen|1|Personne qui dirige un film.|Le réalisateur explique la scène aux acteurs.|Yönetmen sahneyi oyunculara anlatıyor.|The director explains the scene to the actors.
+tournage|m|shooting|çekim|1|Période où l'on filme.|Le tournage a commencé en plein hiver.|Çekim kış ortasında başladı.|The shooting began in the middle of winter.
+montage|m|editing|kurgu|1|Travail qui assemble les plans d'un film.|Le montage crée le rythme du film.|Filmin ritmini kurgu yaratır.|The editing creates the rhythm of the film.
+scénario|m|screenplay|senaryo|1|Texte qui raconte l'histoire et les dialogues d'un film.|Le scénario a été réécrit cinq fois.|Senaryo beş kez yeniden yazıldı.|The screenplay was rewritten five times.
+plan-séquence|m|long take|plan-sekans|3|Longue prise sans coupure.|Ce plan-séquence dure huit minutes.|Bu plan-sekans sekiz dakika sürüyor.|This long take lasts eight minutes.
+travelling|m|tracking shot|kaydırma çekimi|2|Mouvement où la caméra se déplace sur des rails.|Un travelling suit l'actrice le long de la plage.|Bir kaydırma çekimi plaj boyunca oyuncuyu izliyor.|A tracking shot follows the actress along the beach.
+plongée|f|high-angle shot|üst açı|3|Vue où la caméra regarde du haut vers le bas.|La plongée rend le personnage minuscule.|Üst açı, karakteri küçücük gösteriyor.|The high-angle shot makes the character look tiny.
+contre-plongée|f|low-angle shot|alt açı|3|Vue où la caméra regarde du bas vers le haut.|La contre-plongée donne du pouvoir au héros.|Alt açı, kahramana güç katıyor.|The low-angle shot gives the hero power.
+fondu enchaîné|m|dissolve|zincirleme geçiş|3|Passage progressif d'une image à la suivante.|Un fondu enchaîné relie le rêve et la réalité.|Zincirleme geçiş rüyayla gerçeği birbirine bağlıyor.|A dissolve links the dream and reality.
+écran|m|screen|perde, ekran|1|Surface où l'on projette un film.|L'écran reste noir pendant dix secondes.|Perde on saniye siyah kalıyor.|The screen stays black for ten seconds.
+bande-son|f|soundtrack|ses bandı|2|Musique, voix et bruits d'un film.|La bande-son fait plus peur que les images.|Ses bandı görüntülerden daha çok korkutuyor.|The soundtrack is scarier than the images.
+film muet|m|silent film|sessiz film|1|Œuvre de cinéma sans dialogues enregistrés.|Un pianiste accompagnait chaque film muet.|Her sessiz filme bir piyanist eşlik ederdi.|A pianist accompanied every silent film.
+court métrage|m|short film|kısa film|1|Œuvre de cinéma de moins d'une heure.|Son premier court métrage a gagné un prix.|İlk kısa filmi bir ödül kazandı.|His first short film won a prize.
+dessin animé|m|animated cartoon|çizgi film|1|Film fait d'images dessinées une à une.|Il fallait des milliers d'images pour un dessin animé.|Bir çizgi film için binlerce resim gerekirdi.|An animated cartoon required thousands of drawings.
+décor|m|set|dekor|1|Lieu construit pour une scène de film ou de théâtre.|Le décor du Cabinet du docteur Caligari est peint.|Doktor Caligari'nin Muayenehanesi'nin dekoru boyanmıştır.|The set of The Cabinet of Dr. Caligari is painted.
+bande-annonce|f|trailer|fragman|1|Petite vidéo qui présente un film avant sa sortie.|La bande-annonce révèle toute l'histoire.|Fragman bütün hikâyeyi ele veriyor.|The trailer gives away the whole story.
+sous-titre|m|subtitle|altyazı|1|Texte traduit en bas de l'image.|Le sous-titre disparaît trop vite.|Altyazı çok çabuk kayboluyor.|The subtitle disappears too quickly.
+hors-champ|m|off-screen space|kadraj dışı|3|Ce qui existe dans la scène mais que la caméra ne montre pas.|Le monstre reste dans le hors-champ.|Canavar kadraj dışında kalıyor.|The monster stays in the off-screen space.
+caméra|f|film camera|kamera|1|Machine qui enregistre des images en mouvement.|La caméra tremble pendant la poursuite.|Kovalamaca sırasında kamera sallanıyor.|The film camera shakes during the chase.
+chef opérateur|m|cinematographer|görüntü yönetmeni|3|Responsable de l'image et de l'éclairage d'un film.|Le chef opérateur a choisi une lumière très douce.|Görüntü yönetmeni çok yumuşak bir ışık seçti.|The cinematographer chose a very soft light.
+# mus|Müze ve sergi|Musée et exposition|Museums and exhibitions|#8A5A2B
+musée|m|museum|müze|1|Bâtiment où l'on conserve et montre des œuvres.|Le musée est fermé le mardi.|Müze salı günleri kapalı.|The museum is closed on Tuesdays.
+exposition|f|exhibition|sergi|1|Présentation publique d'œuvres pendant quelques mois.|L'exposition se termine dimanche prochain.|Sergi önümüzdeki pazar bitiyor.|The exhibition ends next Sunday.
+vernissage|m|opening|açılış|2|Soirée d'inauguration, avec les artistes et les invités.|Le vernissage aura lieu jeudi à dix-neuf heures.|Açılış perşembe on dokuzda yapılacak.|The opening will take place on Thursday at seven.
+commissaire d'exposition|m|curator|küratör|2|Personne qui choisit les œuvres et construit le parcours.|Le commissaire d'exposition a réuni soixante dessins.|Küratör altmış çizimi bir araya getirdi.|The curator brought together sixty drawings.
+conservateur|m|museum keeper|müze uzmanı, konservatör|3|Responsable des collections d'un musée.|Le conservateur surveille l'état des tapisseries.|Müze uzmanı duvar halılarının durumunu izliyor.|The museum keeper monitors the state of the tapestries.
+collection|f|collection|koleksiyon|1|Ensemble d'œuvres réunies par une personne ou une institution.|La collection compte huit cents peintures.|Koleksiyonda sekiz yüz resim var.|The collection includes eight hundred paintings.
+prêt|m|loan|ödünç verme|3|Action de confier une œuvre à une autre institution pour un temps.|Ce prêt vient du musée de Berlin.|Bu ödünç eser Berlin müzesinden geliyor.|This loan comes from the Berlin museum.
+salle|f|room|salon|1|Pièce d'un bâtiment, souvent numérotée pour la visite.|La salle suivante est consacrée au cubisme.|Sonraki salon kübizme ayrılmış.|The next room is devoted to Cubism.
+vitrine|f|display case|vitrin|1|Meuble en verre qui protège des objets.|Les bijoux brillent dans la vitrine.|Mücevherler vitrinde parlıyor.|The jewels sparkle in the display case.
+cartel|m|wall label|eser etiketi|2|Petit panneau à côté d'une œuvre, avec le titre et la date.|Le cartel précise la technique utilisée.|Eser etiketi kullanılan tekniği belirtiyor.|The wall label specifies the technique used.
+visite guidée|f|guided tour|rehberli tur|1|Parcours commenté par un spécialiste.|La visite guidée dure une heure et demie.|Rehberli tur bir buçuk saat sürüyor.|The guided tour lasts an hour and a half.
+billet|m|ticket|bilet|1|Papier que l'on achète pour entrer.|Gardez votre billet jusqu'à la sortie.|Biletinizi çıkışa kadar saklayın.|Keep your ticket until the exit.
+vente aux enchères|f|auction|müzayede|2|Vente publique où l'objet va au plus offrant.|Le tableau a atteint un record à la vente aux enchères.|Tablo müzayedede rekor kırdı.|The painting reached a record at the auction.
+faux|m|forgery|sahte eser|2|Copie que l'on veut faire passer pour l'original.|L'expert a prouvé que c'était un faux.|Uzman bunun sahte bir eser olduğunu kanıtladı.|The expert proved that it was a forgery.
+restauration|f|restoration|onarım, restorasyon|2|Travail qui répare une œuvre abîmée.|La restauration a duré vingt ans.|Restorasyon yirmi yıl sürdü.|The restoration lasted twenty years.
+don|m|donation|bağış|2|Œuvre offerte à une institution.|Ce don a changé l'histoire du musée.|Bu bağış müzenin tarihini değiştirdi.|This donation changed the museum's history.
+accrochage|m|hanging|eserlerin duvara yerleştirilmesi|3|Façon de disposer les tableaux sur les murs.|Le nouvel accrochage mélange les époques.|Eserlerin yeni yerleştirilmesi dönemleri karıştırıyor.|The new hanging mixes periods.
+œuvre d'art|f|work of art|sanat eseri|1|Création belle ou forte d'un artiste.|Une œuvre d'art peut aussi déranger.|Bir sanat eseri rahatsız da edebilir.|A work of art can also disturb.
+galerie|f|gallery|galeri|1|Lieu où l'on expose et vend des œuvres.|La galerie représente douze jeunes artistes.|Galeri on iki genç sanatçıyı temsil ediyor.|The gallery represents twelve young artists.
+fouilles|fp|excavations|kazı|3|Travaux pour retrouver des objets anciens sous la terre.|Les fouilles ont révélé une villa romaine.|Kazı bir Roma villasını ortaya çıkardı.|The excavations revealed a Roman villa.
+# per|Dönem ve üslup|Époques et styles|Periods and styles|#6B4F2A
+siècle|m|century|yüzyıl|1|Période de cent ans.|Ce château date du XVIe siècle.|Bu şato 16. yüzyıldan kalma.|This castle dates from the 16th century.
+époque|f|era|dönem, çağ|1|Période de l'histoire.|À cette époque, peu de femmes entraient à l'Académie.|O dönemde Akademi'ye pek az kadın girebilirdi.|In that era, few women entered the Academy.
+courant|m|movement|akım|1|Groupe d'artistes qui partagent des idées, comme le cubisme.|Le surréalisme est un courant né à Paris.|Sürrealizm Paris'te doğmuş bir akımdır.|Surrealism is a movement born in Paris.
+Renaissance|f|Renaissance|Rönesans|1|Grand renouveau des arts, né en Italie au XVe siècle.|La Renaissance redécouvre l'Antiquité.|Rönesans, Antik Çağ'ı yeniden keşfeder.|The Renaissance rediscovered Antiquity.
+Moyen Âge|m|Middle Ages|Orta Çağ|1|Période entre l'Antiquité et la Renaissance.|Au Moyen Âge, beaucoup d'artistes restaient anonymes.|Orta Çağ'da pek çok sanatçı anonim kalırdı.|In the Middle Ages, many artists remained anonymous.
+Antiquité|f|Antiquity|Antik Çağ|2|Période des Égyptiens, des Grecs et des Romains.|Les sculpteurs de l'Antiquité peignaient leurs statues.|Antik Çağ heykeltıraşları heykellerini boyardı.|The sculptors of Antiquity painted their statues.
+avant-garde|f|avant-garde|avangart|2|Artistes en avance sur leur temps, qui rompent avec la tradition.|L'avant-garde russe rêvait d'un monde nouveau.|Rus avangardı yeni bir dünya hayal ediyordu.|The Russian avant-garde dreamed of a new world.
+manifeste|m|manifesto|manifesto|2|Texte où un groupe annonce ses idées.|Marinetti publie son manifeste dans Le Figaro.|Marinetti manifestosunu Le Figaro'da yayımlar.|Marinetti published his manifesto in Le Figaro.
+abstrait|a|abstract|soyut|1|Qui ne représente rien de reconnaissable.|Ce tableau abstrait n'a pas de titre.|Bu soyut tablonun adı yok.|This abstract painting has no title.
+figuratif|a|figurative|figüratif|2|Qui représente des choses que l'on reconnaît.|Après la guerre, l'art figuratif semblait dépassé.|Savaştan sonra figüratif sanat modası geçmiş görünüyordu.|After the war, figurative art seemed outdated.
+contemporain|a|contemporary|çağdaş|1|Qui appartient à notre temps.|L'art contemporain pose des questions.|Çağdaş sanat sorular sorar.|Contemporary art asks questions.
+ancien|a|ancient|eski|1|Qui existe depuis très longtemps.|Ce vase ancien vient de Chine.|Bu eski vazo Çin'den geliyor.|This ancient vase comes from China.
+dépouillé|a|pared-down|yalın|3|Sans décoration inutile.|Le style dépouillé du Bauhaus reste moderne.|Bauhaus'un yalın üslubu hâlâ modern.|The pared-down style of the Bauhaus is still modern.
+chargé|a|ornate|süslü, yüklü|3|Avec beaucoup, peut-être trop, d'ornements.|Le décor rococo paraît parfois trop chargé.|Rokoko bezeme bazen fazla süslü görünür.|Rococo decoration sometimes looks too ornate.
+novateur|a|innovative|yenilikçi|2|Qui apporte des idées jamais vues.|Son regard novateur a influencé le cinéma.|Yenilikçi bakışı sinemayı etkiledi.|His innovative eye influenced cinema.
+influence|f|influence|etki|1|Pouvoir d'un artiste ou d'une idée sur d'autres.|L'influence du Japon est visible chez Monet.|Monet'de Japonya'nın etkisi görülür.|The influence of Japan is visible in Monet.
+héritage|m|legacy|miras|2|Ce qu'une génération laisse à la suivante.|L'héritage de Cézanne est immense.|Cézanne'ın mirası çok büyüktür.|The legacy of Cézanne is immense.
+rupture|f|break|kopuş|3|Séparation brutale avec ce qui existait avant.|Le cubisme marque une rupture avec la perspective.|Kübizm perspektiften bir kopuşu işaret eder.|Cubism marks a break with perspective.
+élève|m|pupil|öğrenci|1|Personne qui apprend auprès d'un maître.|Léonard a été l'élève de Verrocchio.|Leonardo, Verrocchio'nun öğrencisiydi.|Leonardo was the pupil of Verrocchio.
+apogée|m|peak|doruk|3|Point le plus haut d'une évolution.|L'art khmer atteint son apogée à Angkor.|Khmer sanatı Angkor'da doruğuna ulaşır.|Khmer art reaches its peak at Angkor.

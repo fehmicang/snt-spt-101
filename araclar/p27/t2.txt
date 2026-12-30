@@ -1,0 +1,84 @@
+# egl|Kutsal yapılar|Architecture sacrée|Sacred architecture|#5B6E8C
+église|f|church|kilise|1|Bâtiment où les chrétiens se réunissent pour prier.|L'église du village date du XIIe siècle.|Köyün kilisesi 12. yüzyıldan kalma.|The village church dates from the 12th century.
+cathédrale|f|cathedral|katedral|1|Grande église où siège un évêque.|Monet a peint la cathédrale de Rouen trente fois.|Monet, Rouen Katedrali'ni otuz kez resmetti.|Monet painted Rouen cathedral thirty times.
+mosquée|f|mosque|cami|1|Lieu de prière des musulmans.|La mosquée de Soliman domine la Corne d'Or.|Süleymaniye Camii Haliç'e hâkimdir.|The mosque of Süleyman overlooks the Golden Horn.
+temple|m|temple|tapınak|1|Bâtiment consacré à un dieu, par exemple en Grèce ou en Inde.|Le temple est entouré de colonnes.|Tapınak sütunlarla çevrili.|The temple is surrounded by columns.
+coupole|f|dome|kubbe|1|Toit en forme de demi-sphère.|La coupole de Sainte-Sophie semble flotter.|Ayasofya'nın kubbesi havada duruyor gibidir.|The dome of Hagia Sophia seems to float.
+voûte|f|vault|tonoz|2|Plafond courbe en pierre.|La voûte gothique monte à quarante mètres.|Gotik tonoz kırk metreye yükseliyor.|The Gothic vault rises to forty metres.
+arc-boutant|m|flying buttress|uçan payanda|3|Bras de pierre extérieur qui soutient un mur.|Chaque arc-boutant pousse contre le mur.|Her uçan payanda duvara karşı iter.|Each flying buttress pushes against the wall.
+vitrail|m|stained-glass window|vitray|1|Fenêtre faite de morceaux de verre coloré.|Le vitrail colore le sol en bleu.|Vitray yeri maviye boyuyor.|The stained-glass window colours the floor blue.
+clocher|m|bell tower|çan kulesi|2|Tour où sont suspendues les cloches.|On aperçoit le clocher de très loin.|Çan kulesi çok uzaktan görünüyor.|You can see the bell tower from far away.
+nef|f|nave|nef|2|Partie centrale et allongée d'une église.|La nef conduit le visiteur vers le chœur.|Nef, ziyaretçiyi koroya doğru götürür.|The nave leads the visitor towards the choir.
+autel|m|altar|sunak|2|Table sacrée où se déroule la cérémonie.|Des bougies brûlent sur l'autel.|Sunağın üzerinde mumlar yanıyor.|Candles are burning on the altar.
+rosace|f|rose window|gül pencere|2|Grande ouverture ronde décorée de verre, sur une façade gothique.|La rosace mesure treize mètres de diamètre.|Gül pencerenin çapı on üç metre.|The rose window is thirteen metres across.
+gargouille|f|gargoyle|çörten|2|Sculpture de monstre qui rejette l'eau de pluie.|L'eau sort par la gueule de la gargouille.|Su, çörtenin ağzından akar.|Water comes out of the gargoyle's mouth.
+tympan|m|tympanum|alınlık, timpan|3|Surface sculptée au-dessus du portail d'une église.|Le Jugement dernier occupe le tympan.|Alınlığı Son Yargı sahnesi kaplıyor.|The Last Judgement fills the tympanum.
+cloître|m|cloister|manastır avlusu|3|Galerie couverte autour du jardin d'un monastère.|Les moines marchaient en silence dans le cloître.|Keşişler manastır avlusunda sessizce yürürdü.|The monks walked in silence in the cloister.
+minaret|m|minaret|minare|1|Tour d'où l'on appelle les fidèles à la prière.|Le minaret est couvert de briques.|Minare tuğlayla kaplı.|The minaret is covered in brick.
+crypte|f|crypt|kripta|3|Salle souterraine sous une église.|La crypte conserve des tombes anciennes.|Kripta eski mezarları barındırıyor.|The crypt holds ancient tombs.
+mosaïque|f|mosaic|mozaik|1|Image faite de petits cubes de pierre ou de verre.|La mosaïque brille quand on se déplace.|Mozaik, siz yer değiştirdikçe parlıyor.|The mosaic sparkles as you move.
+chapelle|f|chapel|şapel|1|Petit lieu de prière, parfois dans un château.|Matisse a décoré une chapelle à Vence.|Matisse, Vence'ta bir şapeli bezedi.|Matisse decorated a chapel in Vence.
+pèlerinage|m|pilgrimage|hac yolculuğu|3|Voyage vers un lieu saint.|Conques était une étape du pèlerinage.|Conques, hac yolculuğunun duraklarından biriydi.|Conques was a stop on the pilgrimage.
+# arc|Yapı ve şehir|Bâtiment et ville|Buildings and cities|#0E7C7B
+façade|f|façade|cephe|1|Côté principal d'un bâtiment, vu de la rue.|La façade ondule comme une vague.|Cephe bir dalga gibi kıvrılıyor.|The façade ripples like a wave.
+colonne|f|column|sütun|1|Pilier rond et vertical.|La colonne porte le poids du toit.|Sütun çatının yükünü taşıyor.|The column bears the weight of the roof.
+escalier|m|staircase|merdiven|1|Suite de marches pour monter ou descendre.|L'escalier en spirale est au centre.|Sarmal merdiven ortada.|The spiral staircase is in the centre.
+toit|m|roof|çatı|1|Ce qui couvre une maison.|Le Corbusier installe un jardin sur le toit.|Le Corbusier çatıya bir bahçe kurar.|Le Corbusier puts a garden on the roof.
+béton armé|m|reinforced concrete|betonarme|2|Matériau moderne renforcé par des barres d'acier.|Le béton armé permet de grandes ouvertures.|Betonarme büyük açıklıklara olanak verir.|Reinforced concrete allows wide openings.
+verre|m|glass|cam|1|Matière transparente des fenêtres.|La pyramide est faite de verre et de métal.|Piramit cam ve metalden yapılmış.|The pyramid is made of glass and metal.
+acier|m|steel|çelik|2|Métal très solide, à base de fer.|L'acier a rendu les gratte-ciel possibles.|Gökdelenleri çelik mümkün kıldı.|Steel made skyscrapers possible.
+brique|f|brick|tuğla|1|Bloc rouge de terre cuite pour bâtir.|La brique rouge est typique d'Amsterdam.|Kırmızı tuğla Amsterdam'a özgüdür.|Red brick is typical of Amsterdam.
+gratte-ciel|m|skyscraper|gökdelen|1|Immeuble extrêmement haut.|Le premier gratte-ciel est né à Chicago.|İlk gökdelen Chicago'da doğdu.|The first skyscraper was born in Chicago.
+pont|m|bridge|köprü|1|Construction qui permet de traverser une rivière.|Le pont relie les deux rives.|Köprü iki yakayı bağlıyor.|The bridge links the two banks.
+cour|f|courtyard|avlu|2|Espace ouvert entouré de bâtiments.|Une fontaine se trouve au milieu de la cour.|Avlunun ortasında bir çeşme var.|There is a fountain in the middle of the courtyard.
+porte-à-faux|m|cantilever|konsol çıkma|3|Partie d'un bâtiment qui avance dans le vide.|La terrasse en porte-à-faux domine la cascade.|Konsol çıkma teras şelaleye tepeden bakıyor.|The cantilever terrace hangs over the waterfall.
+plan|m|floor plan|plan|2|Dessin d'un bâtiment vu de dessus.|Le plan de l'église a la forme d'une croix.|Kilisenin planı haç biçimindedir.|The floor plan of the church is shaped like a cross.
+maquette|f|scale model|maket|2|Petite version en volume d'un projet.|L'architecte présente sa maquette au jury.|Mimar maketini jüriye sunuyor.|The architect presents her scale model to the jury.
+chantier|m|building site|şantiye|2|Lieu où l'on est en train de bâtir.|Le chantier a duré plus d'un siècle.|Şantiye bir yüzyıldan uzun sürdü.|The building site lasted more than a century.
+palais|m|palace|saray|1|Grande résidence d'un roi ou d'une reine.|Le palais compte plus de deux mille pièces.|Sarayın iki binden fazla odası var.|The palace has more than two thousand rooms.
+urbanisme|m|urban planning|şehircilik|3|Art d'organiser les villes.|L'urbanisme d'Haussmann a transformé Paris.|Haussmann'ın şehirciliği Paris'i dönüştürdü.|Haussmann's urban planning transformed Paris.
+patrimoine|m|heritage|kültürel miras|2|Biens anciens que l'on protège pour l'avenir.|Cette ville fait partie du patrimoine mondial.|Bu şehir dünya kültürel mirasının parçası.|This city is part of world heritage.
+charpente|f|roof frame|çatı iskeleti|3|Assemblage de poutres qui soutient la couverture.|La charpente de Notre-Dame a brûlé en 2019.|Notre-Dame'ın çatı iskeleti 2019'da yandı.|The roof frame of Notre-Dame burned in 2019.
+architecte|m|architect|mimar|1|Personne qui conçoit des bâtiments.|L'architecte a gagné le concours en 1971.|Mimar yarışmayı 1971'de kazandı.|The architect won the competition in 1971.
+# gra|Baskı ve grafik|Estampe et graphisme|Prints and graphic design|#A23B72
+gravure|f|engraving|gravür|1|Image imprimée à partir d'une plaque creusée.|Cette gravure de Dürer tient dans une main.|Dürer'in bu gravürü bir ele sığar.|This engraving by Dürer fits in one hand.
+estampe|f|print|özgün baskı|2|Image d'art tirée sur papier en plusieurs exemplaires.|L'estampe japonaise a fasciné Van Gogh.|Japon baskısı Van Gogh'u büyüledi.|The Japanese print fascinated Van Gogh.
+gravure sur bois|f|woodcut|ağaç baskı|2|Procédé où l'on creuse une planche pour imprimer une image.|La gravure sur bois existait en Chine avant l'Europe.|Ağaç baskı Avrupa'dan önce Çin'de vardı.|Woodcut existed in China before Europe.
+eau-forte|f|etching|asit oyma|3|Procédé où un acide creuse le métal.|Rembrandt a retravaillé cette eau-forte plusieurs fois.|Rembrandt bu asit oymayı birkaç kez yeniden işledi.|Rembrandt reworked this etching several times.
+lithographie|f|lithograph|litografi, taş baskı|2|Image imprimée à partir d'une pierre dessinée au crayon gras.|Daumier se moque du roi dans cette lithographie.|Daumier bu litografide kralla alay eder.|Daumier mocks the king in this lithograph.
+sérigraphie|f|screen print|serigrafi|2|Impression où l'encre traverse un écran de soie.|Warhol choisit la sérigraphie pour répéter Marilyn.|Warhol, Marilyn'i yinelemek için serigrafiyi seçer.|Warhol chose the screen print to repeat Marilyn.
+affiche|f|poster|afiş|1|Grande feuille imprimée collée au mur pour annoncer un événement.|L'affiche annonce un spectacle au Moulin Rouge.|Afiş, Moulin Rouge'da bir gösteriyi duyuruyor.|The poster announces a show at the Moulin Rouge.
+plaque|f|plate|levha|2|Feuille de métal que le graveur travaille.|Le graveur couvre la plaque d'encre.|Gravürcü levhayı mürekkeple kaplar.|The engraver covers the plate with ink.
+tirage|m|print run|baskı adedi|3|Nombre d'exemplaires imprimés.|Le tirage est limité à cinquante exemplaires.|Baskı adedi elliyle sınırlı.|The print run is limited to fifty copies.
+épreuve|f|proof|prova baskı|3|Feuille d'essai avant l'impression définitive.|L'artiste vérifie la première épreuve.|Sanatçı ilk prova baskıyı kontrol ediyor.|The artist checks the first proof.
+presse|f|printing press|baskı makinesi|2|Machine qui appuie le papier sur l'encre.|La presse de Gutenberg a changé l'Europe.|Gutenberg'in baskı makinesi Avrupa'yı değiştirdi.|Gutenberg's printing press changed Europe.
+police de caractères|f|typeface|yazı tipi|2|Ensemble de lettres au même style, comme Helvetica.|Cette police de caractères est très lisible.|Bu yazı tipi çok okunaklı.|This typeface is very readable.
+typographie|f|typography|tipografi|2|Art de choisir et de placer les lettres.|Le Bauhaus a renouvelé la typographie.|Bauhaus tipografiyi yeniledi.|The Bauhaus renewed typography.
+mise en page|f|layout|sayfa düzeni|2|Organisation des textes et des images sur une feuille.|La mise en page laisse beaucoup de blanc.|Sayfa düzeni çok boşluk bırakıyor.|The layout leaves a lot of white space.
+logo|m|logo|logo|1|Signe graphique d'une marque.|Le logo tient en trois traits.|Logo üç çizgiden ibaret.|The logo is made of three lines.
+graphiste|m|graphic designer|grafik tasarımcı|1|Personne qui crée des affiches, des livres ou des logos.|Le graphiste a proposé trois versions.|Grafik tasarımcı üç versiyon önerdi.|The graphic designer suggested three versions.
+couverture|f|cover|kapak|1|Première page extérieure d'un livre.|La couverture est entièrement jaune.|Kapak tamamen sarı.|The cover is entirely yellow.
+pochoir|m|stencil|şablon|2|Feuille découpée qui permet de reproduire une forme avec une bombe.|Banksy travaille vite grâce au pochoir.|Banksy şablon sayesinde hızlı çalışır.|Banksy works fast thanks to the stencil.
+collage|m|collage|kolaj|1|Œuvre faite de papiers ou d'objets assemblés avec de la colle.|Hannah Höch a créé ce collage avec des journaux.|Hannah Höch bu kolajı gazetelerle yaptı.|Hannah Höch made this collage from newspapers.
+bande dessinée|f|comic strip|çizgi roman|1|Histoire racontée en images et en bulles.|En France, la bande dessinée est le neuvième art.|Fransa'da çizgi roman dokuzuncu sanattır.|In France, the comic strip is the ninth art.
+# pho|Fotoğraf|Photographie|Photography|#444B5A
+appareil photo|m|camera|fotoğraf makinesi|1|Machine qui sert à prendre des images fixes.|Son appareil photo tient dans une poche.|Fotoğraf makinesi bir cebe sığıyor.|Her camera fits in a pocket.
+photographe|m|photographer|fotoğrafçı|1|Personne dont le métier est de prendre des clichés.|Le photographe attend le bon moment.|Fotoğrafçı doğru anı bekliyor.|The photographer waits for the right moment.
+objectif|m|lens|objektif|2|Partie en verre par laquelle la lumière entre dans la machine.|Il change d'objectif pour photographier la lune.|Ayı çekmek için objektif değiştiriyor.|He changes his lens to photograph the moon.
+pellicule|f|film roll|film (makara)|2|Bande sensible à la lumière, avant le numérique.|Il restait deux photos sur la pellicule.|Filmde iki fotoğraf kalmıştı.|There were two shots left on the film roll.
+négatif|m|negative|negatif|2|Image où le clair et le foncé sont inversés.|Le négatif permet de faire plusieurs copies.|Negatif, birkaç kopya yapmayı sağlar.|The negative makes several copies possible.
+chambre noire|f|darkroom|karanlık oda|2|Pièce sans lumière où l'on développe des images.|Dans la chambre noire, l'image apparaît lentement.|Karanlık odada görüntü yavaşça belirir.|In the darkroom, the image appears slowly.
+temps de pose|m|exposure time|pozlama süresi|3|Durée pendant laquelle la lumière entre dans la machine.|En 1840, le temps de pose durait plusieurs minutes.|1840'ta pozlama süresi birkaç dakikaydı.|In 1840, the exposure time was several minutes.
+instantané|m|snapshot|anlık fotoğraf|2|Cliché pris très vite, sans préparation.|Cet instantané saisit un saut au-dessus d'une flaque.|Bu anlık fotoğraf bir su birikintisi üzerinden atlayışı yakalıyor.|This snapshot catches a leap over a puddle.
+gros plan|m|close-up|yakın plan|1|Image prise de très près.|Un gros plan montre les mains du musicien.|Yakın plan, müzisyenin ellerini gösteriyor.|A close-up shows the musician's hands.
+mise au point|f|focus|netleme|3|Réglage qui rend l'image nette.|La mise au point est faite sur les yeux.|Netleme gözlere yapılmış.|The focus is on the eyes.
+photomontage|m|photomontage|fotomontaj|2|Image créée en assemblant plusieurs clichés.|Heartfield utilise le photomontage contre Hitler.|Heartfield, Hitler'e karşı fotomontajı kullanır.|Heartfield used photomontage against Hitler.
+retouche|f|retouching|rötuş|2|Correction apportée à une image après la prise de vue.|Sans retouche, on voit chaque ride.|Rötuş olmadan her kırışık görünüyor.|Without retouching, you can see every wrinkle.
+légende|f|caption|resim altı yazısı|2|Petit texte qui explique une image.|La légende indique le lieu et la date.|Resim altı yazısı yeri ve tarihi belirtiyor.|The caption gives the place and the date.
+reportage|m|photo report|foto röportaj|2|Série d'images qui informe sur un événement.|Son reportage a fait la une du magazine.|Foto röportajı derginin kapağına çıktı.|Her photo report made the cover of the magazine.
+grain|m|grain|gren|3|Petits points visibles dans une image argentique.|Le grain donne une texture à la nuit.|Gren geceye bir doku veriyor.|The grain gives the night a texture.
+contre-jour|m|backlighting|ters ışık|3|Éclairage qui vient de derrière le sujet.|À contre-jour, le visage devient une silhouette.|Ters ışıkta yüz bir silüete dönüşür.|With backlighting, the face becomes a silhouette.
+silhouette|f|silhouette|silüet|1|Forme sombre d'une personne dont on ne voit que le contour.|Une silhouette marche dans le brouillard.|Siste bir silüet yürüyor.|A silhouette walks in the fog.
+daguerréotype|m|daguerreotype|dagerreyotipi|3|Un des premiers procédés, sur une plaque de cuivre argentée.|Le daguerréotype est présenté à Paris en 1839.|Dagerreyotipi 1839'da Paris'te tanıtılır.|The daguerreotype was presented in Paris in 1839.
+album|m|album|albüm|1|Livre où l'on range des photos.|L'album de famille est devenu une œuvre.|Aile albümü bir sanat eserine dönüştü.|The family album became an artwork.
+netteté|f|sharpness|netlik|3|Qualité d'une image très précise.|La netteté du premier plan est parfaite.|Ön planın netliği kusursuz.|The sharpness of the foreground is perfect.

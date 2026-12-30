@@ -1,0 +1,105 @@
+# mat|Resim malzemesi|Matériel du peintre|Painting materials|#B4462B
+pinceau|m|brush|fırça|1|Outil avec des poils pour poser la peinture.|Le peintre nettoie son pinceau après le travail.|Ressam işten sonra fırçasını temizler.|The painter cleans his brush after work.
+toile|f|canvas|tuval|1|Tissu tendu sur lequel on peint.|Elle a peint cette toile en deux jours.|Bu tuvali iki günde boyadı.|She painted this canvas in two days.
+palette|f|palette|palet|1|Petite planche où l'on mélange les couleurs.|Il mélange le bleu et le jaune sur sa palette.|Paletinde maviyle sarıyı karıştırıyor.|He mixes blue and yellow on his palette.
+chevalet|m|easel|şövale|1|Support en bois qui tient le tableau pendant le travail.|Monet posait son chevalet au bord de l'eau.|Monet şövalesini su kenarına kurardı.|Monet used to set up his easel by the water.
+cadre|m|frame|çerçeve|1|Bordure qui entoure un tableau.|Un cadre doré entoure le portrait.|Portreyi yaldızlı bir çerçeve çevreliyor.|A gilded frame surrounds the portrait.
+peinture à l'huile|f|oil painting|yağlıboya|1|Technique où la couleur est mélangée à un corps gras.|La peinture à l'huile sèche lentement.|Yağlıboya yavaş kurur.|Oil painting dries slowly.
+aquarelle|f|watercolour|suluboya|1|Peinture légère et transparente, délayée à l'eau.|L'aquarelle demande un papier épais.|Suluboya kalın bir kâğıt ister.|Watercolour needs thick paper.
+fresque|f|fresco|fresk|2|Peinture faite sur un mur enduit encore humide.|La fresque couvre tout le plafond de la chapelle.|Fresk, şapelin bütün tavanını kaplıyor.|The fresco covers the whole ceiling of the chapel.
+pigment|m|pigment|pigment|2|Poudre colorée qui sert à fabriquer la peinture.|Ce pigment bleu venait d'Afghanistan.|Bu mavi pigment Afganistan'dan gelirdi.|This blue pigment came from Afghanistan.
+vernis|m|varnish|vernik|2|Couche transparente qui protège un tableau.|Avec le temps, le vernis devient jaune.|Zamanla vernik sararır.|Over time, the varnish turns yellow.
+couche|f|layer|katman|2|Épaisseur de peinture posée sur une surface.|Sous cette couche, on a découvert un autre visage.|Bu katmanın altında başka bir yüz bulundu.|Under this layer, another face was discovered.
+châssis|m|stretcher|şasi|3|Structure en bois sur laquelle on tend la toile.|Le nom du marchand est écrit sur le châssis.|Tüccarın adı şasinin üzerinde yazılı.|The dealer's name is written on the stretcher.
+couteau à palette|m|palette knife|spatula|3|Lame souple pour mélanger ou étaler la peinture.|Courbet étalait la couleur avec un couteau à palette.|Courbet boyayı spatulayla yayardı.|Courbet spread the paint with a palette knife.
+empâtement|m|impasto|kalın boya katmanı|3|Peinture épaisse qui forme un relief.|Chez Van Gogh, l'empâtement donne du relief au ciel.|Van Gogh'ta kalın boya katmanı gökyüzüne kabartı verir.|In Van Gogh, the impasto gives the sky relief.
+glacis|m|glaze|ince saydam boya katmanı|3|Couche très fine et transparente qui modifie la couleur du dessous.|Un glacis rouge rend la robe plus profonde.|İnce kırmızı bir saydam katman elbiseyi derinleştiriyor.|A red glaze makes the dress look deeper.
+tempera|f|tempera|tempera|3|Peinture dont le liant est le jaune d'œuf.|Avant l'huile, on utilisait surtout la tempera.|Yağlıboyadan önce en çok tempera kullanılırdı.|Before oil, tempera was mostly used.
+enduit|m|plaster coat|sıva|3|Pâte que l'on étale sur un mur avant de peindre.|Le peintre travaille avant que l'enduit sèche.|Ressam, sıva kurumadan çalışır.|The painter works before the plaster coat dries.
+feuille d'or|f|gold leaf|altın varak|2|Métal précieux très mince que l'on colle sur une œuvre.|Klimt appliquait la feuille d'or sur ses tableaux.|Klimt resimlerine altın varak uygulardı.|Klimt applied gold leaf to his paintings.
+touche|f|brushstroke|fırça vuruşu|2|Trace visible laissée par l'outil du peintre.|Les impressionnistes ont une touche rapide.|İzlenimcilerin fırça vuruşu hızlıdır.|The Impressionists have a quick brushstroke.
+atelier|m|studio|atölye|1|Lieu où travaille un artiste.|Son atelier est plein de lumière.|Atölyesi ışık dolu.|His studio is full of light.
+# gen|Resim türleri|Genres et sujets|Genres and subjects|#2F6B3C
+portrait|m|portrait|portre|1|Image d'une personne, souvent de son visage.|Ce portrait montre une jeune femme en bleu.|Bu portre mavili genç bir kadını gösteriyor.|This portrait shows a young woman in blue.
+autoportrait|m|self-portrait|otoportre|1|Image que l'artiste fait de lui-même.|Dürer signe son autoportrait à vingt-six ans.|Dürer otoportresini yirmi altı yaşında imzalar.|Dürer signed his self-portrait at twenty-six.
+nature morte|f|still life|natürmort|1|Tableau d'objets, de fruits ou de fleurs.|Cette nature morte réunit un citron et un verre.|Bu natürmort bir limonla bir bardağı bir araya getiriyor.|This still life brings together a lemon and a glass.
+paysage|m|landscape|manzara|1|Vue de la nature ou de la campagne.|Un paysage d'hiver occupe tout le tableau.|Bütün resmi bir kış manzarası kaplıyor.|A winter landscape fills the whole picture.
+nu|m|nude|nü|1|Représentation d'un corps sans vêtements.|Ce nu a choqué le public du Salon.|Bu nü, Salon'un izleyicisini şoke etti.|This nude shocked the Salon public.
+scène de genre|f|genre scene|gündelik yaşam sahnesi|2|Image de la vie quotidienne de gens ordinaires.|Une servante, du lait, du pain : c'est une scène de genre.|Bir hizmetçi, süt, ekmek: bu bir gündelik yaşam sahnesi.|A maid, milk, bread: this is a genre scene.
+peinture d'histoire|f|history painting|tarih resmi|2|Grand genre qui raconte un épisode historique, religieux ou mythologique.|L'Académie plaçait la peinture d'histoire au premier rang.|Akademi tarih resmini en üst sıraya koyardı.|The Academy ranked history painting first.
+marine|f|seascape|deniz resmi|2|Tableau qui montre la mer et des bateaux.|Dans cette marine, la tempête approche.|Bu deniz resminde fırtına yaklaşıyor.|In this seascape, the storm is coming.
+vanité|f|vanitas|vanitas|3|Tableau qui rappelle que la vie est courte, souvent avec un crâne.|Le crâne et la bougie annoncent une vanité.|Kafatası ve mum bir vanitas olduğunu haber veriyor.|The skull and the candle announce a vanitas.
+retable|m|altarpiece|altar panosu|3|Panneau peint ou sculpté placé derrière un autel.|Le retable s'ouvrait les jours de fête.|Altar panosu bayram günleri açılırdı.|The altarpiece was opened on feast days.
+triptyque|m|triptych|triptik|2|Œuvre en trois panneaux.|Bosch a peint ce triptyque vers 1500.|Bosch bu triptiği 1500 dolaylarında yaptı.|Bosch painted this triptych around 1500.
+miniature|f|miniature|minyatür|2|Petite peinture très fine, souvent dans un manuscrit.|La miniature représente le sultan à cheval.|Minyatür, sultanı at üstünde gösteriyor.|The miniature shows the sultan on horseback.
+enluminure|f|illumination|el yazması süslemesi, tezhip|3|Décor peint d'un livre écrit à la main.|Le moine a passé un mois sur cette enluminure.|Keşiş bu sayfa süslemesi için bir ay harcadı.|The monk spent a month on this illumination.
+trompe-l'œil|m|trompe-l'œil|göz yanılması|3|Peinture qui donne l'illusion d'un objet réel.|On veut toucher la mouche : c'est un trompe-l'œil.|İnsan sineğe dokunmak istiyor: bu bir göz yanılması.|You want to touch the fly: it is a trompe-l'œil.
+allégorie|f|allegory|alegori|3|Idée abstraite représentée par un personnage ou une scène.|Cette femme avec une balance est une allégorie de la Justice.|Terazi tutan bu kadın bir Adalet alegorisidir.|This woman with scales is an allegory of Justice.
+modèle|m|model|model|1|Personne qui pose pour un artiste.|Le modèle doit rester immobile pendant une heure.|Model bir saat kıpırdamadan durmak zorunda.|The model has to stay still for an hour.
+tableau|m|painting|tablo|1|Œuvre peinte que l'on accroche au mur.|Ce tableau appartient au musée d'Orsay.|Bu tablo Orsay Müzesi'ne ait.|This painting belongs to the Musée d'Orsay.
+chef-d'œuvre|m|masterpiece|başyapıt|1|L'œuvre la plus réussie, admirée de tous.|Beaucoup de visiteurs viennent pour ce chef-d'œuvre.|Pek çok ziyaretçi bu başyapıt için geliyor.|Many visitors come for this masterpiece.
+commande|f|commission|sipariş|2|Travail demandé et payé par un client.|Le peintre a reçu une commande du roi.|Ressam kraldan bir sipariş aldı.|The painter received a commission from the king.
+mécène|m|patron|sanat hamisi|2|Personne riche qui soutient les artistes.|Laurent de Médicis était un grand mécène.|Lorenzo de' Medici büyük bir sanat hamisiydi.|Lorenzo de' Medici was a great patron.
+# des|Çizim ve kompozisyon|Dessin et composition|Drawing and composition|#3D5AFE
+dessin|m|drawing|çizim|1|Image faite de traits, au crayon ou à l'encre.|Ce dessin à la plume est minuscule.|Kalemle yapılmış bu çizim minicik.|This pen drawing is tiny.
+esquisse|f|sketch|eskiz|1|Premier essai rapide avant l'œuvre finale.|L'esquisse est parfois plus vivante que le tableau.|Eskiz bazen tablodan daha canlıdır.|The sketch is sometimes livelier than the painting.
+croquis|m|quick sketch|kroki|2|Dessin fait en quelques minutes, sur le vif.|Il a fait un croquis dans le métro.|Metroda çabucak bir kroki yaptı.|He made a quick sketch in the metro.
+trait|m|line (drawn)|çizgi|1|Marque longue et fine faite avec un crayon.|Matisse dessine un visage d'un seul trait.|Matisse tek bir çizgiyle bir yüz çizer.|Matisse draws a face with a single line.
+fusain|m|charcoal|kömür kalem|2|Bâton noir de bois brûlé pour dessiner.|Le fusain laisse des traces sur les doigts.|Kömür kalem parmaklarda iz bırakır.|Charcoal leaves marks on your fingers.
+crayon|m|pencil|kurşun kalem|1|Instrument en bois avec une mine, pour écrire ou dessiner.|Le visage est à peine tracé au crayon.|Yüz kurşun kalemle hafifçe çizilmiş.|The face is barely traced in pencil.
+encre|f|ink|mürekkep|1|Liquide noir ou coloré pour écrire et dessiner.|Le peintre chinois travaille avec de l'encre noire.|Çinli ressam siyah mürekkeple çalışır.|The Chinese painter works with black ink.
+perspective|f|perspective|perspektif|1|Méthode pour donner l'illusion de la profondeur.|Les lignes de la perspective mènent à la porte.|Perspektif çizgileri kapıya götürüyor.|The lines of perspective lead to the door.
+point de fuite|m|vanishing point|kaçış noktası|2|Endroit où se rejoignent les lignes parallèles d'une image.|Le point de fuite se trouve derrière la tête du Christ.|Kaçış noktası İsa'nın başının arkasındadır.|The vanishing point is behind Christ's head.
+premier plan|m|foreground|ön plan|1|Partie de l'image la plus proche du spectateur.|Un chien dort au premier plan.|Ön planda bir köpek uyuyor.|A dog is sleeping in the foreground.
+arrière-plan|m|background|arka plan|1|Partie de l'image la plus éloignée du spectateur.|On voit des montagnes à l'arrière-plan.|Arka planda dağlar görülüyor.|You can see mountains in the background.
+composition|f|composition|kompozisyon|1|Façon d'organiser les éléments d'une image.|La composition forme un triangle.|Kompozisyon bir üçgen oluşturuyor.|The composition forms a triangle.
+cadrage|m|framing|kadraj|2|Choix de ce qui entre dans l'image et de ce qui reste dehors.|Degas aimait un cadrage inattendu.|Degas beklenmedik bir kadrajı severdi.|Degas liked an unexpected framing.
+profondeur|f|depth|derinlik|2|Impression que l'image continue loin derrière sa surface.|La route donne de la profondeur au paysage.|Yol manzaraya derinlik veriyor.|The road gives depth to the landscape.
+forme|f|shape|biçim|1|Contour extérieur d'une chose : rond, carré…|Chaque forme est entourée de noir.|Her biçim siyahla çevrili.|Each shape is outlined in black.
+raccourci|m|foreshortening|rakursi|3|Déformation d'un corps vu de face, dans la profondeur.|Mantegna montre le Christ mort en raccourci.|Mantegna ölü İsa'yı rakursi ile gösterir.|Mantegna shows the dead Christ in foreshortening.
+ligne d'horizon|f|horizon line|ufuk çizgisi|2|Limite où le ciel et la terre semblent se toucher.|La ligne d'horizon est très basse chez Ruisdael.|Ruisdael'de ufuk çizgisi çok alçaktır.|The horizon line is very low in Ruisdael.
+symétrie|f|symmetry|simetri|2|Équilibre exact entre deux moitiés semblables.|La symétrie du temple calme le regard.|Tapınağın simetrisi gözü dinlendirir.|The symmetry of the temple calms the eye.
+motif|m|pattern|motif|2|Élément décoratif qui se répète.|Le même motif revient sur tout le tapis.|Aynı motif bütün halıda tekrarlanıyor.|The same pattern returns across the whole carpet.
+échelle|f|scale|ölçek|2|Rapport entre la taille réelle et la taille représentée.|Le petit personnage donne l'échelle de la montagne.|Küçük figür dağın ölçeğini gösteriyor.|The small figure gives the scale of the mountain.
+# cou|Renk ve ışık|Couleur et lumière|Colour and light|#C77A00
+couleur|f|colour|renk|1|Rouge, bleu ou vert, par exemple.|La couleur compte plus que le dessin pour Delacroix.|Delacroix için renk çizimden önemlidir.|Colour matters more than drawing for Delacroix.
+lumière|f|light|ışık|1|Ce qui éclaire et permet de voir.|La lumière entre par la fenêtre de gauche.|Işık soldaki pencereden giriyor.|The light comes in through the left window.
+ombre|f|shadow|gölge|1|Zone sombre derrière un objet éclairé.|L'ombre des arbres est violette.|Ağaçların gölgesi mor.|The shadow of the trees is purple.
+clair-obscur|m|chiaroscuro|ışık-gölge|2|Fort contraste entre parties éclairées et parties sombres.|Le Caravage est le maître du clair-obscur.|Caravaggio ışık-gölgenin ustasıdır.|Caravaggio is the master of chiaroscuro.
+nuance|f|shade|renk tonu, nüans|2|Petite différence dans une même couleur.|Chaque nuance de gris raconte la brume.|Grinin her tonu sisi anlatıyor.|Each shade of grey tells of the mist.
+contraste|m|contrast|karşıtlık|1|Opposition forte entre deux éléments.|Le contraste entre le noir et l'or attire l'œil.|Siyahla altın arasındaki karşıtlık gözü çekiyor.|The contrast between black and gold catches the eye.
+couleur vive|f|bright colour|canlı renk|1|Teinte forte et éclatante.|Matisse choisit une couleur vive pour le sol.|Matisse zemin için canlı bir renk seçer.|Matisse chooses a bright colour for the floor.
+couleur primaire|f|primary colour|ana renk|2|Rouge, jaune ou bleu : teinte que l'on n'obtient pas par mélange.|Chez Mondrian, chaque couleur primaire est isolée.|Mondrian'da her ana renk tek başınadır.|In Mondrian, each primary colour stands alone.
+couleur complémentaire|f|complementary colour|tamamlayıcı renk|3|Teinte opposée à une autre, comme le vert face au rouge.|Le vert est la couleur complémentaire du rouge.|Yeşil, kırmızının tamamlayıcı rengidir.|Green is the complementary colour of red.
+transparence|f|transparency|saydamlık|2|Qualité de ce qui laisse passer le regard.|La transparence du voile est étonnante.|Tülün saydamlığı şaşırtıcı.|The transparency of the veil is astonishing.
+éclat|m|brilliance|parlaklık|3|Force d'une matière qui brille.|La restauration a rendu son éclat au bleu.|Onarım maviye parlaklığını geri verdi.|The restoration gave the blue its brilliance back.
+reflet|m|reflection|yansıma|1|Image renvoyée par l'eau ou un miroir.|On voit le reflet du pont dans la rivière.|Nehirde köprünün yansıması görülüyor.|You can see the reflection of the bridge in the river.
+ton chaud|m|warm tone|sıcak ton|2|Teinte proche du rouge, de l'orange ou du jaune.|Un ton chaud domine cette scène du soir.|Bu akşam sahnesine sıcak bir ton hâkim.|A warm tone dominates this evening scene.
+ton froid|m|cool tone|soğuk ton|2|Teinte proche du bleu ou du vert.|Picasso garde un ton froid pendant sa période bleue.|Picasso mavi döneminde soğuk bir ton korur.|Picasso keeps a cool tone during his blue period.
+arc-en-ciel|m|rainbow|gökkuşağı|1|Bande de sept teintes dans le ciel après la pluie.|Un arc-en-ciel traverse le ciel de Constable.|Constable'ın göğünü bir gökkuşağı geçiyor.|A rainbow crosses Constable's sky.
+flou|m|blur|bulanıklık|2|Manque de netteté d'une image.|Richter ajoute un flou à ses portraits.|Richter portrelerine bir bulanıklık ekler.|Richter adds a blur to his portraits.
+crépuscule|m|dusk|alacakaranlık|3|Moment où le jour finit et où la nuit arrive.|La ville devient bleue au crépuscule.|Alacakaranlıkta şehir mavileşir.|The city turns blue at dusk.
+plein air|m|open air|açık hava|2|L'extérieur, loin des murs de la maison.|Les impressionnistes peignaient en plein air.|İzlenimciler açık havada resim yapardı.|The Impressionists painted in the open air.
+bougie|f|candle|mum|1|Bâton de cire que l'on allume pour éclairer.|Une seule bougie éclaire la scène de Georges de La Tour.|Georges de La Tour'un sahnesini tek bir mum aydınlatıyor.|A single candle lights Georges de La Tour's scene.
+noir et blanc|m|black and white|siyah beyaz|1|Image sans autres teintes que des gris.|Le noir et blanc rend la photo plus grave.|Siyah beyaz, fotoğrafı daha ağırbaşlı yapıyor.|Black and white makes the photo more solemn.
+# scu|Heykel|Sculpture|Sculpture|#7A5C99
+sculpture|f|sculpture|heykel sanatı|1|Art de créer des formes en trois dimensions.|La sculpture se découvre en tournant autour.|Heykel sanatı, çevresinde dolaşarak keşfedilir.|Sculpture is discovered by walking around it.
+statue|f|statue|heykel|1|Figure entière d'une personne ou d'un animal, en trois dimensions.|La statue a perdu ses bras.|Heykel kollarını kaybetmiş.|The statue has lost its arms.
+buste|m|bust|büst|1|Tête et haut du corps d'une personne, sans les bras.|Le buste de Néfertiti est à Berlin.|Nefertiti büstü Berlin'dedir.|The bust of Nefertiti is in Berlin.
+marbre|m|marble|mermer|1|Pierre dure, souvent blanche, aimée des Grecs et des Romains.|Le marbre semble devenir de la peau.|Mermer sanki tene dönüşüyor.|The marble seems to turn into skin.
+bronze|m|bronze|bronz|1|Métal fait de cuivre et d'étain.|Le Penseur existe en bronze et en plâtre.|Düşünen Adam'ın bronzu da alçısı da vardır.|The Thinker exists in bronze and in plaster.
+argile|f|clay|kil|1|Terre molle que l'on peut modeler.|Il faut garder l'argile humide.|Kili nemli tutmak gerekir.|You have to keep the clay damp.
+bois|m|wood|ahşap|1|Matière qui vient des arbres.|Ce masque est sculpté dans le bois.|Bu maske ahşaptan oyulmuş.|This mask is carved from wood.
+plâtre|m|plaster|alçı|2|Poudre blanche qui durcit quand on y ajoute de l'eau.|Le modèle en plâtre est resté à l'atelier.|Alçı model atölyede kaldı.|The plaster model stayed in the studio.
+pierre|f|stone|taş|1|Matière minérale dure, utile pour bâtir et sculpter.|Les visages de pierre regardent la mer.|Taş yüzler denize bakıyor.|The stone faces look at the sea.
+socle|m|pedestal|kaide|2|Base sur laquelle on pose une œuvre.|Brancusi donne autant d'importance au socle.|Brancusi kaideye de o kadar önem verir.|Brancusi gives just as much importance to the pedestal.
+bas-relief|m|bas-relief|alçak kabartma|2|Figures qui sortent très peu d'un fond plat.|Le bas-relief montre des archers persans.|Alçak kabartma Pers okçularını gösteriyor.|The bas-relief shows Persian archers.
+moule|m|mould|kalıp|2|Forme creuse dans laquelle on verse une matière liquide.|On verse le métal dans le moule.|Metal kalıba dökülür.|The metal is poured into the mould.
+fonte à la cire perdue|f|lost-wax casting|kayıp mum dökümü|3|Procédé où le métal prend la place d'un modèle fondu.|Les artistes du Bénin maîtrisaient la fonte à la cire perdue.|Beninli sanatçılar kayıp mum dökümünde ustaydı.|The artists of Benin mastered lost-wax casting.
+ciseau|m|chisel|keski|2|Outil en métal pour tailler la pierre ou le bois.|Le sculpteur frappe sur son ciseau.|Heykeltıraş keskisine vuruyor.|The sculptor strikes his chisel.
+drapé|m|drapery|kumaş kıvrımları|3|Plis d'un vêtement représentés par l'artiste.|Le drapé mouillé révèle le corps de la déesse.|Islak kumaş kıvrımları tanrıçanın bedenini ortaya çıkarıyor.|The wet drapery reveals the goddess's body.
+torse|m|torso|gövde, torso|2|Corps sans la tête ni les membres.|Il ne reste que le torse du héros.|Kahramandan yalnız gövde kalmış.|Only the torso of the hero remains.
+céramique|f|ceramics|seramik|2|Art de la terre cuite et émaillée.|La céramique d'Iznik est célèbre pour son rouge.|İznik seramiği kırmızısıyla ünlüdür.|Iznik ceramics are famous for their red.
+tombeau|m|tomb|anıt mezar|2|Monument construit pour un mort.|Michel-Ange a travaillé quarante ans sur ce tombeau.|Michelangelo bu anıt mezar üzerinde kırk yıl çalıştı.|Michelangelo worked on this tomb for forty years.
+sculpteur|m|sculptor|heykeltıraş|1|Artiste qui taille, modèle ou assemble des volumes.|Le sculpteur a choisi lui-même le bloc.|Heykeltıraş bloğu kendisi seçti.|The sculptor chose the block himself.
+taille directe|f|direct carving|doğrudan yontu|3|Travail de la pierre sans modèle préparatoire.|Brancusi préférait la taille directe au modelage.|Brancusi doğrudan yontuyu modellemeye yeğlerdi.|Brancusi preferred direct carving to modelling.

@@ -1,0 +1,63 @@
+# fig|Kişiler ve öyküler|Personnages et récits|Figures and stories|#8C2F39
+dieu|m|god|tanrı|1|Être surnaturel que l'on adore.|Shiva est le dieu qui danse dans un cercle de feu.|Şiva, ateş çemberinde dans eden tanrıdır.|Shiva is the god who dances in a circle of fire.
+déesse|f|goddess|tanrıça|1|Être divin féminin, comme Vénus.|La déesse sort de l'eau sur un coquillage.|Tanrıça bir deniz kabuğu üzerinde sudan çıkıyor.|The goddess rises from the water on a shell.
+ange|m|angel|melek|1|Messager de Dieu, souvent représenté avec des ailes.|L'ange annonce la nouvelle à Marie.|Melek haberi Meryem'e bildiriyor.|The angel brings the news to Mary.
+Vierge|f|Virgin|Meryem|2|Nom donné à Marie, mère de Jésus.|La Vierge porte un manteau bleu.|Meryem mavi bir pelerin giyiyor.|The Virgin wears a blue cloak.
+saint|m|saint|aziz|2|Personne reconnue par l'Église pour sa vie exemplaire.|Chaque saint se reconnaît à un objet.|Her aziz bir nesneden tanınır.|Each saint can be recognised by an object.
+héros|m|hero|kahraman|1|Personnage courageux d'un récit.|Le héros porte une peau de lion.|Kahraman bir aslan postu giyiyor.|The hero wears a lion skin.
+roi|m|king|kral|1|Homme qui règne sur un pays.|Le roi pose avec toute sa famille.|Kral bütün ailesiyle poz veriyor.|The king poses with his whole family.
+paysan|m|peasant|köylü|1|Personne qui travaille la terre.|Le paysan se repose après la moisson.|Köylü hasattan sonra dinleniyor.|The peasant rests after the harvest.
+danseuse|f|dancer|dansçı kız|1|Femme qui fait du ballet, par exemple.|La danseuse attache son chausson.|Dansçı kız pabucunu bağlıyor.|The dancer is tying her shoe.
+mythe|m|myth|mit|1|Récit ancien avec des dieux et des héros.|Le mythe d'Icare parle d'orgueil.|İkarus miti kibirden söz eder.|The myth of Icarus is about pride.
+conte|m|tale|masal|1|Histoire imaginaire, souvent pour les enfants.|Ce conte commence par « Il était une fois ».|Bu masal "Bir varmış bir yokmuş" diye başlar.|This tale begins with "Once upon a time".
+naufrage|m|shipwreck|gemi kazası|3|Perte d'un bateau en mer.|Géricault peint un naufrage réel.|Géricault gerçek bir gemi kazasını resmeder.|Géricault painted a real shipwreck.
+bataille|f|battle|savaş, muharebe|1|Combat entre deux armées.|La bataille occupe tout le fond du tableau.|Muharebe tablonun bütün arka planını kaplıyor.|The battle fills the whole back of the picture.
+crâne|m|skull|kafatası|2|Os de la tête.|Un crâne déformé apparaît au pied des ambassadeurs.|Elçilerin ayağının dibinde çarpıtılmış bir kafatası beliriyor.|A distorted skull appears at the ambassadors' feet.
+aile|f|wing|kanat|2|Partie du corps qui permet à un oiseau de voler.|Une aile de la Victoire a été refaite en plâtre.|Zafer Tanrıçası'nın bir kanadı alçıdan yeniden yapıldı.|One wing of the Victory was remade in plaster.
+regard|m|gaze|bakış|2|Direction et expression des yeux.|Son regard nous suit dans la pièce.|Bakışı odada bizi izliyor.|Her gaze follows us around the room.
+geste|m|gesture|el hareketi, jest|2|Mouvement de la main ou du bras.|Un geste de la main suffit à raconter la peur.|Korkuyu anlatmaya bir el hareketi yetiyor.|A gesture of the hand is enough to tell of fear.
+posture|f|posture|duruş|2|Position du corps.|Sa posture montre la fatigue.|Duruşu yorgunluğunu gösteriyor.|Her posture shows her tiredness.
+voile|m|veil|tül, peçe|3|Tissu léger qui couvre le visage ou les cheveux.|Le voile de marbre semble transparent.|Mermerden tül saydam gibi görünüyor.|The marble veil looks transparent.
+symbole|m|symbol|simge|1|Objet ou image qui représente une idée.|Le chien est un symbole de fidélité.|Köpek sadakatin simgesidir.|The dog is a symbol of loyalty.
+# con|Çağdaş sanat ve dijital|Art contemporain et numérique|Contemporary and digital art|#6A2BD9
+installation|f|installation|enstalasyon, yerleştirme|1|Œuvre qui occupe un espace où le visiteur peut entrer.|L'installation remplit tout le hall.|Yerleştirme bütün salonu dolduruyor.|The installation fills the whole hall.
+performance|f|performance|performans|1|Action réalisée par l'artiste devant un public.|La performance a duré sept cents heures.|Performans yedi yüz saat sürdü.|The performance lasted seven hundred hours.
+art vidéo|m|video art|video sanatı|1|Création qui utilise des images filmées et des écrans.|Nam June Paik est un pionnier de l'art vidéo.|Nam June Paik video sanatının öncüsüdür.|Nam June Paik is a pioneer of video art.
+image de synthèse|f|computer-generated image|bilgisayar üretimi görüntü|3|Vue entièrement calculée par un ordinateur.|Une image de synthèse demandait alors des heures de calcul.|Bilgisayar üretimi bir görüntü o zamanlar saatlerce hesap isterdi.|A computer-generated image took hours of calculation back then.
+jeu vidéo|m|video game|video oyunu|1|Divertissement interactif sur console ou ordinateur.|Le MoMA collectionne aussi le jeu vidéo.|MoMA video oyunu da topluyor.|MoMA also collects the video game.
+réalité virtuelle|f|virtual reality|sanal gerçeklik|1|Monde simulé que l'on explore avec un casque.|La réalité virtuelle permet de visiter une grotte fermée.|Sanal gerçeklik kapalı bir mağarayı gezmeyi sağlıyor.|Virtual reality lets you visit a closed cave.
+projection|f|projection|projeksiyon|2|Image envoyée par la lumière sur une surface.|La projection couvre toute la façade.|Projeksiyon bütün cepheyi kaplıyor.|The projection covers the whole façade.
+éclairage|m|lighting|ışıklandırma|2|Façon de disposer les lampes.|L'éclairage change avec le mouvement du public.|Işıklandırma izleyicinin hareketiyle değişiyor.|The lighting changes as the audience moves.
+capteur|m|sensor|algılayıcı, sensör|3|Appareil qui détecte un mouvement, un son ou une chaleur.|Un capteur réagit à la voix des visiteurs.|Bir algılayıcı ziyaretçilerin sesine tepki veriyor.|A sensor reacts to the visitors' voices.
+logiciel|m|software|yazılım|2|Programme utilisé sur un ordinateur.|L'artiste a écrit son propre logiciel.|Sanatçı kendi yazılımını yazdı.|The artist wrote her own software.
+numérique|a|digital|dijital|1|Qui utilise des données informatiques.|L'art numérique existe depuis les années 1960.|Dijital sanat 1960'lardan beri var.|Digital art has existed since the 1960s.
+in situ|a|site-specific|mekâna özgü|2|Créé pour un lieu précis et seulement pour lui.|Buren réalise un travail in situ au Palais-Royal.|Buren, Palais-Royal'de mekâna özgü bir iş gerçekleştirir.|Buren made a site-specific work at the Palais-Royal.
+éphémère|a|short-lived|geçici|3|Qui ne dure pas longtemps.|Une sculpture de glace est éphémère.|Buzdan bir heykel geçicidir.|An ice sculpture is short-lived.
+objet trouvé|m|found object|hazır bulunmuş nesne|2|Chose ordinaire que l'artiste choisit et expose.|Un simple objet trouvé devient une œuvre.|Sıradan bir hazır bulunmuş nesne sanat eserine dönüşüyor.|A simple found object becomes a work of art.
+matériau|m|material|malzeme|1|Matière utilisée pour fabriquer quelque chose.|Le feutre est le matériau préféré de Beuys.|Keçe, Beuys'un en sevdiği malzemedir.|Felt is Beuys's favourite material.
+spectateur|m|viewer|izleyici|1|Personne qui regarde une œuvre ou un spectacle.|Le spectateur devient acteur.|İzleyici oyuncuya dönüşüyor.|The viewer becomes an actor.
+engagé|a|politically committed|politik duruşu olan|3|Qui défend une cause politique ou sociale.|Cet artiste engagé dénonce la guerre.|Politik duruşu olan bu sanatçı savaşı kınıyor.|This politically committed artist denounces war.
+démarche|f|approach|yaklaşım, çalışma yöntemi|3|Manière de penser et de travailler d'un artiste.|Elle explique sa démarche dans un entretien.|Bir söyleşide yaklaşımını anlatıyor.|She explains her approach in an interview.
+déchets|mp|waste|atık|2|Restes que l'on jette.|El Anatsui transforme des déchets en tapisserie.|El Anatsui atıkları duvar halısına dönüştürüyor.|El Anatsui turns waste into tapestry.
+art urbain|m|street art|sokak sanatı|1|Création faite sur les murs de la ville.|Le treizième arrondissement est célèbre pour son art urbain.|On üçüncü bölge sokak sanatıyla ünlüdür.|The thirteenth arrondissement is famous for its street art.
+# cri|Eser hakkında konuşmak|Parler d'une œuvre|Talking about a work|#00758F
+titre|m|title|başlık, ad|1|Nom d'une œuvre.|Le titre a été donné par un critique.|Adı bir eleştirmen verdi.|The title was given by a critic.
+sujet|m|subject|konu|1|Ce que l'œuvre représente ou raconte.|Le sujet du tableau est très simple.|Tablonun konusu çok basit.|The subject of the painting is very simple.
+goût|m|taste|zevk, beğeni|1|Ce que l'on aime et la capacité de juger le beau.|Chaque génération a son goût.|Her kuşağın kendi zevki vardır.|Each generation has its own taste.
+beauté|f|beauty|güzellik|1|Qualité de ce qui plaît aux yeux.|La beauté n'est pas toujours le but.|Amaç her zaman güzellik değildir.|Beauty is not always the goal.
+laideur|f|ugliness|çirkinlik|3|Contraire de ce qui est beau.|Otto Dix montre la laideur de la guerre.|Otto Dix savaşın çirkinliğini gösterir.|Otto Dix shows the ugliness of war.
+émotion|f|emotion|duygu|1|Sentiment fort, comme la joie ou la peur.|Rothko cherche une émotion pure.|Rothko saf bir duygu arar.|Rothko is looking for a pure emotion.
+critique d'art|m|art critic|sanat eleştirmeni|1|Personne qui juge des œuvres dans la presse.|Un critique d'art a inventé le mot « impressionniste » pour se moquer.|"İzlenimci" sözcüğünü alay etmek için bir sanat eleştirmeni uydurdu.|An art critic invented the word "Impressionist" as a joke.
+succès|m|success|başarı|1|Résultat très positif, accueil enthousiaste.|Le film a eu un succès immédiat.|Film hemen başarı kazandı.|The film was an immediate success.
+échec|m|failure|başarısızlık|2|Résultat négatif, le contraire d'une réussite.|Sa première exposition a été un échec.|İlk sergisi başarısızlıkla sonuçlandı.|His first exhibition was a failure.
+scandale|m|scandal|skandal|1|Choc provoqué dans le public.|Olympia fait scandale au Salon de 1865.|Olympia 1865 Salon'unda skandal yaratır.|Olympia caused a scandal at the 1865 Salon.
+point de vue|m|point of view|bakış açısı|1|Opinion d'une personne ou endroit d'où elle regarde.|Je ne partage pas votre point de vue.|Bakış açınızı paylaşmıyorum.|I do not share your point of view.
+avis|m|opinion|görüş|1|Ce que l'on pense d'un sujet.|À mon avis, ce portrait est triste.|Benim görüşüme göre bu portre hüzünlü.|In my opinion, this portrait is sad.
+interprétation|f|interpretation|yorum|2|Sens que l'on donne à une œuvre.|Cette interprétation n'est pas la seule possible.|Bu yorum tek olasılık değil.|This interpretation is not the only possible one.
+détail|m|detail|ayrıntı|1|Petit élément que l'on remarque de près.|Un détail change tout le sens de l'image.|Bir ayrıntı görüntünün bütün anlamını değiştiriyor.|One detail changes the whole meaning of the image.
+ambiance|f|atmosphere|hava, atmosfer|2|Impression générale qui se dégage d'un lieu ou d'une scène.|Hopper crée une ambiance de solitude.|Hopper bir yalnızlık havası yaratır.|Hopper creates an atmosphere of loneliness.
+émouvant|a|moving|dokunaklı|2|Qui touche le cœur.|Ce portrait émouvant montre sa mère malade.|Bu dokunaklı portre hasta annesini gösteriyor.|This moving portrait shows his sick mother.
+bouleversant|a|overwhelming|sarsıcı|3|Qui provoque un choc très profond.|Guernica reste un tableau bouleversant.|Guernica hâlâ sarsıcı bir tablodur.|Guernica is still an overwhelming painting.
+ennuyeux|a|boring|sıkıcı|1|Qui n'intéresse pas du tout.|Certains trouvent ce film lent et ennuyeux.|Bazıları bu filmi yavaş ve sıkıcı buluyor.|Some find this film slow and boring.
+inattendu|a|unexpected|beklenmedik|2|Que l'on n'avait pas prévu.|Le résultat inattendu a surpris l'artiste.|Beklenmedik sonuç sanatçıyı şaşırttı.|The unexpected result surprised the artist.
+célèbre|a|famous|ünlü|1|Connu de tout le monde.|Le tableau est devenu célèbre après son vol.|Tablo çalındıktan sonra ünlü oldu.|The painting became famous after it was stolen.

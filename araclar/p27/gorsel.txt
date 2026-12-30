@@ -1,0 +1,113 @@
+chevalet|169969254|pinceau;cadre;socle
+fusain|11728347|pinceau;pigment;argile
+nature morte|21962684|paysage;portrait;marine
+vanité|1171460|paysage;autoportrait;marine
+marine|147692|nature morte;portrait;scène de genre
+atelier|74890645|chantier;chapelle;crypte
+pinceau|6062293|fusain;ciseau;chevalet
+raccourci|15395966|symétrie;arc-en-ciel;ligne d'horizon
+fresque|119645122|estampe;collage;affiche
+clair-obscur|15219497|arc-en-ciel;aquarelle;noir et blanc
+bougie|17819056|
+arc-boutant|150123398|minaret;coupole;escalier
+rosace|5945611|gargouille;clocher;coupole
+nef|44635127|minaret;chantier;crypte
+cloître|74362935|minaret;gratte-ciel;clocher
+mosaïque|33215213|gravure;aquarelle;sculpture
+crypte|4990942|clocher;toit;minaret
+voûte|15602311|minaret;autel;vitrail
+gratte-ciel|62600015|clocher;palais;pont
+escalier|146264380|voûte;façade;colonne
+façade|79887174|crypte;escalier;charpente
+colonne|168659253|gargouille;coupole;buste
+porte-à-faux|133854812|coupole;clocher;arc-boutant
+verre|172295951|brique;marbre;bois
+cour|71236054|crypte;pont;gratte-ciel
+autel|45750416|escalier;gargouille;clocher
+presse|196485852|chevalet;appareil photo;caméra
+pochoir|83044230|fresque;gravure;mosaïque
+art urbain|179811994|vitrail;enluminure;miniature
+pellicule|56259097|objectif;négatif;pinceau
+négatif|39533774|
+objectif|70792|pellicule;écran;presse
+déesse|22507491|roi;paysan;saint
+trompe-l'œil|17489321|paysage;portrait;marine
+crâne|17252111|buste;torse;aile
+vitrine|16118750|chantier;escalier;cloître
+argile|61807120|marbre;bronze;verre
+bois|22478177|marbre;verre;bronze
+moule|2032394|socle;ciseau;cadre
+pierre|133096|bois;bronze;verre
+voile|176648749|aile;crâne;torse
+héros|134406942|déesse;danseuse;ange
+aquarelle|21866146|gravure;mosaïque;fresque
+dessin|11230253|mosaïque;vitrail;collage
+motif|60844010|silhouette;ombre;paysage
+vente aux enchères|569434|vernissage;fouilles;tournage
+fouilles|115717190|vente aux enchères;vernissage;restauration
+minaret|47308356|clocher;coupole;gratte-ciel
+pigment|658611|argile;encre;vernis
+feuille d'or|1818573|argile;plâtre;vernis
+caméra|35547557|écran;presse;chevalet
+clocher|117514228|minaret;gratte-ciel;coupole
+coupole|145562084|clocher;escalier;nef
+chantier|114437882|fouilles;atelier;palais
+gargouille|26295141|colonne;rosace;minaret
+charpente|11102904|escalier;clocher;coupole
+maquette|193535579|chantier;palais;façade
+miniature|192440928|affiche;lithographie;fresque
+crayon|32309938|pinceau;fusain;ciseau
+ciseau|29197398|pinceau;crayon;chevalet
+réalité virtuelle|184860666|bande dessinée;film muet;performance
+contre-jour|72749579|gros plan;noir et blanc;photomontage
+encre|46049787|peinture à l'huile;fusain;feuille d'or
+brique|129709724|verre;bois;marbre
+affiche|84415123|miniature;vitrail;enluminure
+gravure|81730706|aquarelle;fresque;mosaïque
+gravure sur bois|81702571|aquarelle;peinture à l'huile;mosaïque
+eau-forte|81791145|aquarelle;peinture à l'huile;collage
+lithographie|38997|mosaïque;fresque;peinture à l'huile
+appareil photo|78945081|caméra;écran;presse
+daguerréotype|9521450|affiche;sérigraphie;photomontage
+buste|8433730|torse;bas-relief;statue
+torse|18527347|buste;bas-relief;crâne
+bas-relief|8703131|buste;statue;torse
+tympan|259499|clocher;colonne;escalier
+céramique|58420784|bronze;collage;sérigraphie
+mosquée|108306878|cathédrale;gratte-ciel;cloître
+temple|7150727|cathédrale;mosquée;gratte-ciel
+cathédrale|20453765|mosquée;gratte-ciel;pont
+vitrail|1109265|fresque;collage;bas-relief
+pont|7278551|escalier;clocher;gratte-ciel
+photomontage|27126952|gravure sur bois;aquarelle;daguerréotype
+décor|183213125|
+film muet|93472181|
+installation|133182225|bas-relief;estampe;buste
+tombeau|21128059|gratte-ciel;pont;escalier
+ange|1772449|paysan;roi;danseuse
+enluminure|155234|photomontage;affiche;fresque
+retable|79492634|affiche;estampe;mosaïque
+abstrait|37617605|
+arc-en-ciel|10579592|clair-obscur;noir et blanc;flou
+symétrie|149030678|raccourci;flou;gros plan
+manifeste|12247678|
+saint|19958230|
+noir et blanc|2245759|
+portrait|15716848|paysage;nature morte;marine
+autoportrait|15190317|nature morte;marine;paysage
+scène de genre|13408941|marine;vanité;nature morte
+triptyque|22605738|autoportrait;estampe;buste
+paysage|22146498|portrait;nature morte;vanité
+nu|20264780|paysage;nature morte;vanité
+peinture d'histoire|21977949|nature morte;paysage;marine
+estampe|5576388|sculpture;mosaïque;fresque
+statue|1999099|buste;bas-relief;crâne
+marbre|145766384|bronze;bois;argile
+bronze|47132795|marbre;verre;bois
+naufrage|17456087|bataille;conte;pèlerinage
+danseuse|99773734|paysan;roi;ange
+dieu|57997345|paysan;roi;ange
+paysan|20111149|
+aile|198693125|crâne;voile;torse
+empâtement|34321054|
+regard|58524042|
