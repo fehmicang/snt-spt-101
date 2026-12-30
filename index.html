@@ -325,7 +325,7 @@ main{max-width:1200px;margin:0 auto;padding:0 20px 120px}
   <div class="acts"><button id="sh-say">Dinle</button><button class="s" id="sh-s">★ Deftere ekle</button></div>
 </div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="data/katalog.js?v=38b"></script><script src="data/havuz.js?v=38b"></script><script src="data/sokak.js?v=38b"></script><script src="data/acilar.js?v=38b"></script><script src="data/muzeler.js?v=38b"></script><script src="data/sorular-mimari.js?v=38b"></script><script src="data/sorular-resim.js?v=38b"></script><script src="data/sorular-heykel.js?v=38b"></script><script src="data/sorular-baski.js?v=38b"></script><script src="data/sorular-genel.js?v=38b"></script><script src="data/sorular-tasarim.js?v=38b"></script><script src="data/sorular-sahne.js?v=38b"></script><script src="data/sorular-yenimedya.js?v=38b"></script><script src="data/sorular-fotograf.js?v=38b"></script><script src="data/sorular-sinema.js?v=38b"></script><script src="data/sorular-animasyon.js?v=38b"></script>
+<script src="data/katalog.js?v=39"></script><script src="data/havuz.js?v=39"></script><script src="data/sokak.js?v=39"></script><script src="data/acilar.js?v=39"></script><script src="data/muzeler.js?v=39"></script><script src="data/guclendirme.js?v=39"></script><script src="data/kareler.js?v=39"></script><script src="data/sorular-mimari.js?v=39"></script><script src="data/sorular-resim.js?v=39"></script><script src="data/sorular-heykel.js?v=39"></script><script src="data/sorular-baski.js?v=39"></script><script src="data/sorular-genel.js?v=39"></script><script src="data/sorular-tasarim.js?v=39"></script><script src="data/sorular-sahne.js?v=39"></script><script src="data/sorular-yenimedya.js?v=39"></script><script src="data/sorular-fotograf.js?v=39"></script><script src="data/sorular-sinema.js?v=39"></script><script src="data/sorular-animasyon.js?v=39"></script>
 <script>
 const WEB=true;
 const BANK_EXPORT=Object.assign({"atlasBank": 2, "artists": {}, "intros": {}, "exported": "2026-11-18T20:00:00.000Z"},{questions:window.BANKP||[]});
@@ -1373,7 +1373,7 @@ function bandFor(region){ const b=BANDS[effTheme()][region]||BANDS[effTheme()].w
 function setBand(region){ const [bg,fg]=bandFor(region); const r=document.documentElement; r.style.setProperty('--band',bg); r.style.setProperty('--bandfg',fg); }
 const GEAR='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg>';
 
-const APP_VER='v38';
+const APP_VER='v39';
 function renderBand(extra){
   return `<div class="band"><div class="in"><div class="topbar"><button class="logo" data-act="home">SNT-SPT <span class="mono" style="font-weight:700">101</span><span class="ver">${APP_VER}<span class="vq"> · ${(typeof BANK_EXPORT!=='undefined'&&BANK_EXPORT&&BANK_EXPORT.questions)?BANK_EXPORT.questions.length:bankCount()} ${T('questions')}</span></span></button>
     <nav class="navlinks"><button data-act="home" aria-current="${V.view==='home'}">${T('home')}</button><button data-act="endless" aria-current="${V.view==='quiz'&&S.topic==='mix'}">${T('endless')}</button><button data-act="notebook" aria-current="${V.view==='notebook'}">${T('notebook')}</button></nav>
@@ -4260,6 +4260,25 @@ renderClList=function(){ setBand('world'); const lg=S.lang, l=MZL();
   $('app').innerHTML=renderBand()+`<main class="home cllist"><h1>📚 ${esc(CLT.tile[lg])}</h1><p class="note">${esc(CLO.hint[l])} ${esc(CLT.note[lg])}</p>${body}<div class="startrow"><button class="btn" data-act="home">← ${esc(LX('home'))}</button></div></main>`+renderMenu(); };
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-clo]'); if(!b||V.view!=='cllist') return; e.stopPropagation(); const k=b.dataset.clo; V.clBr=V.clBr===k?null:k; renderClList(); const el=document.getElementById('clo-'+k); if(el) window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-10}); const f=el&&el.querySelector('.clorow'); if(f) f.focus({preventScroll:true}); },true);
 { const st=document.createElement('style'); st.textContent=`.cloitem{margin:0 0 8px}.clorow{width:100%;min-height:56px;display:flex;align-items:center;gap:12px;border:2px solid var(--edge);border-left:10px solid var(--fc);border-radius:14px;background:var(--card);color:var(--ink);padding:10px 16px;text-align:left}.clorow .t{flex:1;font-weight:800;font-size:18px}.clorow .mono{font-size:12px;color:var(--muted)}.clorow .ar{font-size:24px;font-weight:700;line-height:1;width:20px;text-align:center}.cloitem.on .clorow{background:var(--fc);color:#fff;border-color:var(--fc)}.cloitem.on .clorow .mono{color:#fff}.cloitem .clgrid{margin-top:10px}`; document.head.appendChild(st); }
+
+/* ================= v39 (Parti 26): stronger picture pool — new works for thin clusters, several stills per film, more angles ================= */
+const WHY39={};
+{ const G=window.GUCLU||{works:[],people:[],views:{},tag:{}}, touched=new Set(); const gOf=w=>w.g.concat(w.ce?[w.ce]:[]);
+  G.people.forEach(p=>{ if(EP[p.id]) return; const y=p.why; delete p.why; CAT.people.push(p); EP[p.id]=p; if(y){ WHY39[p.id]=1; ['tr','fr','en'].forEach(l=>{ BIO[p.id+'|'+l]=y[l]; }); } });
+  G.works.forEach(w=>{ if(EW[w.id]||(w.c&&!EP[w.c[0]])) return; const wh=w.wh; delete w.wh; w.q=[]; w.src='H:'+w.id.slice(2); if(w.c&&EP[w.c[0]].f) w.women=1; if(w.women&&!w.tp.includes('women')) w.tp.push('women');
+    CAT.works.push(w); BASEW.push(w); EW[w.id]=w; if(w.c){ const p=EP[w.c[0]]; p.w.push(w.id); if(!p.m.includes(w.m)) p.m.push(w.m); gOf(w).forEach(g=>{ if(!p.g.includes(g)) p.g.push(g); }); }
+    if(w.img) AUTO[w.src]={src:w.img.src,artist:w.img.credit||'',lic:[w.img.lic,'Wikimedia Commons'].filter(Boolean).join(' · '),link:w.img.link}; 
+    if(wh&&WH.cities[wh]) WH.works[w.id]={ci:wh,k:'arch'}; gOf(w).forEach(g=>touched.add(g)); });
+  Object.entries(G.tag).forEach(([k,g])=>{ const w=EW['w:'+k]; if(!w) return; if(!w.g.includes(g)&&!/^ce-/.test(g)) w.g=w.g.concat([g]); if(/^ce-/.test(g)&&!w.ce) w.ce=g; w.tp=[...new Set((w.tp||wTopics(w)).concat([g]))]; touched.add(g); });
+  Object.entries(G.views).forEach(([k,v])=>{ const id='w:'+k; if(EW[id]) VIEWS[id]=[...new Set((VIEWS[id]||[]).concat(v))]; });
+  /* stills: TMDB paths live next to Commons numbers in VIEWS */
+  Object.entries(window.KARELER||{}).forEach(([k,v])=>{ const id='w:'+k; if(EW[id]&&!VIEWS[id]) VIEWS[id]=v; });
+  LEARN.clusters.forEach(c=>{ if(touched.has(c.g)){ c._r25=null; delete WSET[c.id]; buildRings(c); } }); }
+loadView=(lv=>async function(q){ const ref=q.ik.slice(2,q.ik.lastIndexOf(':')), v=VIEWS[ref]||[]; if(typeof v[0]!=='string') return lv(q);
+  const w=EW[ref], link=(w&&w.img&&/themoviedb/.test(w.img.link)&&w.img.link)||'https://www.themoviedb.org/'; v.forEach((p,i)=>{ AUTO['V:'+ref+':'+(i+1)]={src:'https://image.tmdb.org/t/p/w1280/'+p+'.jpg',artist:'',lic:'© rights holders · TMDB',link}; }); if(V.view==='quiz'&&currentQ()===q) renderQuiz(); })(loadView);
+/* stills and Commons numbers never go into the saved image cache under the same key as an older list */
+store=(st=>function(k,v){ if(k==='imgcache10'&&v){ const o={}; for(const x in v) if(!x.startsWith('V:')) o[x]=v[x]; v=o; } return st(k,v); })(store);
+Object.keys(AUTO).forEach(k=>{ if(k.startsWith('V:')) delete AUTO[k]; });
 
 /* ================= boot ================= */
 render();

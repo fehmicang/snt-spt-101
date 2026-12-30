@@ -1,0 +1,94 @@
+@d-nouv|design|europe
+lalique-dragonfly|René Lalique|1897|Yusufçuk kadın broşu|La Femme libellule|Dragonfly Woman Corsage Ornament|Museu Calouste Gulbenkian, Lisbon|Lalique dragonfly corsage ornament Gulbenkian
+galle-vase|Émile Gallé|1900|Bitki desenli cam vazo|Vase à décor végétal|Glass Vase with Plant Decoration||Émile Gallé vase glass museum
+majorelle-lamp|Louis Majorelle|1903|Nilüfer masa lambası|Lampe Nénuphar|Water Lily Lamp|Musée de l'École de Nancy|Majorelle Daum lampe nénuphar
+fouquet-shop|Alphonse Mucha|1901|Fouquet mücevher dükkânı|La bijouterie Fouquet|Fouquet Jewellery Shop|Musée Carnavalet, Paris|bijouterie Fouquet Mucha Carnavalet
+velde-candelabrum|Henry van de Velde|1899|Altı kollu şamdan|Candélabre à six branches|Six-branched Candelabrum||Henry van de Velde candelabra candlestick
+demorgan-tile|William De Morgan|1880|Boyalı çini pano|Panneau de carreaux peints|Painted Tile Panel|London|William De Morgan tile panel
+dresser-teapot|Christopher Dresser|1879|Geometrik çaydanlık|Théière géométrique|Geometric Teapot||Christopher Dresser teapot
+ashbee-bowl|Charles Robert Ashbee|1900|Halka kulplu gümüş kâse|Coupe en argent à anses|Silver Bowl with Loop Handles||Ashbee Guild of Handicraft silver bowl
+morris-trellis|William Morris|1862|Trellis duvar kâğıdı|Papier peint Trellis|Trellis Wallpaper||William Morris Trellis wallpaper
+morris-acanthus|William Morris|1875|Acanthus duvar kâğıdı|Papier peint Acanthus|Acanthus Wallpaper||William Morris Acanthus wallpaper 1875
+morris-snakeshead|William Morris|1876|Snakeshead kumaşı|Tissu Snakeshead|Snakeshead Fabric||William Morris Snakeshead textile
+tiffany-autumn|Louis Comfort Tiffany|1923|Sonbahar manzarası vitrayı|Vitrail Paysage d'automne|Autumn Landscape Window|The Met, New York|Autumn Landscape Tiffany window Metropolitan||||namerica
+faberge-baytree|Peter Carl Fabergé|1911|Defne ağacı yumurtası|L'Œuf au laurier|Bay Tree Egg|Fabergé Museum, St Petersburg|Fabergé Bay Tree egg
+guimard-chair|Hector Guimard|1900|Guimard mobilyası|Mobilier de Guimard|Guimard Furniture|Paris|Hector Guimard chair furniture museum
+@s-sea|sculpture|asia
+krishna-govardhana|=Khmer Empire|600|Govardhana Dağı'nı kaldıran Krişna|Krishna soulevant le mont Govardhana|Krishna Lifting Mount Govardhana|Phnom Da|Krishna Govardhana Phnom Da
+tra-kieu|=Champa|950|Tra Kieu dansçıları|Les Danseuses de Tra Kieu|Tra Kieu Dancers|Museum of Cham Sculpture, Da Nang|Tra Kieu apsara pedestal Cham museum
+cham-ganesha|=Champa|700|Ganeşa (Mỹ Sơn)|Ganesha de Mỹ Sơn|Ganesha from Mỹ Sơn|Museum of Cham Sculpture, Da Nang|Ganesha My Son Cham sculpture museum
+chaiya-avalokiteshvara|=Srivijaya|775|Çaiya Avalokiteşvara'sı|Avalokiteshvara de Chaiya|Avalokiteshvara from Chaiya|National Museum, Bangkok|Avalokiteshvara Chaiya bronze Bangkok National Museum
+sukhothai-walking|=Sukhothai Kingdom|1350|Yürüyen Buda|Bouddha marchant|Walking Buddha|Sukhothai|Walking Buddha Sukhothai
+ayutthaya-head|=Ayutthaya Kingdom|1500|Ağaç köklerindeki Buda başı|Tête de Bouddha dans les racines|Buddha Head in Tree Roots|Wat Mahathat, Ayutthaya|Buddha head tree roots Wat Mahathat Ayutthaya
+mendut-buddha|=Java, Shailendra|825|Mendut Buda'sı|Le Bouddha de Mendut|Mendut Buddha|Candi Mendut, Java|Mendut Buddha statue interior
+singhasari-durga|=Java, Singhasari|1300|Manda iblisini yenen Durga|Durga terrassant le démon-buffle|Durga Slaying the Buffalo Demon|Singhasari, Java|Durga Mahishasuramardini Singhasari
+dvarapala-singhasari|=Java, Singhasari|1300|Singhasari kapı bekçisi|Gardien de porte de Singhasari|Singhasari Dvarapala|Singhasari, Java|Singosari dvarapala statue
+@p-asia|print|asia
+dongho-jealousy|=Đông Hồ village|1900|Kıskançlık sahnesi (Đông Hồ)|Scène de jalousie (Đông Hồ)|Scene of Jealousy (Đông Hồ)|Đông Hồ, Vietnam|Đánh ghen tranh Đông Hồ
+dongho-coconut|=Đông Hồ village|1900|Hindistancevizi toplama (Đông Hồ)|La Cueillette des noix de coco (Đông Hồ)|Catching Coconuts (Đông Hồ)|Đông Hồ, Vietnam|Hứng dừa tranh Đông Hồ
+dongho-rooster|=Đông Hồ village|1900|Horoz (Đông Hồ)|Le Coq (Đông Hồ)|Rooster (Đông Hồ)|Đông Hồ, Vietnam|tranh Đông Hồ gà
+hangtrong-carp|=Hàng Trống street|1900|Aya bakan sazan (Hàng Trống)|Carpe contemplant la lune (Hàng Trống)|Carp Watching the Moon (Hàng Trống)|Hanoi|Lý ngư vọng nguyệt Hàng Trống
+yangliuqing|=Yangliuqing workshops|1880|Yangliuqing yeni yıl baskısı|Estampe de Nouvel An de Yangliuqing|Yangliuqing New Year Print|Tianjin|Yangliuqing nianhua
+taohuawu|=Suzhou workshops|1750|Suzhou kent manzarası|Vue de Suzhou|View of Suzhou|Suzhou|Gusu ban Suzhou woodblock print 18th century
+nianhua-chair|=Chinese New Year prints|1890|Yeni yıl baskısı: tombul çocuk|Estampe de Nouvel An : l'enfant joufflu|New Year Print: Plump Child|Shandong|Chinese New Year picture nianhua child carp
+calcutta-kali|=Calcutta Art Studio|1883|Kali (Kalküta taşbaskısı)|Kali (lithographie de Calcutta)|Kali (Calcutta Lithograph)|Kolkata|Kali Calcutta Art Studio lithograph
+varma-ganga|Raja Ravi Varma|1910|Ganj'ın yere inişi|La Descente du Gange|Descent of the Ganges||Ravi Varma Press oleograph Descent of Ganga
+chitrashala|=Chitrashala Press|1885|Chitrashala taşbaskısı|Lithographie de Chitrashala|Chitrashala Lithograph|Pune|Chitrashala Press Poona print
+@n-kin|newmedia|world
+gabo-torsion|Naum Gabo|1976|Dönen Burulma (çeşme)|Torsion tournante (fontaine)|Revolving Torsion (Fountain)|London|Naum Gabo Revolving Torsion fountain St Thomas||||europe
+strandbeest|Theo Jansen|2005|Strandbeest|=|=|Den Haag|Strandbeest Theo Jansen beach||||europe
+lye-waterwhirler|Len Lye|2006|Su Döndüren|=|Water Whirler|Wellington|Len Lye Water Whirler Wellington||||oceania
+kinetic-rain|ART+COM|2012|Kinetik Yağmur|Pluie cinétique|Kinetic Rain|Singapore|Kinetic Rain Changi Airport||||asia
+agam-fountain|Yaacov Agam|1986|Ateş ve Su Çeşmesi|Fontaine Feu et Eau|Fire and Water Fountain|Tel Aviv|Agam fountain Dizengoff Tel Aviv||||middleeast
+vonrydingsvard-tide|Peter Randall-Page|2004|Kinetik|=|=||zzzz
+prentice-kinetic|Tim Prentice|2005|Rüzgârda asılı levhalar|Plaques suspendues au vent|Hanging Plates in the Wind||Tim Prentice kinetic sculpture||||namerica
+tinguely-meta|Jean Tinguely|1970|Hurda makinesi|Machine de récupération|Scrap Machine|Museum Tinguely, Basel|Tinguely sculpture machine museum Basel||||europe
+rickey-berlin|George Rickey|1969|Dört Dikey Kare|Quatre carrés|Four Squares in Square Arrangement|Berlin|George Rickey vier Vierecke im Geviert Berlin||||europe
+schoffer-paris|Nicolas Schöffer|1973|Lumino, dönen aynalar|Miroirs tournants|Turning Mirrors||Nicolas Schöffer sculpture chronos||||europe
+@p-bar|print|europe
+callot-anthony|Jacques Callot|1635|Aziz Antonius'un Ayartılması|La Tentation de saint Antoine|The Temptation of Saint Anthony||Callot Temptation Saint Anthony etching
+della-bella-death|Stefano della Bella|1648|Savaş alanında Ölüm|La Mort sur le champ de bataille|Death on the Battlefield||Stefano della Bella Death etching
+goudt-aurora|Hendrick Goudt|1613|Mısır'a Kaçış (Elsheimer'den)|La Fuite en Égypte (d'après Elsheimer)|The Flight into Egypt (after Elsheimer)||Hendrick Goudt Flight into Egypt engraving
+rupert-executioner|Prince Rupert of the Rhine|1658|Büyük Cellat|Le Grand Bourreau|The Great Executioner||Prince Rupert Great Executioner mezzotint
+siegen-amelia|Ludwig von Siegen|1642|Amelia Elisabeth portresi|Portrait d'Amélie-Élisabeth|Portrait of Amelia Elisabeth||Ludwig von Siegen Amelia Elisabeth mezzotint
+ribera-silenus|Jusepe de Ribera|1628|Sarhoş Silenos|Silène ivre|Drunken Silenus||Ribera Drunken Silenus etching
+bellange-marys|Jacques Bellange|1615|Mezar başında üç Meryem|Les Trois Marie au tombeau|The Three Marys at the Tomb||Bellange Three Marys at the tomb
+bosse-printers|Abraham Bosse|1642|Gravür basımcıları|Les Imprimeurs en taille-douce|The Intaglio Printers||Abraham Bosse imprimeurs en taille-douce
+goltzius-farnese|Hendrick Goltzius|1592|Farnese Herkülü|L'Hercule Farnèse|The Farnese Hercules||Goltzius Farnese Hercules engraving
+rosa-democritus|Salvator Rosa|1662|Düşünen Demokritos|Démocrite en méditation|Democritus in Meditation||Salvator Rosa Democritus etching
+@d-type1|design|europe
+jenson-roman|Nicolas Jenson|1470|Jenson'un roman harfleri|Le romain de Jenson|Jenson's Roman Type|Venice|Nicolas Jenson 1470 Eusebius
+theuerdank|Johann Schönsperger|1517|Theuerdank|=|=|Nürnberg|Theuerdank 1517 page
+didot-type|Firmin Didot|1798|Didot harfleriyle sayfa|Page en caractères Didot|Page Set in Didot Type|Paris|Didot 1799 Racine edition title page
+bembo-aetna|Aldus Manutius|1496|De Aetna|=|=|Venice|De Aetna Bembo 1496 Aldus
+@pf-opr|performance|europe
+rheingold-1876|Richard Wagner|1876|Ren kızlarının yüzme makineleri|Les machines des Filles du Rhin|Swimming Machines of the Rhinemaidens|Bayreuth|Rheingold 1876 Bayreuth Rhinemaidens swimming machine
+parsifal-1882|Paul von Joukowsky|1882|Parsifal: Kâse tapınağı|Parsifal : le temple du Graal|Parsifal: Hall of the Grail|Bayreuth|Parsifal 1882 Bayreuth Joukowsky Grail
+caruso-pagliacci|Enrico Caruso|1908|Palyaço Canio rolünde Caruso|Caruso en Canio dans Paillasse|Caruso as Canio in Pagliacci|New York|Caruso Pagliacci Canio
+sanquirico-semiramide|Alessandro Sanquirico|1824|Semiramide sahne tasarımı|Décor pour Sémiramis|Stage Design for Semiramide|La Scala, Milano|Sanquirico stage design Scala
+freischutz|Carl Maria von Weber|1822|Kurt Kapanı sahnesi|La Gorge aux loups|The Wolf's Glen Scene|Weimar|Freischütz Wolfsschlucht 1822
+bibiena-scene|Giuseppe Galli Bibiena|1740|Çapraz bakışlı saray sahnesi|Décor de palais en diagonale|Palace Scene in Diagonal Perspective|Vienna|Giuseppe Galli Bibiena stage design architecture
+sarah-malibran|Maria Malibran|1834|Desdemona rolünde Malibran|La Malibran en Desdémone|Malibran as Desdemona||Maria Malibran Desdemona
+@afrcont|sculpture|africa
+hwt-embrace|Hank Willis Thomas|2022|Kucaklaşma|L'Étreinte|The Embrace|Boston|The Embrace Boston sculpture||||namerica
+shonibare-wind|Yinka Shonibare|2014|Rüzgâr Heykeli|Sculpture de vent|Wind Sculpture||Yinka Shonibare Wind Sculpture||||europe
+leigh-brick|Simone Leigh|2019|Tuğla Ev|=|Brick House|High Line, New York|Brick House Simone Leigh||||namerica
+wiley-rumors|Kehinde Wiley|2019|Savaş Söylentileri|=|Rumors of War|Richmond, Virginia|Rumors of War Kehinde Wiley||||namerica
+mahama-sacks|Ibrahim Mahama|2017|Çuvallarla kaplı bina|Édifice couvert de sacs|Building Covered in Sacks||Ibrahim Mahama jute sacks installation||||world
+hazoume-mask|Romuald Hazoumè|2010|Bidondan maske|Masque de bidon|Jerrycan Mask||Romuald Hazoumè mask
+mahlangu-bmw|Esther Mahlangu|1991|BMW Sanat Arabası|BMW Art Car|=||Esther Mahlangu BMW art car
+elanatsui-wall|El Anatsui|2010|Şişe kapağından duvar örtüsü|Tenture de capsules|Bottle-cap Hanging||El Anatsui bottle caps museum
+odutola|Wangechi Mutu|2019|Yeniler, bizi kurtaracak|=|The NewOnes, will free Us|The Met, New York|Wangechi Mutu NewOnes Metropolitan||||namerica
+samba-paint|Chéri Samba|2003|Chéri Samba tablosu|Tableau de Chéri Samba|Painting by Chéri Samba||Chéri Samba painting
+@n-gen|newmedia|world
+nees-schotter|Georg Nees|1968|Schotter (Çakıl)|Schotter (Gravier)|Schotter (Gravel)||Georg Nees Schotter||||europe
+nake-klee|Frieder Nake|1965|Klee'ye Saygı|Hommage à Paul Klee|=||Frieder Nake Klee plotter||||europe
+aaron-cohen|Harold Cohen|1995|AARON'un resmi|Image d'AARON|Picture by AARON||Harold Cohen AARON computer||||namerica
+electric-sheep|Scott Draves|1999|Elektrikli Koyunlar|=|Electric Sheep||Electric Sheep fractal flame||||namerica
+mandelbrot|Benoît Mandelbrot|1980|Mandelbrot kümesi|L'Ensemble de Mandelbrot|The Mandelbrot Set||Mandelbrot set color zoom image||||namerica
+laposky|Ben Laposky|1952|Oscillon|=|=||Laposky oscillon||||namerica
+pseudomnesia|Boris Eldagsen|2023|Elektrikçi (Pseudomnesia)|=|The Electrician (Pseudomnesia)||WIKI:Pseudomnesia: The Electrician||||europe
+stylegan-face|NVIDIA|2019|Var olmayan kişi|Une personne qui n'existe pas|Person Who Does Not Exist||StyleGAN generated face woman||||namerica
+klingemann|Mario Klingemann|2018|Yoldan geçenlerin anıları|=|Memories of Passersby I||Mario Klingemann neural||||europe
+mohr-plotter|Manfred Mohr|1971|Çizici resmi|Dessin au traceur|Plotter Drawing||Manfred Mohr plotter||||europe
+sims-evolved|Karl Sims|1993|Genetik İmgeler|Images génétiques|Genetic Images||evolutionary art genetic algorithm image||||namerica

@@ -68,7 +68,7 @@ maud-allan|Maud Allan|1908|Salome'nin Dansı|La Danse de Salomé|Vision of Salom
 shawn|Ted Shawn|1919|Ted Shawn, Denishawn topluluğunda|Ted Shawn, compagnie Denishawn|Ted Shawn of the Denishawn Company|Los Angeles|Ted Shawn Denishawn dancer
 wiesenthal|Grete Wiesenthal|1908|Viyana valsi|Valse viennoise|Viennese Waltz|Vienna|Grete Wiesenthal
 hellerau|Émile Jaques-Dalcroze|1912|Hellerau'da ritmik beden eğitimi|La Rythmique à Hellerau|Eurhythmics at Hellerau|Hellerau, Dresden|Dalcroze Hellerau Rhythmus
-graham|Martha Graham|1930|Martha Graham|=|=|New York|Martha Graham dance
+graham|Martha Graham|1930|Martha Graham dans giysisiyle|Martha Graham en costume de danse|Martha Graham in Dance Costume|New York|Martha Graham dance
 laban|Rudolf von Laban|1914|Monte Verità'da açık hava dansı|Danse en plein air au Monte Verità|Open-Air Dance at Monte Verità|Ascona|Laban Monte Verità dance
 @pf-cir|performance|europe
 zazel|Zazel|1877|Zazel: insan gülle|Zazel, la femme-canon|Zazel, the Human Cannonball|London|Zazel human cannonball

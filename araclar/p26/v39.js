@@ -1,0 +1,18 @@
+/* ================= v39 (Parti 26): stronger picture pool — new works for thin clusters, several stills per film, more angles ================= */
+const WHY39={};
+{ const G=window.GUCLU||{works:[],people:[],views:{},tag:{}}, touched=new Set(); const gOf=w=>w.g.concat(w.ce?[w.ce]:[]);
+  G.people.forEach(p=>{ if(EP[p.id]) return; const y=p.why; delete p.why; CAT.people.push(p); EP[p.id]=p; if(y){ WHY39[p.id]=1; ['tr','fr','en'].forEach(l=>{ BIO[p.id+'|'+l]=y[l]; }); } });
+  G.works.forEach(w=>{ if(EW[w.id]||(w.c&&!EP[w.c[0]])) return; const wh=w.wh; delete w.wh; w.q=[]; w.src='H:'+w.id.slice(2); if(w.c&&EP[w.c[0]].f) w.women=1; if(w.women&&!w.tp.includes('women')) w.tp.push('women');
+    CAT.works.push(w); BASEW.push(w); EW[w.id]=w; if(w.c){ const p=EP[w.c[0]]; p.w.push(w.id); if(!p.m.includes(w.m)) p.m.push(w.m); gOf(w).forEach(g=>{ if(!p.g.includes(g)) p.g.push(g); }); }
+    if(w.img) AUTO[w.src]={src:w.img.src,artist:w.img.credit||'',lic:[w.img.lic,'Wikimedia Commons'].filter(Boolean).join(' · '),link:w.img.link}; 
+    if(wh&&WH.cities[wh]) WH.works[w.id]={ci:wh,k:'arch'}; gOf(w).forEach(g=>touched.add(g)); });
+  Object.entries(G.tag).forEach(([k,g])=>{ const w=EW['w:'+k]; if(!w) return; if(!w.g.includes(g)&&!/^ce-/.test(g)) w.g=w.g.concat([g]); if(/^ce-/.test(g)&&!w.ce) w.ce=g; w.tp=[...new Set((w.tp||wTopics(w)).concat([g]))]; touched.add(g); });
+  Object.entries(G.views).forEach(([k,v])=>{ const id='w:'+k; if(EW[id]) VIEWS[id]=[...new Set((VIEWS[id]||[]).concat(v))]; });
+  /* stills: TMDB paths live next to Commons numbers in VIEWS */
+  Object.entries(window.KARELER||{}).forEach(([k,v])=>{ const id='w:'+k; if(EW[id]&&!VIEWS[id]) VIEWS[id]=v; });
+  LEARN.clusters.forEach(c=>{ if(touched.has(c.g)){ c._r25=null; delete WSET[c.id]; buildRings(c); } }); }
+loadView=(lv=>async function(q){ const ref=q.ik.slice(2,q.ik.lastIndexOf(':')), v=VIEWS[ref]||[]; if(typeof v[0]!=='string') return lv(q);
+  const w=EW[ref], link=(w&&w.img&&/themoviedb/.test(w.img.link)&&w.img.link)||'https://www.themoviedb.org/'; v.forEach((p,i)=>{ AUTO['V:'+ref+':'+(i+1)]={src:'https://image.tmdb.org/t/p/w1280/'+p+'.jpg',artist:'',lic:'© rights holders · TMDB',link}; }); if(V.view==='quiz'&&currentQ()===q) renderQuiz(); })(loadView);
+/* stills and Commons numbers never go into the saved image cache under the same key as an older list */
+store=(st=>function(k,v){ if(k==='imgcache10'&&v){ const o={}; for(const x in v) if(!x.startsWith('V:')) o[x]=v[x]; v=o; } return st(k,v); })(store);
+Object.keys(AUTO).forEach(k=>{ if(k.startsWith('V:')) delete AUTO[k]; });

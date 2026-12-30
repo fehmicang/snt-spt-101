@@ -1,0 +1,130 @@
+@artepovera|sculpture|europe
+merz-igloo|Mario Merz|1982|Taş İglo|Igloo de pierre|Stone Igloo|Kröller-Müller Museum, Otterlo|
+merz-egg|Mario Merz|1992|Felsefi Yumurta|L'Œuf philosophique|The Philosophical Egg|Zürich|
+fabro-italia|Luciano Fabro|1986|Gökyüzünün Çift Yüzü|La Double Face du ciel|The Double Face of the Sky|Kröller-Müller Museum, Otterlo|
+penone-limine|Giuseppe Penone|2008|Eşikte (In limine)|Sur le seuil (In limine)|On the Threshold (In limine)|GAM, Torino|
+penone-hidden|Giuseppe Penone|2008|İçerideki Gizli Yaşam|La Vie cachée à l'intérieur|The Hidden Life Within|Art Gallery of Ontario, Toronto|
+@socialistrealism|painting|europe
+novokuznetskaya|Aleksandr Deineka|1943|Novokuznetskaya metrosunun mozaikleri|Mosaïques de la station Novokouznetskaïa|Novokuznetskaya Metro Mosaics|Moskova;Moscou;Moscow|
+klutsis-army|Gustav Klutsis|1935|Yaşasın Kızıl Ordu (afiş)|Vive l'Armée rouge (affiche)|Long Live the Red Army (Poster)||
+@p-mex|print|americas
+posada-chusca|José Guadalupe Posada|1910|Tortilla satan iskelet|Squelette vendant des tortillas|Skeleton Selling Tortillas||
+posada-llorando|José Guadalupe Posada|1900|Mezarlıkta ağlayan iskelet|Squelette en pleurs au cimetière|Skeleton Crying in a Cemetery||
+posada-riots|José Guadalupe Posada|1892|Gaceta Callejera: seçim protestoları|Gaceta Callejera : manifestations contre la réélection|Gaceta Callejera: Anti-re-election Riots|México|
+@p-ott|print|anatolia
+dowlat-newspaper|Sani al-Mulk|1861|Devlet-i Aliyye-i İran gazetesi (taşbaskı)|Journal de l'État sublime d'Iran (lithographie)|Newspaper of the Sublime State of Iran (lithograph)|Tahran;Téhéran;Tehran||middleeast
+ottoman-map1894|=Ottoman imperial press|1894|Memalik-i Mahruse-i Şahane haritası|Carte générale de l'Empire ottoman|General Map of the Ottoman Empire|İstanbul|
+cihannuma-anatolia|İbrahim Müteferrika|1732|Cihannüma: Doğu Akdeniz haritası|Cihannüma : carte de la Méditerranée orientale|Cihannüma: Map of the Eastern Mediterranean||
+@ce-bra|arch|americas
+planalto|Oscar Niemeyer|1960|Planalto Sarayı|Le Palais du Planalto|Planalto Palace|Brasília|
+@d-isl|design|islam
+karahisari|Ahmed Karahisarî|1550|Karahisarî'den bir hat sayfası|Page calligraphiée de Karahisarî|Page of Calligraphy by Karahisari||
+@d-avant|design|europe
+schmidt-stage|Joost Schmidt|1925|Mekanik sahne tasarımı|Projet de scène mécanique|Mechanical Stage Design|Bauhaus, Dessau|
+bauhaus-kandinsky|Wassily Kandinsky|1923|Bauhaus kartpostalı: kesişen daire ve çizgiler|Carte postale du Bauhaus : cercles et lignes croisés|Bauhaus Postcard: Crossing Circles and Lines|Weimar|
+bauhaus-moholy|László Moholy-Nagy|1923|Bauhaus Sergisi kartpostalı: geometrik biçimler|Carte postale du Bauhaus : formes géométriques|Bauhaus Postcard: Geometric Forms|Weimar|
+bauhaus-helm|Dörte Helm|1923|Bauhaus amblemi üzerine çeşitleme (kartpostal)|Variation sur le signe du Bauhaus (carte postale)|Variation on the Bauhaus Emblem (Postcard)|Weimar|
+bauhaus-schlemmer|Oskar Schlemmer|1923|Bauhaus kartpostalı: amblem ve çizgi|Carte postale du Bauhaus : emblème et ligne|Bauhaus Postcard: Emblem and Line|Weimar|
+mecano|Theo van Doesburg|1922|Mécano dergisi, sayı 3|Revue Mécano, n° 3|Mécano Magazine, No. 3||
+pelikan-lissitzky|El Lissitzky|1929|Pelikan mürekkebi afişi|Affiche pour l'encre Pelikan|Pelikan Ink Poster||
+@d-sov|design|europe
+stepanova-sa|Varvara Stepanova|1929|SA (Çağdaş Mimarlık) dergisi kapağı|Couverture de la revue SA (Architecture contemporaine)|Cover of SA (Contemporary Architecture)|Moskova;Moscou;Moscow|
+moor-gift|Dmitry Moor|1920|Beyaz efendiye kızıl armağan|Cadeau rouge au seigneur blanc|Red Gift to the White Lord|Moskova;Moscou;Moscow|
+moor-court|Dmitry Moor|1919|Halk Mahkemesi|Le Tribunal du peuple|The People's Court|Moskova;Moscou;Moscow|
+@d-type2|design|europe
+din1451|=German Institute for Standardization|1936|DIN 1451 (Alman yol levhası harfleri)|DIN 1451 (lettres des panneaux allemands)|DIN 1451 (German road-sign lettering)|Berlin|
+@chinacont|sculpture|asia
+sui-discus|Sui Jianguo|2012|Takım Elbiseli Disk Atıcı|Le Discobole en costume|Discus Thrower in a Suit||
+aiww-grass|Ai Weiwei|2014|F Çimi|F Grass|F Grass|Vancouver|
+aiww-divina|Ai Weiwei|2006|Divina Proportione|=|=||
+zhang-hehe|Zhang Huan|2010|Hehe ve Xiexie (panda çifti)|Hehe et Xiexie (les pandas)|Hehe Xiexie (Pandas)||
+zhang-sunshine|Zhang Huan|2010|Güneş Işığını Dünyaya Yay|Répandre le soleil sur la terre|Spread the Sunshine over the Earth||
+zhang-birds|Zhang Huan|2012|Yükseliş (Rising)|Ascension (Rising)|Rising|Toronto|
+@in-mon|concept|europe
+kabakov-city|Ilya and Emilia Kabakov|2014|Garip Şehir|L'Étrange Cité|The Strange City|Grand Palais, Paris|
+@in-per|concept|world
+erlich-dalston|Leandro Erlich|2013|Dalston Evi|Dalston House|Dalston House|London|
+graham-inhotim|Dan Graham|2002|İkiye Bölünmüş Üçgen, İç Eğri|Triangle coupé, courbe intérieure|Bisected Triangle, Interior Curve|Inhotim, Brumadinho|
+eliasson-fog|Olafur Eliasson|1998|Sarı Sis|Brouillard jaune|Yellow Fog|Viyana;Vienne;Vienna|
+@in-obj|concept|world
+rubins-stainless|Nancy Rubins|2002|Uçak parçalarından heykel (Chas' Stainless Steel)|Sculpture en pièces d'avion (Chas' Stainless Steel)|Chas' Stainless Steel (Airplane Parts)|MOCA, Los Angeles|
+@n-robot|newmedia|world
+pulse-front|Rafael Lozano-Hemmer|2007|Nabız Cephesi|Pulse Front|Pulse Front|Toronto|
+articulated-intersect|Rafael Lozano-Hemmer|2011|Eklemli Kesişim|Intersection articulée|Articulated Intersect|Montréal|
+macmurtrie|Chico MacMurtrie|2006|Totemobile (dönüşen otomobil)|Totemobile (voiture qui se transforme)|Totemobile (Transforming Car)|Paris|
+@n-light|newmedia|world
+irwin-scrim|Robert Irwin|1977|Tül Perde, Siyah Dikdörtgen, Doğal Işık|Voile, rectangle noir, lumière naturelle|Scrim Veil—Black Rectangle—Natural Light|Whitney Museum, New York|
+morellet|François Morellet|2014|0°, 90°, 45° eğimli üç neon yay|3 arcs de néon inclinés à 0°, 90°, 45°|3 Neon Arcs Tilted at 0°, 90°, 45°|Paris|
+munro-field|Bruce Munro|2008|Işık Tarlası|Field of Light|Field of Light|Eden Project, Cornwall|
+nauman-neon|Bruce Nauman|1985|Göze Çifte Dürtüş II|Double Poke in the Eye II|Double Poke in the Eye II||
+nannucci-ring|Maurizio Nannucci|2005|Bütün Sanat Çağdaş Olmuştur|All Art Has Been Contemporary|All Art Has Been Contemporary|Altes Museum, Berlin|
+@pf-pub|performance|world
+fura|La Fura dels Baus|2007|Havada insan ağı|Filet humain suspendu|Human Net in the Air||
+pillow-fight|=Flash mob organisers|2013|Dünya Yastık Savaşı Günü, Trafalgar Meydanı|Journée mondiale de la bataille d'oreillers, Trafalgar Square|World Pillow Fight Day, Trafalgar Square|London|
+billion-rising|One Billion Rising|2019|One Billion Rising dansı, Berlin|Danse One Billion Rising, Berlin|One Billion Rising Dance, Berlin|Berlin|
+@pf-post|performance|world
+echad|Ohad Naharin|1997|Sabotage Baby|=|=|Tel Aviv|
+korper|Sasha Waltz|2005|Dido ve Aeneas (su altında dans)|Didon et Énée (danse sous l'eau)|Dido & Aeneas (underwater dance)|Berlin|
+cloudgate-cursive|Lin Hwai-min|1978|Miras (Legacy)|L'Héritage (Legacy)|Legacy|Taipei|
+sacre-bausch|Pina Bausch|1975|Bahar Ayini (Bausch)|Le Sacre du printemps (Bausch)|The Rite of Spring (Bausch)|Wuppertal|
+apocrifu|Sidi Larbi Cherkaoui|2007|Apocrifu|=|=|Bruxelles|
+@pf-tr|performance|anatolia
+surname-acrobats|Nakkaş Osman|1582|Sûrnâme-i Hümâyun'da cambazlar|Acrobates du Sûrnâme-i Hümâyun|Acrobats in the Surname-i Hümayun|Topkapı Sarayı, İstanbul|
+surname-guilds|Nakkaş Osman|1582|Atmeydanı'nda esnaf alayı|Défilé des corporations à l'Hippodrome|Guild Parade at the Hippodrome|Topkapı Sarayı, İstanbul|
+kilickalkan|=Bursa tradition|2018|Kılıç-kalkan (Bursa'daki heykeli)|Danse de l'épée et du bouclier (sculpture à Bursa)|Sword and Shield Dance (Sculpture in Bursa)|Bursa|
+@pf-avant|performance|europe
+exter-donjuan|Alexandra Exter|1929|"Don Juan Cehennemde" için sahne tasarımı|Décor pour « Don Juan aux enfers »|Stage Design for Don Juan in Hell||
+tarelkin|Varvara Stepanova|1922|"Tarelkin'in Ölümü" dekoru|Décor de « La Mort de Tarelkine »|Set for The Death of Tarelkin|Moskova;Moscou;Moscow|
+@pf-asia|performance|asia
+kabuki|=Japanese tradition|1952|Kabuki|=|=|Kabuki-za, Tokyo|
+@pf-dance|performance|europe
+shawn|Ted Shawn|1915|Mısır balesi, Ruth St. Denis ile|Ballet égyptien, avec Ruth St. Denis|Egyptian Ballet, with Ruth St. Denis|Los Angeles|
+@pf-bal|performance|europe
+cerrito|Fanny Cerrito|1844|La Vivandière|=|=|London|
+livry|Emma Livry|1858|Emma Livry, "La Sylphide"de|Emma Livry dans « La Sylphide »|Emma Livry in La Sylphide|Paris|
+@f-con|photo|namerica
+sherman48|Cindy Sherman|1979|İsimsiz Film Karesi #48|Untitled Film Still #48|Untitled Film Still #48||WIKI:Untitled Film Still 48
+sherman93|Cindy Sherman|1981|İsimsiz #93|=|Untitled #93||WIKI:Untitled 93
+@f-afr|photo|africa
+chief-brown|Jonathan Adagogo Green|1900|Şef William Brown ve eşleri, Bonny|Le Chef William Brown et ses épouses, Bonny|Chief William Brown and his Wives, Bonny|Bonny, Nigeria|
+fortier-timbuktu|Edmond Fortier|1906|Timbuktu pazarı|Le Marché de Tombouctou|The Market of Timbuktu|Tombouctou|
+lisk-acrobats|Alphonso Lisk-Carew|1910|Akrobatlar ve sihirbazlar (kartpostal)|Acrobates et magiciens (carte postale)|Acrobats and Magicians (Postcard)|Freetown|
+lisk-ofara|Alphonso Lisk-Carew|1910|Ofara dansçısı|Danseur ofara|Ofara Dancer|Sierra Leone|
+holm-oyekan|Neils Walwin Holm|1894|Prens Oyekan ve çevresi, Lagos|Le Prince Oyekan et son entourage, Lagos|Prince Oyekan and Others, Lagos|Lagos|
+gomes-zanzibar|A. C. Gomes|1890|Zanzibar'da bahçe içinde bir yapı|Un édifice et son jardin à Zanzibar|A Building and its Garden, Zanzibar|Zanzibar|
+@f-latin|photo|americas
+tapada-courret|Eugène Courret|1902|Lima'nın örtülü kadınları (tapadalar)|Tapadas de Lima|Tapadas Limeñas|Lima|
+kahlo-socorro|Guillermo Kahlo|1909|El Socorro Kilisesi|L'Église El Socorro|El Socorro Church|México|
+kahlo-saleta|Guillermo Kahlo|1909|La Saleta Kilisesi|L'Église La Saleta|La Saleta Church|México|
+militao-direita|Militão Augusto de Azevedo|1862|Rua Direita, São Paulo|=|=|São Paulo|
+militao-piques|Militão Augusto de Azevedo|1862|Piques duvarı ve Ladeira da Memória|Le Mur de Piques et la Ladeira da Memória|The Piques Wall and Ladeira da Memória|São Paulo|
+waite|C. B. Waite|1904|Meksika mutfağında ocak|Fourneau dans une cuisine mexicaine|Brazier in a Mexican Kitchen|México|
+frisch-amazon|Albert Frisch|1867|Japurá Nehri'nde yük kanosu|Pirogue de marchandises sur le Japurá|Trading Canoe on the Japurá River|Amazonas|
+@f-color|photo|europe
+passet-hunter|Stéphane Passet|1913|Moğol avcı (otokrom)|Chasseur mongol (autochrome)|Mongolian Hunter (Autochrome)|Ulaanbaatar|||asia
+passet-rider|Stéphane Passet|1913|Bozkırda atlı (otokrom)|Cavalier dans la steppe (autochrome)|Rider on the Steppe (Autochrome)|Ulaanbaatar|
+leon-serb|Auguste Léon|1913|Prizren yakınında bayram giysili kadınlar (otokrom)|Femmes en habits de fête près de Prizren (autochrome)|Women in Festive Dress near Prizren (Autochrome)|Prizren|
+leon-kahn|Auguste Léon|1912|Mostar yakınında bir ev (otokrom)|Maison près de Mostar (autochrome)|House near Mostar (Autochrome)|Mostar|
+castelnau|Paul Castelnau|1917|Reims'te bir asker (otokrom)|Un poilu à Reims (autochrome)|A Soldier in Reims (Autochrome)|Reims|
+walker-klimt|Friedrich Walker|1910|Ressam Gustav Klimt (otokrom)|Le peintre Gustav Klimt (autochrome)|The Painter Gustav Klimt (Autochrome)|Attersee|
+@f-nv|photo|europe
+blossfeldt-ptelea|Karl Blossfeldt|1928|Ptelea trifoliata meyveleri|Fruits de Ptelea trifoliata|Hop Tree Fruit (Ptelea trifoliata)||
+moholy-dolls|László Moholy-Nagy|1926|Balkondaki Bebekler|Poupées sur le balcon|Dolls on the Balcony|Ascona|
+moholy-cat|László Moholy-Nagy|1926|Yukarıdan görülen kedi|Chat vu d'en haut|Cat, Seen from Above||
+moholy-photogram|László Moholy-Nagy|1925|Fotogram: halka ve noktalar|Photogramme : anneau et points|Photogram: Ring and Dots|Bauhaus, Dessau|
+moholy-photogram2|László Moholy-Nagy|1926|Fotogram: karanlıkta ışık|Photogramme : lumière dans le noir|Photogram: Light in the Dark|Bauhaus, Dessau|
+stone-files|Sasha Stone|1929|Cami Stone'un portresi|Portrait de Cami Stone|Portrait of Cami Stone|Berlin|
+@f-calo|photo|europe
+legray-chenonceau|Gustave Le Gray|1851|Chenonceau Şatosu|Le Château de Chenonceau|Château de Chenonceau|Chenonceaux|
+@f-ott|photo|anatolia
+sevruguin-beggar|Antoin Sevruguin|1890|Tahran'da bir dilenci|Un mendiant à Téhéran|A Beggar in Tehran|Tahran;Téhéran;Tehran||middleeast
+sevruguin-mosque|Antoin Sevruguin|1890|Yapım hâlindeki Sepehsalar Camii|La Mosquée Sepahsalar en construction|Sepahsalar Mosque under Construction|Tahran;Téhéran;Tehran||middleeast
+sevruguin-street|Antoin Sevruguin|1885|Çerağ Gaz Caddesi|La Rue Tcheragh Gaz|Cheragh Gaz Street|Tahran;Téhéran;Tehran||middleeast
+abdullah-selamlik|Abdullah Frères|1890|Hamidiye Camii'nde cuma selamlığı|Le selamlik du vendredi à la mosquée Hamidiye|Friday Procession at the Hamidiye Mosque|İstanbul|
+robertson-fountain|James Robertson|1854|Yeni Cami avlusundaki şadırvan|Fontaine dans la cour de Yeni Cami|Fountain in the Court of Yeni Cami|İstanbul|
+@f-fsa|photo|namerica
+evans-sprott|Walker Evans|1936|Sprott postanesi ve dükkânı|Bureau de poste et magasin de Sprott|Post Office and Store, Sprott|Alabama|
+vachon-woodbine|John Vachon|1940|Woodbine'da reklam afişleri|Affiches publicitaires à Woodbine|Advertising, Woodbine|Iowa|
+@f-west|photo|namerica
+barnard-atlanta|George N. Barnard|1864|Atlanta'da köle pazarı binası|Bâtiment du marché aux esclaves, Atlanta|Slave Market Building, Atlanta|Atlanta|
+butcher-sod|Solomon D. Butcher|1886|Chrisman Kardeşler, çim evin önünde|Les Sœurs Chrisman devant leur maison de terre|The Chrisman Sisters and their Sod House|Nebraska|
