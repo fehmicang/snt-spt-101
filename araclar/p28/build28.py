@@ -198,7 +198,7 @@ for x,gg in f2g.items():
     for q in EW[x]['q']: q2g.setdefault(q,set()).update(gg)
 tot=0; allq=[]
 for fn in sorted(os.listdir(REPO+'/data')):
-    if not fn.startswith('sorular'): continue
+    if not fn.startswith('sorular') or fn=='sorular-oyun.js': continue
     s=orig('data/'+fn); qs=json.loads(s[s.index('concat(')+7:s.rindex(')')]); ch=0
     for q in qs:
         gg=set(q2g.get(q['id'],())); rf=q.get('refs') or []

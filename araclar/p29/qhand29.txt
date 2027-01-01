@@ -1,0 +1,280 @@
+#clues 2 vgearly
+c: Belleğim bugünkü tek bir fotoğraftan çok daha küçüktü. || Ma mémoire était bien plus petite qu'une seule photo d'aujourd'hui. || My memory was far smaller than a single photo today.
+c: Beni çoğu zaman tek bir kişi programladı, çizdi ve seslendirdi. || Une seule personne m'a souvent programmé, dessiné et sonorisé. || One person often programmed, drew and scored me.
+c: Jetonla çalışır, salonlarda sıra bekletirdim. || Je marchais avec des pièces et l'on faisait la queue devant moi. || I ran on coins and people queued for me.
+c: Bazı ekranlarım nokta değil, parlak çizgi çizerdi. || Certains de mes écrans traçaient des lignes brillantes, pas des points. || Some of my screens drew glowing lines instead of dots.
+c: Pong'la barlara girdim, Tetris'le dünyayı dolaştım. || Je suis entré dans les bars avec Pong et j'ai fait le tour du monde avec Tetris. || I entered bars with Pong and went round the world with Tetris.
+#clues 2 vghand
+c: Motorlar gerçeğe yaklaştıkça ben kâğıda döndüm. || Plus les moteurs devenaient réalistes, plus je revenais au papier. || As engines grew more realistic, I went back to paper.
+c: Her hareketim birçok ayrı resimdir. || Chacun de mes mouvements est fait de nombreux dessins. || Each of my movements is many separate pictures.
+c: Mürekkebi, suluboyayı ve karalamayı severim. || J'aime l'encre, l'aquarelle et la hachure. || I love ink, watercolour and scribbling.
+c: 1930'ların çizgi filmi de Japon fırçası da bana kaynak oldu. || Le dessin animé des années 1930 et le pinceau japonais m'ont nourri. || Cartoons of the 1930s and the Japanese brush both fed me.
+c: Cuphead, Gris ve Machinarium bendendir. || Cuphead, Gris et Machinarium en font partie. || Cuphead, Gris and Machinarium belong to me.
+#clues 2 vgcraft
+c: Önce masada durdum, sonra ekrana geçtim. || J'ai d'abord existé sur une table, puis à l'écran. || I stood on a table first and on a screen later.
+c: Işığım bazen gerçek, minik ampullerden gelir. || Ma lumière vient parfois de vraies petites ampoules. || My light sometimes comes from real little bulbs.
+c: Parmak izi ve dikiş benim için kusur değildir. || L'empreinte et la couture ne sont pas des défauts pour moi. || Fingerprints and stitches are not flaws for me.
+c: Yöntemim stop-motion sinemasının akrabasıdır. || Ma méthode est cousine du cinéma image par image. || My method is a cousin of stop-motion film.
+c: Lumino City ve Harold Halibut maketlerimdendir. || Lumino City et Harold Halibut comptent parmi mes maquettes. || Lumino City and Harold Halibut are among my models.
+#clues 2 vgpaint
+c: Müzedeki işler benim malzememdir. || Les œuvres du musée sont ma matière. || Works in museums are my material.
+c: Telifi bitmiş görüntüleri kesip oynatırım. || Je découpe et j'anime des images du domaine public. || I cut up and animate images out of copyright.
+c: Antik vazo figürlerini de keşişlerin sayfalarını da canlandırdım. || J'ai animé des figures de vases antiques et des pages de moines. || I have brought ancient vase figures and monks' pages to life.
+c: Mondrian'ın ızgarası bende bulmacadır. || La grille de Mondrian devient chez moi une énigme. || In me, Mondrian's grid is a puzzle.
+c: Pentiment'te her kişinin kendi el yazısı vardır. || Dans Pentiment, chacun a sa propre écriture. || In Pentiment everyone has their own handwriting.
+#clues 2 vgimposs
+c: Gördüğüne güvenme: gözün de oyunun parçasıdır. || Ne te fie pas à ce que tu vois : ton œil fait partie du jeu. || Do not trust what you see: your eye is part of the game.
+c: M. C. Escher'i çok severim. || J'aime beaucoup M. C. Escher. || I am very fond of M. C. Escher.
+c: Uzaktaki ile yakındakini aynı yere koyabilirim. || Je peux réunir le lointain et le proche. || I can put near and far in the same place.
+c: Düşersen belki yukarıdan geri gelirsin. || Si tu tombes, tu reviendras peut-être par le haut. || If you fall, you may come back from above.
+c: Monument Valley, Fez ve Portal'da kuralım değişir. || Dans Monument Valley, Fez et Portal, ma règle change. || In Monument Valley, Fez and Portal my rule changes.
+#clues 2 vgarch
+c: Duvarlarım sana yolu gösterir, tavanım seni küçültür. || Mes murs t'indiquent le chemin, mon plafond te rend petit. || My walls show you the way and my ceiling makes you small.
+c: Ne yerçekimine ne bütçeye bağlıyım. || Je ne dépends ni de la pesanteur ni d'un budget. || I depend on neither gravity nor a budget.
+c: Brütalizmi ve Viktorya gotiğini severim. || J'aime le brutalisme et le gothique victorien. || I like brutalism and Victorian Gothic.
+c: Bazen belediye başkanı ya da inşaatçı olursun. || Parfois, tu deviens maire ou bâtisseur. || Sometimes you become a mayor or a builder.
+c: Ico'nun kalesi, Minecraft'ın blokları benimdir. || La forteresse d'Ico et les blocs de Minecraft m'appartiennent. || Ico's castle and Minecraft's blocks are mine.
+#clues 2 vgwalk
+c: Bende kaybetmek neredeyse imkânsızdır. || Chez moi, il est presque impossible de perdre. || It is almost impossible to lose in me.
+c: Adım önce alay için kondu. || On m'a d'abord nommé par moquerie. || My name was first given in mockery.
+c: Ufuk çizgisini ve rüzgârı önemserim. || L'horizon et le vent comptent pour moi. || I care about the horizon and the wind.
+c: Hikâyeyi eşyalar ve odalar anlatır. || Les objets et les pièces racontent l'histoire. || Objects and rooms tell the story.
+c: Dear Esther yolumu açtı, Firewatch beni sevdirdi. || Dear Esther m'a ouvert la voie, Firewatch m'a fait aimer. || Dear Esther opened my way and Firewatch made me loved.
+#clues 2 vglit
+c: Bazılarım perdelere bölünür. || Certains d'entre nous sont divisés en actes. || Some of me are divided into acts.
+c: Okurum yalnız sayfa çevirmez, karar verir. || Mon lecteur ne tourne pas seulement les pages : il décide. || My reader does not only turn pages but decides.
+c: Kahramanlarım arasında dedektif, sigorta müfettişi ve kurye şoförü var. || Parmi mes héros : un détective, un inspecteur d'assurances et un livreur. || My heroes include a detective, an insurance inspector and a delivery driver.
+c: Jules Verne'i ve Hamlet'i yeniden yazdım. || J'ai réécrit Jules Verne et Hamlet. || I have rewritten Jules Verne and Hamlet.
+c: Disco Elysium'da bir milyondan çok sözcüğüm var. || J'ai plus d'un million de mots dans Disco Elysium. || I have more than a million words in Disco Elysium.
+#clues 3 vgart
+c: Kısayım: beş dakika bana yetebilir. || Je suis bref : cinq minutes peuvent me suffire. || I am short: five minutes may be enough.
+c: Anlatmak istediğimi hikâyeyle değil, kuralla söylerim. || Je m'exprime par la règle plus que par l'histoire. || I say what I mean with rules rather than story.
+c: Kazanmaktan pek söz etmem. || Je parle peu de victoire. || I rarely speak of winning.
+c: 2007 benim için özel bir yıldır. || 2007 est une année à part pour moi. || 2007 is a special year for me.
+c: Passage'da bir ömür tek yönde yürünür. || Dans Passage, une vie se parcourt dans un seul sens. || In Passage a whole life is walked in one direction.
+#clues 2 vgmono
+c: Ekranım milyonlarca tonu gösterebilir, ben istemem. || Mon écran peut montrer des millions de teintes ; je n'en veux pas. || My screen can show millions of shades; I do not want them.
+c: Siluet ve sis en sevdiğim araçlardır. || La silhouette et la brume sont mes outils préférés. || Silhouette and mist are my favourite tools.
+c: Kara filmden ve gravürden beslenirim. || Je me nourris du film noir et de la gravure. || I feed on film noir and engraving.
+c: Tek bir kırmızı, bende çığlık gibidir. || Un seul rouge résonne chez moi comme un cri. || In me a single red is like a shout.
+c: Limbo'da karanlıkta yalnız iki göz parlar. || Dans Limbo, seuls deux yeux brillent dans le noir. || In Limbo only two eyes shine in the dark.
+#clues 2 vgsound
+c: Beni kulaklıkla oyna. || Joue-moi avec un casque. || Play me with headphones.
+c: Kandinsky'nin düşüncesine yakınım. || Je suis proche d'une idée de Kandinsky. || I am close to an idea of Kandinsky's.
+c: Engeli çizen çoğu zaman bir vuruştur. || C'est souvent un battement qui dessine l'obstacle. || It is often a beat that draws the obstacle.
+c: Toshio Iwai beni sergi salonundan ekrana taşıdı. || Toshio Iwai m'a fait passer de la galerie à l'écran. || Toshio Iwai brought me from the gallery to the screen.
+c: Rez'de kol bile ritimle titrer. || Dans Rez, même la manette vibre en rythme. || In Rez even the controller shakes to the beat.
+#clues 2 vgpol
+c: Seni rahat bırakmam, çünkü kararı sana verdiririm. || Je ne te laisse pas tranquille : c'est toi qui décides. || I do not leave you in peace, because I make you decide.
+c: Mühür, kuyruk ve telefon ekranı aletlerimdir. || Tampon, file d'attente et écran de téléphone sont mes outils. || Stamps, queues and phone screens are my tools.
+c: Savaşı askerden çok sivilin gözünden anlatırım. || Je raconte la guerre du côté des civils plus que des soldats. || I tell of war through civilians more than soldiers.
+c: Bir hamburger zincirini de hicvettim. || Je me suis aussi moqué d'une chaîne de hamburgers. || I have also mocked a hamburger chain.
+c: Papers, Please'de sınır kapısında çalışırsın. || Dans Papers, Please, tu travailles à la frontière. || In Papers, Please you work at a border post.
+#clues 2 vgself
+c: Günlük gibiyim, ama seni de içeri alırım. || Je suis comme un journal intime, mais je te fais entrer. || I am like a diary, but I let you in.
+c: Çoğu zaman tek bir kişinin hayatından doğarım. || Je nais souvent de la vie d'une seule personne. || I am often born from one person's life.
+c: Yas, kaygı ve göç üzerine konuşurum. || Je parle de deuil, d'anxiété et d'exil. || I speak of grief, anxiety and migration.
+c: Bazen bir canavar, aslında bir aile sırrıdır. || Parfois un monstre est en fait un secret de famille. || Sometimes a monster is really a family secret.
+c: Florence'ta aşk bir yapbozdur, Celeste'te dağ bir iç sestir. || Dans Florence l'amour est un puzzle ; dans Celeste la montagne est une voix intérieure. || In Florence love is a jigsaw; in Celeste the mountain is an inner voice.
+#clues 3 vgjap
+c: PlayStation ucuzlayınca yayıncılar bana şans verdi. || Quand la PlayStation a réduit les coûts, les éditeurs m'ont donné ma chance. || When the PlayStation cut costs, publishers gave me a chance.
+c: Yaratıcılarım arasında reklam yazarı ve heykel öğrencisi var. || Parmi mes auteurs : un publicitaire et un ancien étudiant en sculpture. || My makers include a copywriter and a former sculpture student.
+c: Bazen yalnız düşte gezersin. || Parfois on ne fait que se promener en rêve. || Sometimes you only walk around in a dream.
+c: İnsan yüzlü bir balıkla konuşturdum. || J'ai fait parler les gens avec un poisson à visage humain. || I made people talk to a fish with a human face.
+c: Katamari'de top, odadan başlayıp kente yapışır. || Dans Katamari, une boule colle d'abord une chambre, puis une ville. || In Katamari a ball picks up a room first and then a city.
+#clues 3 vgchina
+c: Köklerimde kılıç ustalarının romanları vardır. || À ma racine, il y a les romans de sabre. || At my root are novels of swordsmen.
+c: Bir oyunum sınavı ve aile beklentisini anlatır. || L'un de mes jeux parle d'examens et d'attentes familiales. || One of my games is about exams and family expectations.
+c: Bir oyunumda başkasının telefonunu gözetlersin. || L'un de mes jeux te fait fouiller le téléphone d'un autre. || In one of my games you search someone else's phone.
+c: Korku türünü tarih dersine çevirdim. || J'ai fait de l'horreur une leçon d'histoire. || I turned horror into a history lesson.
+c: Detention, Beyaz Terör yıllarında bir okulda geçer. || Detention se passe dans une école sous la Terreur blanche. || Detention is set in a school during the White Terror.
+#clues 3 vgsea
+c: Merkezlerimden biri Endonezya'dır. || L'un de mes centres est l'Indonésie. || One of my centres is Indonesia.
+c: Okul üniforması, seyyar yemek ve muson bende sık görülür. || Uniformes de lycée, cuisine de rue et mousson me sont familiers. || School uniforms, street food and monsoon rain are common in me.
+c: Yerel hayaletlere saygı göstermeyi öğretirim. || J'apprends à respecter les fantômes locaux. || I teach respect for local ghosts.
+c: Bir kafede periye ve kurt adama içecek hazırlatırım. || Dans un café, je te fais servir un elfe et un loup-garou. || In a café I have you serve an elf and a werewolf.
+c: Raji'de saraylar ve Pahari minyatürleri vardır. || Dans Raji, il y a des palais et des miniatures pahari. || In Raji there are palaces and Pahari miniatures.
+#clues 3 vgmid
+c: Az sayıdayım ve bütçem küçüktür. || Nous sommes peu nombreux, et nos budgets sont modestes. || There are few of me and my budgets are small.
+c: Yapımcılarımın bir bölümü ülkesinden uzakta çalışır. || Une partie de mes auteurs travaille loin de son pays. || Some of my makers work far from their own country.
+c: Yıldız desenini oynanır hâle getirdim. || J'ai rendu jouable le motif étoilé. || I made the star pattern playable.
+c: Lalelerle İstanbul'u savundurdum. || J'ai fait défendre Istanbul par des tulipes. || I had tulips defend Istanbul.
+c: 1979'da Tahran sokaklarında fotoğraf çektirdim. || J'ai fait photographier les rues de Téhéran en 1979. || I had you photograph the streets of Tehran in 1979.
+#clues 3 vgafr
+c: Stüdyolarımın çoğu Johannesburg ve Cape Town'dadır. || La plupart de mes studios sont à Johannesburg et au Cap. || Most of my studios are in Johannesburg and Cape Town.
+c: Bir oyunum elektrik kesintileri arasında yapıldı. || L'un de mes jeux est né entre deux coupures de courant. || One of my games was made between power cuts.
+c: Geleceği yerel dilde ve yerel kumaşla kurarım. || Je bâtis le futur avec une langue et des tissus d'ici. || I build the future in local language and cloth.
+c: Bantu anlatılarından bir yas hikâyesi çıkardım. || J'ai tiré des récits bantous une histoire de deuil. || I drew a story of grief from Bantu tales.
+c: Relooted'da müzedeki eserleri evine götürürsün. || Dans Relooted, tu ramènes chez elles les œuvres des musées. || In Relooted you take museum objects back home.
+#clues 3 vglat
+c: Uzun süre korsan kopyalarla büyüdüm. || J'ai longtemps grandi avec les copies pirates. || For a long time I grew up with pirate copies.
+c: Bir oyunum bir nehrin suyunu anlatır. || L'un de mes jeux parle de l'eau d'une rivière. || One of my games is about the water of a river.
+c: Bir oyunum şiirin sözcüklerini değiştirterek oynanır. || L'un de mes jeux se joue en changeant les mots d'un poème. || One of my games is played by changing the words of a poem.
+c: 17. yüzyılda özgür insanların kurduğu Palmares'i hatırlatırım. || Je rappelle Palmares, fondé par des gens libres au XVIIe siècle. || I recall Palmares, founded by free people in the seventeenth century.
+c: Despelote'de Quito'da top peşinde koşulur. || Dans Despelote, on court après un ballon à Quito. || In Despelote you chase a ball through Quito.
+#clues 3 vgind
+c: Bir bölge değil, bir yöntemim. || Je suis une méthode, pas une région. || I am a method, not a region.
+c: Yaşlılar ve dilciler yapım ekibimdedir. || Des anciens et des linguistes font partie de mon équipe. || Elders and language workers are on my team.
+c: Hep geçmişte yaşamam; kara filmim ve grafitim de var. || Je ne vis pas qu'au passé : j'ai aussi mon film noir et mes graffitis. || I do not live only in the past; I have film noir and graffiti too.
+c: Arktik'ten Pasifik'e kadar görülürüm. || On me voit de l'Arctique au Pacifique. || I am seen from the Arctic to the Pacific.
+c: Never Alone'da hikâyeyi bir Iñupiat yaşlısı anlatır. || Dans Never Alone, un ancien iñupiat raconte l'histoire. || In Never Alone an Iñupiat elder tells the story.
+#mcq 2 vgearly
+q: Asteroids'in çizgileri neden basamaksız ve parlak görünür? || Pourquoi les lignes d'Asteroids sont-elles nettes et brillantes ? || Why do the lines in Asteroids look smooth and bright?
+o: Işın çizgiyi kalem gibi doğrudan çizer ; Çizgiler elle boyanıp taranmıştır ; Ekran çok küçük piksellerden oluşur ; Görüntü lazer diskten oynatılır || Le faisceau trace la ligne comme un crayon ; Les lignes sont peintes puis numérisées ; L'écran a de tout petits pixels ; L'image vient d'un disque laser || The beam draws the line directly, like a pencil ; The lines were painted by hand and scanned ; The screen has very tiny pixels ; The picture plays from a laser disc
+e: Vektör ekranda görüntü noktalardan kurulmaz; elektron ışını iki nokta arasında doğrudan çizgi çeker. || Sur un écran vectoriel, l'image n'est pas faite de points : le faisceau d'électrons trace une ligne entre deux positions. || On a vector screen the picture is not built from dots: the electron beam draws a line straight between two positions.
+#mcq 3 vgearly
+q: Space Invaders'ın dört notalık sesi oyunu nasıl değiştirir? || Que fait le motif de quatre notes de Space Invaders ? || What does the four-note sound in Space Invaders do?
+o: Düşmanlarla hızlanıp gerilimi artırır ; Yalnız oyunun bittiğini haber verir ; Oyuncunun puanını sesle okur ; Her düşmana ayrı bir ezgi verir || Il accélère avec les ennemis et crée la tension ; Il annonce seulement la fin de la partie ; Il lit le score à voix haute ; Il donne un air à chaque ennemi || It speeds up with the enemies and builds tension ; It only announces that the game is over ; It reads the player's score aloud ; It gives each enemy its own tune
+e: Sıra azaldıkça düşmanlar ve bas sesi birlikte hızlanır; oyuncu tehlikeyi görmeden önce duyar. || Moins il reste d'ennemis, plus eux et la basse accélèrent : on entend le danger avant de le voir. || As the rows thin out, the enemies and the bass speed up together, so the player hears danger before seeing it.
+#mcq 2 vghand
+q: Cuphead'in çizgisi neden hafifçe titrer? || Pourquoi le trait de Cuphead tremble-t-il légèrement ? || Why does the line in Cuphead tremble slightly?
+o: Her kare ayrı ayrı çizildiği için ; Ekran bozukluğunu taklit ettiği için ; Karakterler üç boyutlu model olduğu için ; Çizgiyi bilgisayar rastgele ürettiği için || Parce que chaque image est dessinée à part ; Parce que l'écran imite une panne ; Parce que les figures sont des modèles 3D ; Parce que l'ordinateur tire le trait au hasard || Because every frame is drawn separately ; Because the screen imitates a fault ; Because the characters are 3D models ; Because the computer draws the line at random
+e: 1930'ların çizgi filmlerinde olduğu gibi iki çizim hiçbir zaman tam aynı değildir; bu küçük fark figürü canlı gösterir. || Comme dans les dessins animés des années 1930, deux dessins ne sont jamais identiques ; cet écart donne vie à la figure. || As in cartoons of the 1930s, two drawings are never quite the same, and that small difference brings the figure to life.
+#mcq 3 vghand
+q: Gris'te renklerin teker teker geri gelmesi neyi anlatır? || Que raconte le retour progressif des couleurs dans Gris ? || What does the gradual return of colour in Gris tell?
+o: Yasın evrelerini ; Mevsimlerin sırasını ; Resim tarihinin dönemlerini ; Bir kentin kuruluşunu || Les étapes du deuil ; L'ordre des saisons ; Les périodes de la peinture ; La fondation d'une ville || The stages of grief ; The order of the seasons ; The periods of painting ; The founding of a city
+e: Genç kadın kaybının içinden geçtikçe dünyaya yeni bir renk eklenir. || À mesure que la jeune femme traverse sa perte, une teinte nouvelle revient. || As the young woman moves through her loss, a new colour is added to the world.
+#mcq 2 vgcraft
+q: Lumino City'de gördüğün gölgeler nereden gelir? || D'où viennent les ombres de Lumino City ? || Where do the shadows in Lumino City come from?
+o: Maketin içindeki gerçek ampullerden ; Bilgisayarın hesapladığı ışıktan ; Bir ressamın sonradan boyamasından ; Eski bir filmin görüntülerinden || De vraies ampoules placées dans la maquette ; D'une lumière calculée par ordinateur ; D'un peintre qui les a ajoutées ; Des images d'un vieux film || From real bulbs inside the model ; From light calculated by a computer ; From a painter who added them later ; From the images of an old film
+e: Kent, kâğıt ve kartondan gerçekten yapıldı, ışıklandırıldı ve filme alındı. || La ville a vraiment été construite en papier et carton, éclairée puis filmée. || The city was really built from paper and card, lit and then filmed.
+#mcq 3 vgcraft
+q: Kirby and the Rainbow Curse neden kil gibi görünür? || Pourquoi Kirby and the Rainbow Curse a-t-il l'air en pâte à modeler ? || Why does Kirby and the Rainbow Curse look like clay?
+o: Hareket bilerek kesik kesik verilir ; Her figür gerçek plastilinden çekilmiştir ; Görüntü gazete noktalarıyla basılmıştır ; Figürleri kukla oyuncular oynatmıştır || Le mouvement est rendu saccadé exprès ; Chaque figure est filmée en vraie pâte ; L'image est imprimée en points de journal ; Des marionnettistes animent les figures || Its movement is made jerky on purpose ; Every figure was filmed in real clay ; The image is printed in newspaper dots ; Puppeteers move the figures
+e: Görüntü üç boyutlu modeldir; saniyedeki kare sayısı azaltılarak stop-motion duygusu taklit edilir. || L'image est en 3D ; on réduit le nombre d'images par seconde pour imiter l'animation image par image. || The picture is a 3D model; fewer frames per second imitate the feel of stop-motion.
+#mcq 2 vgpaint
+q: Pentiment'te bir köylü ile bir matbaacıyı nasıl ayırt edersin? || Comment distingue-t-on un paysan d'un imprimeur dans Pentiment ? || How do you tell a peasant from a printer in Pentiment?
+o: Konuşmaları farklı yazı biçimiyle yazılır ; Her biri başka bir dilde seslendirilir ; Yalnız giysilerinin rengi değişir ; Adları ekranda sürekli yanıp söner || Leurs paroles ont une écriture différente ; Chacun est doublé dans une autre langue ; Seule la couleur du vêtement change ; Leur nom clignote sans cesse || Their speech is written in different scripts ; Each is voiced in another language ; Only the colour of their clothes changes ; Their names keep flashing on screen
+e: Oyunda seslendirme yoktur; gotik harf, el yazısı ve basılı harf konuşanın eğitimini ve mesleğini gösterir. || Il n'y a pas de voix : gothique, cursive ou caractères d'imprimerie disent l'instruction et le métier. || There is no voice acting; Gothic letters, handwriting or type show the speaker's education and trade.
+#mcq 3 vgpaint
+q: Apotheon'un ekranı hangi sanat nesnesine benzer? || À quel objet d'art ressemble l'écran d'Apotheon ? || Which art object does the screen of Apotheon resemble?
+o: Siyah figürlü Yunan vazosuna ; Bizans mozaiğine ; Roma mermer kabartmasına ; Mısır papirüsüne || À un vase grec à figures noires ; À une mosaïque byzantine ; À un relief romain en marbre ; À un papyrus égyptien || A black-figure Greek vase ; A Byzantine mosaic ; A Roman marble relief ; An Egyptian papyrus
+e: Turuncu kil zemin üstünde siyah siluetler ve kazıma çizgiler, MÖ 6. yüzyıl çömlekçiliğinden gelir. || Silhouettes noires et traits incisés sur fond d'argile orange viennent de la céramique du VIe siècle av. J.-C. || Black silhouettes and incised lines on orange clay come from the pottery of the sixth century BC.
+#mcq 2 vgimposs
+q: Monument Valley'de kopuk iki yol nasıl birleşir? || Comment deux chemins séparés se rejoignent-ils dans Monument Valley ? || How do two separate paths join in Monument Valley?
+o: Yapıyı döndürüp uçlarını ekranda değdirerek ; Aralarına taş bloklar yığarak ; Zamanı geriye sararak ; Yolun adını doğru yazarak || En tournant la structure pour que leurs bouts se touchent à l'écran ; En empilant des blocs de pierre ; En remontant le temps ; En écrivant le nom du chemin || By turning the structure until their ends touch on screen ; By piling stone blocks between them ; By winding back time ; By typing the name of the path
+e: Bakış açısı paralel çizgilerle kurulduğu için derinlik belli olmaz; gözün birleştirdiğini oyun da birleştirir. || La vue garde les lignes parallèles et cache la profondeur : ce que l'œil relie, le jeu le relie aussi. || The view keeps lines parallel and hides depth, so what the eye joins, the game joins too.
+#mcq 3 vgimposs
+q: Superliminal hangi eski görsel hileye dayanır? || Sur quelle vieille ruse visuelle repose Superliminal ? || Which old visual trick is Superliminal based on?
+o: Zorlanmış perspektif ; Çift pozlama ; Noktacılık ; Altın varak || La perspective forcée ; La double exposition ; Le pointillisme ; La feuille d'or || Forced perspective ; Double exposure ; Pointillism ; Gold leaf
+e: Yakındaki küçük nesne ile uzaktaki büyük nesne göze aynı görünür; film dekorcuları bunu hep kullanır. || Un petit objet proche et un grand objet lointain semblent pareils ; les décorateurs de cinéma s'en servent souvent. || A small thing nearby and a large thing far away look the same to the eye, and film designers use this all the time.
+#mcq 2 vgarch
+q: Control'deki gökdelen hangi mimari dile dayanır? || Sur quel langage architectural s'appuie la tour de Control ? || Which architectural language does the tower in Control use?
+o: Brütalizm ; Art Nouveau ; Rokoko ; Romanesk || Le brutalisme ; L'Art nouveau ; Le rococo ; L'art roman || Brutalism ; Art Nouveau ; Rococo ; Romanesque
+e: Çıplak beton, ağır kütle ve katı simetri, savaş sonrasının kamu yapılarını hatırlatır. || Béton nu, masse lourde et symétrie stricte rappellent les bâtiments publics d'après-guerre. || Bare concrete, heavy mass and strict symmetry recall the public buildings of the post-war years.
+#mcq 2 vgarch
+q: Mirror's Edge'de kırmızı ne işe yarar? || À quoi sert le rouge dans Mirror's Edge ? || What is red for in Mirror's Edge?
+o: Gidilecek yolu gösterir ; Düşmanın yerini gizler ; Saatin kaç olduğunu söyler ; Yapının yaşını belirtir || Il montre le chemin à suivre ; Il cache la place des ennemis ; Il indique l'heure ; Il donne l'âge du bâtiment || It shows the way to go ; It hides where the enemies are ; It tells the time ; It shows the age of the building
+e: Beyaz kentte tek parlak boru ya da kapı, koşucunun gözünü hemen çeker: renk bir yön tabelasıdır. || Dans la ville blanche, un tuyau ou une porte vive attire aussitôt l'œil : la couleur est un panneau. || In the white city a single bright pipe or door catches the runner's eye at once: colour works as a signpost.
+#mcq 2 vgwalk
+q: Firewatch'ta uzaktaki tepelerin soluklaşmasına resimde ne denir? || Comment nomme-t-on en peinture l'estompement des collines lointaines, comme dans Firewatch ? || What do painters call the paling of distant hills, as in Firewatch?
+o: Hava perspektifi ; Trompe-l'œil ; Ters perspektif ; Altın oran || Perspective aérienne ; Trompe-l'œil ; Perspective inversée ; Nombre d'or || Aerial perspective ; Trompe l'oeil ; Reverse perspective ; Golden ratio
+e: Hava uzaktaki renkleri soldurur ve ayrıntıyı siler; ressamlar derinliği böyle gösterir. || L'air pâlit les couleurs lointaines et efface les détails ; les peintres rendent ainsi la profondeur. || Air pales distant colours and wipes out detail, and painters use this to show depth.
+#mcq 3 vgwalk
+q: No Man's Sky'ın gezegenlerini kim çizdi? || Qui a dessiné les planètes de No Man's Sky ? || Who drew the planets of No Man's Sky?
+o: Sanatçıların yazdığı kurallar üretir ; Her birini ayrı bir ressam çizdi ; Oyuncular teker teker yükledi ; NASA fotoğraflarından kopyalandı || Des règles écrites par l'équipe les produisent ; Un peintre différent pour chacune ; Les joueurs les ont ajoutées une à une ; Elles sont copiées de photos de la NASA || Rules written by the team produce them ; A different painter for each one ; Players uploaded them one by one ; They were copied from NASA photographs
+e: Buna prosedürel üretim denir: tasarımcı biçimi değil, biçimi doğuran kuralı hazırlar. || C'est la génération procédurale : le créateur prépare la règle qui fait naître la forme. || This is procedural generation: the designer prepares the rule that gives birth to the form.
+#mcq 3 vglit
+q: Her Story'de hikâyenin sırasını ne belirler? || Qu'est-ce qui fixe l'ordre du récit dans Her Story ? || What sets the order of the story in Her Story?
+o: Oyuncunun aradığı sözcükler ; Videoların çekim tarihi ; Anlatıcının okuduğu bölümler ; Zarla seçilen sahneler || Les mots que cherche le joueur ; La date de tournage des vidéos ; Les chapitres lus par un narrateur ; Des scènes tirées aux dés || The words the player searches for ; The date the videos were filmed ; The chapters read by a narrator ; Scenes picked by dice
+e: Her arama birkaç parça açar; sonucu başta görmek de mümkündür. || Chaque recherche ouvre quelques extraits ; on peut voir la fin dès le début. || Each search opens a few clips, and you may see the ending first.
+#mcq 3 vglit
+q: Kentucky Route Zero'nun orman sahnesi hangi ressamı hatırlatır? || Quel peintre rappelle la scène de forêt de Kentucky Route Zero ? || Which painter does the forest scene in Kentucky Route Zero recall?
+o: René Magritte ; Claude Monet ; Piet Mondrian ; Jackson Pollock
+e: Figür ağaçların hem önünden hem arkasından geçer; Magritte'in 1965 tarihli Boş İmza tablosundaki binici de böyledir. || La figure passe devant et derrière les troncs, comme la cavalière du Blanc-Seing de Magritte (1965). || The figure passes both in front of and behind the trunks, like the rider in Magritte's The Blank Signature of 1965.
+#mcq 2 vgart
+q: Passage'da bir eşle yürümenin bedeli nedir? || Quel est le prix d'une marche à deux dans Passage ? || What does walking with a partner cost you in Passage?
+o: Dar yollara girememek ; Daha hızlı yaşlanmak ; Puan kazanamamak ; Oyunu baştan başlatmak || Ne plus pouvoir prendre les passages étroits ; Vieillir plus vite ; Ne plus marquer de points ; Recommencer la partie || Not fitting through narrow paths ; Growing old faster ; Earning no points ; Starting the game again
+e: Birlikte puan artar ama bazı yerler kapanır. Oyun bunu açıklamaz, bedenin yaptığı yoldan hissettirir. || À deux, on marque plus mais certains lieux se ferment. Le jeu ne l'explique pas : il le fait sentir. || Together you score more, but some places close to you. The game does not explain this but lets you feel it.
+#mcq 3 vgart
+q: Feng Mengbo'nun Uzun Yürüyüş oyunu sergide neye benzetilir? || À quoi compare-t-on la Longue Marche de Feng Mengbo en exposition ? || What is Feng Mengbo's Long March compared to when exhibited?
+o: Açılan bir Çin el rulosuna ; Döner bir heykel kaidesine ; Bir Japon paravanına ; Katlanan bir deniz haritasına || À un rouleau chinois qu'on déroule ; À un socle de sculpture tournant ; À un paravent japonais ; À une carte marine pliante || An unrolling Chinese handscroll ; A turning sculpture stand ; A Japanese folding screen ; A folding sea chart
+e: Görüntü uzun duvar boyunca yana kayar ve izleyici yanında yürür; el rulosu da yandan yana açılarak okunur. || L'image défile le long du mur et l'on marche à côté ; le rouleau se lit lui aussi latéralement. || The picture scrolls along the wall and the viewer walks beside it, as a handscroll is read from side to side.
+#mcq 2 vgmono
+q: Return of the Obra Dinn'de gölge nasıl yapılır? || Comment les ombres sont-elles faites dans Return of the Obra Dinn ? || How are shadows made in Return of the Obra Dinn?
+o: Siyah ve beyaz noktalar sıklaşıp seyrekleşir ; Yüzlerce gri ton kullanılır ; Kırmızı ve mavi üst üste biner ; Yüzeye gerçek duman çekilir || Des points noirs et blancs se resserrent ou s'espacent ; On utilise des centaines de gris ; Le rouge et le bleu se superposent ; On filme de la vraie fumée || Black and white dots move closer or further apart ; Hundreds of greys are used ; Red and blue are laid over each other ; Real smoke was filmed
+e: Göz uzaktan noktaları karıştırır ve gri görür; gazete fotoğrafı da böyle basılırdı. || De loin, l'œil mélange les points et voit du gris, comme pour la photo de presse. || From a distance the eye mixes the dots and sees grey; newspaper photographs were printed the same way.
+#mcq 3 vgmono
+q: Closure'da karanlıkta ne olur? || Que se passe-t-il dans le noir dans Closure ? || What happens in the dark in Closure?
+o: Zemin yok olur ; Zaman durur ; Renkler geri gelir ; Ses tersine çalar || Le sol disparaît ; Le temps s'arrête ; Les couleurs reviennent ; Le son passe à l'envers || The floor disappears ; Time stops ; Colours return ; Sound plays backwards
+e: Yalnız ışığın değdiği şey vardır; lambayı taşımak dünyayı kurmak demektir. || N'existe que ce que la lumière touche : porter la lampe, c'est bâtir le monde. || Only what light touches exists, so carrying the lamp means building the world.
+#mcq 3 vgsound
+q: Rez hangi ressamın düşüncesine adandı? || À quel peintre Rez est-il dédié ? || Which painter is Rez dedicated to?
+o: Wassily Kandinsky ; Edward Hopper ; Diego Rivera ; Gustav Klimt
+e: Kandinsky rengin duyulabileceğini düşünüyordu; Rez'de her atış hem ses hem renktir. || Kandinsky pensait qu'on peut entendre la couleur ; dans Rez, chaque tir est à la fois son et couleur. || Kandinsky believed colour could be heard; in Rez every shot is both sound and colour.
+#mcq 2 vgsound
+q: Vib-Ribbon'a kendi CD'ni takarsan ne olur? || Que se passe-t-il si l'on met son propre CD dans Vib-Ribbon ? || What happens if you put your own CD into Vib-Ribbon?
+o: Müziğe göre yeni bir parkur çizilir ; Tavşan şarkının sözlerini söyler ; Ekran renkli bir klip oynatır ; Oyun şarkıyı yeniden kaydeder || Un nouveau parcours se dessine selon la musique ; Le lapin chante les paroles ; L'écran passe un clip en couleur ; Le jeu réenregistre la chanson || A new course is drawn to fit the music ; The rabbit sings the words ; The screen plays a colour video ; The game records the song again
+e: Oyun sesin tepe noktalarını okuyup engele çevirir; bu yüzden hızlı müzik daha zordur. || Le jeu lit les pics du son et en fait des obstacles ; une musique rapide est donc plus difficile. || The game reads the peaks of the sound and turns them into obstacles, so fast music is harder.
+#mcq 2 vgpol
+q: Papers, Please oyuncuyu neyle köşeye sıkıştırır? || Par quoi Papers, Please met-il le joueur au pied du mur ? || How does Papers, Please put the player in a corner?
+o: Ailenin geçimi ile acıma arasında seçimle ; Çok hızlı araba yarışlarıyla ; Ezberlenmesi gereken uzun şiirlerle ; Karanlıkta saklanan canavarlarla || Par un choix entre nourrir sa famille et la pitié ; Par des courses de voitures très rapides ; Par de longs poèmes à apprendre ; Par des monstres cachés dans le noir || With a choice between feeding a family and pity ; With very fast car races ; With long poems to learn by heart ; With monsters hiding in the dark
+e: Kurala uymazsan ücretin kesilir; uyarsan bir insan geri çevrilir. || Si l'on désobéit, le salaire baisse ; si l'on obéit, quelqu'un est refoulé. || Break the rule and your pay is cut; follow it and a person is turned away.
+#mcq 3 vgpol
+q: This War of Mine savaşı kimin gözünden anlatır? || De quel point de vue This War of Mine raconte-t-il la guerre ? || Whose eyes does This War of Mine show war through?
+o: Kuşatılmış kentteki sivillerin ; Cephedeki bir generalin ; Savaş pilotlarının ; Silah satıcılarının || Celui des civils d'une ville assiégée ; Celui d'un général au front ; Celui de pilotes de chasse ; Celui de marchands d'armes || Civilians in a besieged city ; A general at the front ; Fighter pilots ; Arms dealers
+e: Gündüz evi onarır, gece yiyecek ararsın. Varşovalı ekip Saraybosna kuşatmasının tanıklıklarından yararlandı. || Le jour on répare la maison, la nuit on cherche à manger. L'équipe de Varsovie s'est inspirée du siège de Sarajevo. || By day you repair the house and at night you look for food. The Warsaw team drew on accounts of the siege of Sarajevo.
+#mcq 2 vgself
+q: Florence'ta çift yakınlaştıkça konuşma yapbozuna ne olur? || Que devient le puzzle de la conversation quand le couple se rapproche dans Florence ? || What happens to the conversation puzzle as the couple grow closer in Florence?
+o: Parça sayısı azalır ; Parçalar görünmez olur ; Resim siyah beyaza döner ; Süre giderek kısalır || Le nombre de pièces diminue ; Les pièces deviennent invisibles ; L'image passe en noir et blanc ; Le temps se réduit || There are fewer pieces ; The pieces become invisible ; The picture turns black and white ; The time gets shorter
+e: Konuşmak kolaylaşır. Kavgada ise parçaların köşeleri sivrileşir: duygu, parmakla anlaşılır. || Parler devient facile. Lors d'une dispute, les bords deviennent pointus : l'émotion se comprend du doigt. || Talking gets easier. In a quarrel the edges turn sharp, so you understand the feeling through your finger.
+#mcq 3 vgself
+q: Hellblade'de Senua'nın duyduğu sesler nasıl kaydedildi? || Comment les voix qu'entend Senua dans Hellblade ont-elles été enregistrées ? || How were the voices Senua hears in Hellblade recorded?
+o: Çift kulaklı, kafa çevresinde dolaşan kayıtla ; Eski bir telefon hattından ; Yalnız bilgisayarın ürettiği sesle ; Boş bir kilisede tek mikrofonla || En son binaural, tournant autour de la tête ; Par une vieille ligne téléphonique ; Avec une voix de synthèse seulement ; Avec un seul micro dans une église || With binaural sound that moves around the head ; Over an old telephone line ; With a computer voice only ; With one microphone in an empty church
+e: Kulaklıkla ses gerçekten arkandan ya da yanından gelir. Ekip, psikoz yaşamış insanlarla ve uzmanlarla çalıştı. || Au casque, la voix vient vraiment de derrière ou de côté. L'équipe a travaillé avec des personnes ayant vécu une psychose et des spécialistes. || In headphones the voice really comes from behind or beside you. The team worked with people who had lived with psychosis and with specialists.
+#mcq 3 vgjap
+q: LSD: Dream Emulator'ın düşleri nereden gelir? || D'où viennent les rêves de LSD: Dream Emulator ? || Where do the dreams in LSD: Dream Emulator come from?
+o: Bir çalışanın yıllarca tuttuğu rüya günlüğünden ; Freud'un yayımladığı hasta öykülerinden ; Oyuncuların gönderdiği mektuplardan ; Eski Japon masallarından || Du journal de rêves tenu par une employée ; Des cas publiés par Freud ; De lettres envoyées par les joueurs ; De vieux contes japonais || From a dream diary an employee kept for years ; From cases published by Freud ; From letters sent by players ; From old Japanese tales
+e: Günlük kitap olarak da basıldı. Duvara her değişinde başka bir düşe geçersin. || Le journal a aussi été publié en livre. Chaque contact avec un mur mène à un autre rêve. || The diary was also published as a book. Each time you touch a wall you move to another dream.
+#mcq 3 vgjap
+q: Katamari Damacy'nin yaratıcısı oyundan önce ne okumuştu? || Qu'avait étudié le créateur de Katamari Damacy ? || What had the creator of Katamari Damacy studied?
+o: Heykel ; Hukuk ; Mimari restorasyon ; Opera || La sculpture ; Le droit ; La restauration de monuments ; L'opéra || Sculpture ; Law ; Building restoration ; Opera
+e: Keita Takahashi'nin oyununda büyüyen top, gündelik eşyadan yapılmış bir heykele benzer. || Dans le jeu de Keita Takahashi, la boule qui grossit ressemble à une sculpture d'objets quotidiens. || In Keita Takahashi's game the growing ball is like a sculpture made of everyday things.
+#mcq 3 vgchina
+q: Detention hangi tarih dönemini anlatır? || Quelle période historique raconte Detention ? || Which period of history does Detention tell of?
+o: Tayvan'da Beyaz Terör ; Kore Savaşı ; Çin'de Afyon Savaşları ; Meiji Restorasyonu || La Terreur blanche à Taïwan ; La guerre de Corée ; Les guerres de l'opium en Chine ; La restauration de Meiji || The White Terror in Taiwan ; The Korean War ; The Opium Wars in China ; The Meiji Restoration
+e: Okulda yasak kitap okuyan bir grup ihbar edilir. Oyun halk inançlarını bu korkunun dili yapar. || Un cercle de lecture interdit est dénoncé dans une école. Le jeu fait des croyances populaires la langue de cette peur. || A secret reading group in a school is informed on. The game makes folk belief the language of that fear.
+#mcq 4 vgchina
+q: "Wuxia" ne demektir? || Que signifie « wuxia » ? || What does "wuxia" mean?
+o: Gezgin dövüş ustalarının anlatıldığı tür ; Çay seremonisi üzerine yazılan şiir ; Saray bahçesi düzenleme sanatı ; Gölge kuklası ustası || Un genre sur des héros errants et martiaux ; Une poésie sur la cérémonie du thé ; L'art des jardins impériaux ; Un maître du théâtre d'ombres || A genre about wandering martial heroes ; Poetry about the tea ceremony ; The art of palace gardens ; A master of shadow puppets
+e: Sword and Fairy 1995'te bu roman geleneğini rol oyununa taşıdı. || En 1995, Sword and Fairy a porté cette tradition romanesque dans le jeu de rôle. || In 1995 Sword and Fairy took this tradition of novels into the role-playing game.
+#mcq 3 vgsea
+q: Raji'nin renkleri hangi resim geleneğinden gelir? || De quelle tradition picturale viennent les couleurs de Raji ? || Which painting tradition do the colours of Raji come from?
+o: Pahari minyatürü ; Flaman yağlıboyası ; Çin mürekkep manzarası ; Bizans ikonası || La miniature pahari ; La peinture à l'huile flamande ; Le paysage chinois à l'encre ; L'icône byzantine || Pahari miniature ; Flemish oil painting ; Chinese ink landscape ; Byzantine icon
+e: Himalaya eteklerindeki saraylarda 17. ve 19. yüzyıllar arasında gelişen bu resimler parlak ve düz renk alanlarıyla tanınır. || Développée dans les cours au pied de l'Himalaya entre le XVIIe et le XIXe siècle, elle se reconnaît à ses aplats vifs. || Developed at courts in the Himalayan foothills between the 17th and 19th centuries, it is known for bright, flat areas of colour.
+#mcq 4 vgsea
+q: Pamali'nin adı ne anlama gelir? || Que veut dire le titre Pamali ? || What does the title Pamali mean?
+o: Tabu ; Yağmur ; Şölen ; Kukla || Tabou ; Pluie ; Festin ; Marionnette || Taboo ; Rain ; Feast ; Puppet
+e: Sundaca bir sözcüktür. Oyunda yasağı çiğnemek, yerel inançtaki ruhları uyandırır. || C'est un mot soundanais. Dans le jeu, briser un interdit réveille les esprits des croyances locales. || It is a Sundanese word. In the game breaking a taboo wakes the spirits of local belief.
+#mcq 3 vgmid
+q: Engare'de desen nasıl oluşur? || Comment naît le motif dans Engare ? || How is the pattern made in Engare?
+o: Hareket eden bir noktanın izinden ; Renkli taşların rastgele dizilmesinden ; Taranmış halı fotoğraflarından ; Harflerin yan yana yazılmasından || De la trace d'un point en mouvement ; De pierres colorées posées au hasard ; De photos de tapis numérisées ; De lettres écrites côte à côte || From the trail of a moving point ; From coloured stones laid at random ; From scanned photos of carpets ; From letters written side by side
+e: Nokta dönen bir parçaya bağlanır; kural tekrarlandıkça yıldız ve rozet belirir. || Le point est fixé à une pièce qui tourne ; la règle répétée fait apparaître étoile et rosace. || The point is fixed to a turning part, and as the rule repeats a star or rosette appears.
+#mcq 3 vgmid
+q: 1979 Revolution'da oyuncunun temel eylemi nedir? || Que fait surtout le joueur dans 1979 Revolution ? || What does the player mainly do in 1979 Revolution?
+o: Olayları fotoğraflamak ; Sarayı yeniden inşa etmek ; Petrol kuyusu işletmek ; Deve kervanı yönetmek || Photographier les événements ; Reconstruire le palais ; Exploiter un puits de pétrole ; Mener une caravane || Photograph events ; Rebuild the palace ; Run an oil well ; Lead a camel caravan
+e: Çekilen kare gerçek belgesel fotoğrafla karşılaştırılır; böylece tarih, bir çerçeveleme sorusu olur. || L'image prise est comparée à la vraie photo documentaire : l'histoire devient une question de cadrage. || The shot is set beside the real documentary photograph, so history becomes a question of framing.
+#mcq 3 vgafr
+q: Relooted hangi müze tartışmasını oyuna çevirir? || Quel débat de musée Relooted transforme-t-il en jeu ? || Which museum debate does Relooted turn into a game?
+o: Afrika eserlerinin iadesi ; Giriş ücretlerinin kaldırılması ; Tabloların temizlenmesi ; Sahte heykellerin yakılması || La restitution des œuvres africaines ; La gratuité de l'entrée ; Le nettoyage des tableaux ; La destruction de fausses sculptures || The return of African objects ; Free entry to museums ; The cleaning of paintings ; The burning of fake sculptures
+e: Oyundaki yetmiş eser gerçektir ve bugün Batı'daki koleksiyonlarda bulunur ya da bulunuyordu. || Les soixante-dix œuvres du jeu existent et sont, ou étaient, dans des collections occidentales. || The seventy objects in the game are real and are, or were, in Western collections.
+#mcq 4 vgafr
+q: Aurion'u yapan stüdyo parasını nasıl buldu? || Comment le studio d'Aurion a-t-il trouvé ses fonds ? || How did the studio behind Aurion find its money?
+o: Küçük yatırımcılardan topladı ; Hollywood'dan büyük bir ön ödeme aldı ; Ulusal piyangoyu kazandı ; Bir müzeye heykel sattı || Auprès de petits investisseurs ; Par une grosse avance d'Hollywood ; En gagnant à la loterie nationale ; En vendant une sculpture à un musée || From many small investors ; From a large Hollywood advance ; By winning the national lottery ; By selling a sculpture to a museum
+e: Kiro'o Games 2013'te Yaundé'de kuruldu; bankadan kredi bulmak zor olunca çok sayıda küçük yatırımcıya başvurdu. || Fondé en 2013 à Yaoundé, Kiro'o Games a fait appel à de nombreux petits investisseurs, le crédit bancaire étant difficile. || Founded in Yaoundé in 2013, Kiro'o Games turned to many small investors because bank loans were hard to get.
+#mcq 3 vglat
+q: Dandara adını kimden alır? || De qui Dandara tire-t-il son nom ? || Who is Dandara named after?
+o: Palmares'te köleliğe direnen bir kadından ; Rio'lu bir samba bestecisinden ; Amazon'daki bir nehirden ; Brasília'nın bir mimarından || D'une femme qui résista à l'esclavage à Palmares ; D'une compositrice de samba de Rio ; D'un fleuve d'Amazonie ; D'un architecte de Brasília || A woman who resisted slavery in Palmares ; A samba composer from Rio ; A river in the Amazon ; An architect of Brasília
+e: Palmares, 17. yüzyılda kölelikten kaçanların Brezilya'da kurduğu özgür yerleşimdi. || Palmares était, au XVIIe siècle, une communauté libre fondée au Brésil par des personnes ayant fui l'esclavage. || Palmares was a free settlement founded in seventeenth-century Brazil by people who had escaped slavery.
+#mcq 2 vglat
+q: Storyteller'da hikâyeyi ne değiştirir? || Qu'est-ce qui change l'histoire dans Storyteller ? || What changes the story in Storyteller?
+o: Karelerin ve figürlerin sırası ; Oyuncunun yazdığı uzun metin ; Ekrana dokunma hızı ; Günün saati || L'ordre des cases et des figures ; Un long texte écrit par le joueur ; La vitesse du doigt ; L'heure de la journée || The order of panels and figures ; A long text the player writes ; The speed of your touch ; The time of day
+e: Aynı düğün karesi, mezarlıktan önce ya da sonra gelince bambaşka bir öykü olur. || La même case de mariage raconte autre chose selon qu'elle précède ou suit le cimetière. || The same wedding panel tells a different story before or after the graveyard.
+#mcq 3 vgind
+q: Never Alone'u yapan şirketi kim kurdu? || Qui a fondé la société qui a créé Never Alone ? || Who founded the company that made Never Alone?
+o: Alaska'daki bir kabile konseyi ; Büyük bir Hollywood stüdyosu ; Danimarka ulusal müzesi ; Japon bir konsol üreticisi || Un conseil tribal d'Alaska ; Un grand studio d'Hollywood ; Le musée national du Danemark ; Un fabricant japonais de consoles || A tribal council in Alaska ; A big Hollywood studio ; The national museum of Denmark ; A Japanese console maker
+e: Cook Inlet Tribal Council, hem gelir hem de dil ve kültür aktarımı için kendi oyun şirketini kurdu. || Le Cook Inlet Tribal Council a créé sa propre société, pour ses revenus et pour transmettre langue et culture. || The Cook Inlet Tribal Council set up its own company, both for income and to pass on language and culture.
+#mcq 4 vgind
+q: Umurangi Generation'da oyuncu ne yapar? || Que fait le joueur dans Umurangi Generation ? || What does the player do in Umurangi Generation?
+o: Krizdeki bir kenti fotoğraflar ; Kutupta kızak yarışı yapar ; Eski bir gemiyi onarır ; Bir tapınak inşa eder || Il photographie une ville en crise ; Il fait des courses de traîneaux ; Il répare un vieux navire ; Il bâtit un temple || Photographs a city in crisis ; Races sledges at the pole ; Repairs an old ship ; Builds a temple
+e: "Umurangi" Māori dilinde kırmızı gökyüzü demektir. Kent, felaketi anlatan duvar yazılarıyla doludur. || « Umurangi » signifie ciel rouge en maori. La ville est couverte de graffitis qui racontent la catastrophe. || "Umurangi" means red sky in Māori. The city is covered in graffiti that tells of disaster.

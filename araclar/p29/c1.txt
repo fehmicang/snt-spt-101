@@ -1,0 +1,240 @@
+@vk-early|vgearly|1971–1991|tetris|world|pong,space-invaders,pac-man,tetris,asteroids
+i.tr: Video oyunu, sanatın en genç dallarından biridir. 1971'de Computer Space ile makinelere, 1972'de Pong ile barlara girdi. İlk tasarımcılar çoğu zaman tek başına çalıştı: aynı kişi programladı, çizdi ve sesini yaptı.
+i.fr: Le jeu vidéo est l'un des plus jeunes arts. Il arrive en bornes avec Computer Space en 1971, puis dans les bars avec Pong en 1972. Les premiers auteurs travaillent souvent seuls : la même personne programme, dessine et fait le son.
+i.en: The video game is one of the youngest arts. It reached coin machines with Computer Space in 1971 and bars with Pong in 1972. The first designers often worked alone: the same person programmed, drew and made the sound.
+d.tr: Bellek o kadar azdı ki her nokta bir karardı. Japonya'da Taito ve Namco, ABD'de Atari salonları doldurdu; Moskova'da Pajitnov tek başına Tetris'i yazdı. Bugün bu oyunların bir bölümü New York'taki MoMA'nın tasarım koleksiyonundadır.
+d.fr: La mémoire est si réduite que chaque point est une décision. Taito et Namco au Japon, Atari aux États-Unis remplissent les salles ; à Moscou, Pajitnov écrit seul Tetris. Plusieurs de ces jeux sont aujourd'hui dans la collection de design du MoMA.
+d.en: Memory was so small that every dot was a decision. Taito and Namco in Japan and Atari in the USA filled the arcades; in Moscow Pajitnov wrote Tetris alone. Several of these games are now in the design collection of MoMA in New York.
+h1.tr: İki tür ekran: nokta ve çizgi
+h1.fr: Deux écrans : le point et la ligne
+h1.en: Two kinds of screen: dot and line
+t1.tr: Çoğu oyun görüntüyü piksellerden kurar. Asteroids ve Tempest ise vektör ekran kullanır: ışın, kalem gibi doğrudan çizgi çeker. Bu yüzden çizgiler karanlıkta parlar ve basamak basamak görünmez.
+t1.fr: La plupart des jeux composent l'image avec des pixels. Asteroids et Tempest utilisent un écran vectoriel : le faisceau trace la ligne comme un crayon. Elle brille dans le noir, sans marches d'escalier.
+t1.en: Most games build the picture from pixels. Asteroids and Tempest use a vector screen: the beam draws a line directly, like a pencil. That is why the lines glow in the dark without jagged steps.
+w1: asteroids
+h2.tr: Kısıt, üslup doğurur
+h2.fr: La contrainte fait le style
+h2.en: Limits make a style
+t2.tr: Pac-Man'in ağzı, birkaç kareyle tanınan bir simgedir. Yars' Revenge'in parlayan kuşağı, yer kalmadığı için ekrana basılan kendi kodudur. Az şeyle çok şey anlatmak, grafik tasarımın da eski sorusudur.
+t2.fr: La bouche de Pac-Man est un signe reconnaissable en quelques carrés. La bande brillante de Yars' Revenge est son propre code, affiché faute de place. Dire beaucoup avec peu : c'est aussi la vieille question du graphisme.
+t2.en: Pac-Man's mouth is a sign you recognise from a few squares. The glowing band in Yars' Revenge is its own code, put on screen because there was no room. Saying much with little is also an old question of graphic design.
+w2: pac-man
+s.tr: İlk oyunlar basit oldukları için değil, çok az araçla açık bir biçim kurdukları için önemlidir. Bir ritim, bir simge ve bir kural yetti.
+s.fr: Les premiers jeux comptent non parce qu'ils sont simples, mais parce qu'ils bâtissent une forme claire avec très peu. Un rythme, un signe et une règle ont suffi.
+s.en: The first games matter not because they are simple but because they built a clear form with very little. A rhythm, a sign and a rule were enough.
+@vk-hand|vghand|2006–2020|cuphead|world|cuphead,okami,gris,machinarium,hollow-knight
+i.tr: Oyun motorları gerçeğe benzeyen görüntüyü kolaylaştırdıkça bazı ekipler tersine yürüdü: kâğıda, mürekkebe ve suluboyaya döndü. Bu kümedeki oyunlarda her şeyi bir el çizdi.
+i.fr: Plus les moteurs de jeu rendaient facile l'image réaliste, plus certaines équipes ont fait le chemin inverse : papier, encre, aquarelle. Dans ces jeux, tout a été dessiné par une main.
+i.en: As game engines made realistic images easy, some teams walked the other way, back to paper, ink and watercolour. In the games of this cluster everything was drawn by a hand.
+d.tr: Yöntem pahalıdır: hareketin her karesi ayrı çizilir. Cuphead'in yapımı yıllar sürdü, Gorogoa'yı bir kişi çizdi. Kaynaklar da çeşitlidir: 1930'ların Amerikan çizgi filmi, Japon fırça resmi, Çek animasyonu, çağdaş moda illüstrasyonu.
+d.fr: La méthode coûte cher : chaque image du mouvement est dessinée à part. Cuphead a pris des années, Gorogoa est l'œuvre d'une seule personne. Les sources varient : dessin animé américain des années 1930, peinture au pinceau japonaise, animation tchèque, illustration de mode.
+d.en: The method is costly: every frame of movement is drawn separately. Cuphead took years, and Gorogoa was drawn by one person. The sources vary too: American cartoons of the 1930s, Japanese brush painting, Czech animation, contemporary fashion illustration.
+h1.tr: Kare kare çizmek
+h1.fr: Dessiner image par image
+h1.en: Drawing frame by frame
+t1.tr: Cuphead'de figürler önce kurşun kalemle çizildi, sonra mürekkeplendi, renk bilgisayarda verildi. Çizginin hafif titremesi hata değildir: her kare yeniden çizildiği için canlı görünür.
+t1.fr: Dans Cuphead, les figures sont d'abord crayonnées, puis encrées, et colorées à l'ordinateur. Le léger tremblement du trait n'est pas un défaut : chaque image étant redessinée, il paraît vivant.
+t1.en: In Cuphead the figures were first pencilled, then inked, and coloured on the computer. The slight tremble of the line is no mistake: because each frame is redrawn it looks alive.
+w1: cuphead
+h2.tr: Fırça bir eylem olunca
+h2.fr: Quand le pinceau devient un geste de jeu
+h2.en: When the brush becomes an action
+t2.tr: Ōkami'de oyun durur, ekran kâğıda döner ve oyuncu bir daire çizer: güneş doğar. Gris'te ise renk bir ödüldür; her duygu evresi dünyaya yeni bir boya ekler. Teknik, hikâyenin konusu olur.
+t2.fr: Dans Ōkami, le jeu s'arrête, l'écran devient papier et le joueur trace un cercle : le soleil se lève. Dans Gris, la couleur est une récompense ; chaque étape ajoute une teinte. La technique devient le sujet.
+t2.en: In Ōkami the game pauses, the screen turns to paper and the player draws a circle: the sun rises. In Gris colour is a reward; each stage of feeling adds a new paint to the world. Technique becomes the subject.
+w2: okami
+s.tr: Elle çizmek nostalji değildir. Çizginin kalınlığı, titremesi ve boşluğu, oyunun ne hissettireceğini belirleyen bir seçimdir.
+s.fr: Dessiner à la main n'est pas de la nostalgie. L'épaisseur du trait, son tremblement et ses vides décident de ce que le jeu fera ressentir.
+s.en: Drawing by hand is not nostalgia. The thickness of a line, its tremble and its gaps decide what the game will make you feel.
+@vk-craft|vgcraft|1996–2024|lumino-city|world|the-neverhood,lumino-city,samorost,harold-halibut,hylics
+i.tr: Bazı oyunların dünyası önce masada kuruldu: kil yoğruldu, karton kesildi, minik lambalar takıldı. Sonra bu maketler fotoğraflandı, filme alındı ya da tarandı.
+i.fr: L'univers de certains jeux a d'abord existé sur une table : argile modelée, carton découpé, minuscules lampes. Ces maquettes ont ensuite été photographiées, filmées ou numérisées.
+i.en: The world of some games was first built on a table: clay was modelled, card was cut, tiny lamps were fitted. Then the models were photographed, filmed or scanned.
+d.tr: Yöntem, stop-motion sinemasından gelir. 1990'larda The Neverhood plastilini kare kare çekti; Amanita'nın Samorost'u ağaç kabuğu fotoğraflarıyla gezegen kurdu. Bugün fotogrametri, elle yapılmış bir kuklayı üç boyutlu modele çevirebiliyor.
+d.fr: La méthode vient du cinéma image par image. Dans les années 1990, The Neverhood filme la pâte à modeler ; Samorost bâtit des planètes avec des photos d'écorce. La photogrammétrie transforme aujourd'hui une marionnette faite main en modèle 3D.
+d.en: The method comes from stop-motion film. In the 1990s The Neverhood shot clay frame by frame; Samorost built planets from photographs of bark. Today photogrammetry can turn a handmade puppet into a 3D model.
+h1.tr: Gerçek ışık, gerçek gölge
+h1.fr: Vraie lumière, vraie ombre
+h1.en: Real light, real shadow
+t1.tr: Lumino City'de gördüğün ışık hesaplanmadı: maketin içindeki küçük ampullerden geldi. Kâğıdın lifleri, kesik kenarı ve hafif eğriliği de oradadır. Göz, bir şeyin elde yapıldığını hemen anlar.
+t1.fr: La lumière de Lumino City n'est pas calculée : elle vient de petites ampoules dans la maquette. On voit les fibres du papier, le bord coupé, la légère courbure. L'œil reconnaît tout de suite le fait main.
+t1.en: The light you see in Lumino City was not calculated: it came from small bulbs inside the model. The fibres of the paper, the cut edge and the slight bend are there too. The eye knows at once when something is handmade.
+w1: lumino-city
+h2.tr: Parmak izi bir imzadır
+h2.fr: L'empreinte comme signature
+h2.en: The fingerprint as signature
+t2.tr: Kil figürde parmak izi kalır, kostümde dikiş görünür. Harold Halibut'un ekibi bunları silmedi, çünkü kusur maddeyi hatırlatır. Kirby ise kili taklit ederken hareketi bilerek kesik kesik yapar.
+t2.fr: L'argile garde l'empreinte, le costume laisse voir la couture. L'équipe de Harold Halibut ne les efface pas : le défaut rappelle la matière. Kirby, qui imite la pâte, rend exprès le mouvement saccadé.
+t2.en: Clay keeps a fingerprint and a costume shows its stitches. The Harold Halibut team did not remove them, because the flaw recalls the material. Kirby, which imitates clay, makes its movement jerky on purpose.
+w2: harold-halibut
+s.tr: Bu oyunlar dijital görüntünün ağırlıksızlığına karşı maddeyi geri getirir: kil, kâğıt, yosun ve kumaş ekranda da dokunulur gibidir.
+s.fr: Ces jeux ramènent la matière face à l'apesanteur de l'image numérique : argile, papier, mousse et tissu semblent encore palpables à l'écran.
+s.en: These games bring matter back against the weightlessness of the digital image: clay, paper, moss and cloth still seem touchable on the screen.
+@vk-paint|vgpaint|2011–2024|the-masters-pupil|world|pentiment,procession-to-calvary,please-touch-the-artwork,the-masters-pupil,rock-of-ages
+i.tr: Resim tarihi bu oyunlarda süs değil, oyunun malzemesidir. El yazması, vazo, Mondrian ızgarası ya da Monet tablosu; her biri ekrana kendi kurallarıyla girer.
+i.fr: Dans ces jeux, l'histoire de la peinture n'est pas un décor mais une matière. Manuscrit, vase, grille de Mondrian ou tableau de Monet : chacun entre à l'écran avec ses propres règles.
+i.en: In these games the history of painting is not decoration but material. Manuscript, vase, Mondrian grid or Monet canvas, each enters the screen with its own rules.
+d.tr: Üç yol görülür. Kimi oyun eski tabloları kesip kolaj yapar, kimi bir üslubu yeniden çizer, kimi de sanatçının kuralını bulmacaya çevirir. Telifi bitmiş resimler, tek kişilik yapımcılara büyük bir arşiv açar.
+d.fr: On voit trois voies. Certains découpent d'anciens tableaux, d'autres redessinent un style, d'autres changent la règle d'un peintre en énigme. Les œuvres du domaine public offrent une immense archive aux créateurs solitaires.
+d.en: There are three ways. Some games cut up old paintings into collage, some redraw a style, and some turn an artist's rule into a puzzle. Paintings out of copyright open a huge archive to solo makers.
+h1.tr: Tabloyu kesmek
+h1.fr: Découper le tableau
+h1.en: Cutting up the painting
+t1.tr: Joe Richardson figürleri Rönesans ve Barok tablolarından alır, kollarını oynatır ve onları başka tabloların önüne koyar. Rembrandt'ın savaş tanrıçası böylece bir komedi kahramanı olur. Kolaj, müzedeki ağırbaşlılığı bozar.
+t1.fr: Joe Richardson prend ses figures dans des tableaux de la Renaissance et du baroque, anime leurs bras et les place devant d'autres toiles. La déesse guerrière de Rembrandt devient ainsi une héroïne comique. Le collage trouble le sérieux du musée.
+t1.en: Joe Richardson takes figures from Renaissance and Baroque paintings, moves their arms and sets them in front of other paintings. Rembrandt's goddess of war becomes a comic heroine. Collage breaks the solemnity of the museum.
+w1: procession-to-calvary
+h2.tr: Yazı da bir resimdir
+h2.fr: L'écriture est aussi une image
+h2.en: Writing is an image too
+t2.tr: Pentiment'te ses yoktur ama herkesin el yazısı vardır. Keşiş gotik harflerle, köylü titrek yazıyla, matbaacı basılı harfle konuşur; kızınca mürekkep sıçrar. Oyunun adı, ressamın boyayla örttüğü ama sonradan görünen ilk çizgi demektir.
+t2.fr: Pentiment n'a pas de voix, mais chacun a son écriture. Le moine parle en gothique, le paysan d'une main tremblante, l'imprimeur en caractères ; la colère fait gicler l'encre. Le titre désigne un premier trait recouvert par le peintre et qui réapparaît.
+t2.en: Pentiment has no voices, but everyone has handwriting. The monk speaks in Gothic letters, the peasant in a shaky hand, the printer in type; anger makes the ink splash. The title means a first line a painter covered over that shows through again.
+w2: pentiment
+s.tr: Bir tabloyu oynamak, ona daha uzun bakmak demektir. Bu oyunlar üslubun yalnız görünüş değil, bir dizi karar olduğunu gösterir.
+s.fr: Jouer un tableau, c'est le regarder plus longtemps. Ces jeux montrent qu'un style n'est pas une apparence, mais une suite de décisions.
+s.en: To play a painting is to look at it for longer. These games show that a style is not just an appearance but a series of decisions.
+@vk-imposs|vgimposs|2007–2023|monument-valley|world|monument-valley,portal,fez,manifold-garden,superliminal
+i.tr: M. C. Escher kâğıt üstünde çıkılamayan merdivenler çizdi. Oyun, o merdivene gerçekten basmanı sağlar. Bu kümede mekân yalan söyler ve bulmaca, yalanın kuralını bulmaktır.
+i.fr: M. C. Escher dessinait des escaliers impossibles. Le jeu permet d'y poser vraiment le pied. Ici l'espace ment, et l'énigme consiste à trouver la règle du mensonge.
+i.en: M. C. Escher drew staircases that cannot exist. A game lets you actually step on them. In this cluster space lies, and the puzzle is to find the rule of the lie.
+d.tr: Ressamlar perspektifi 15. yüzyılda kurala bağladı; bu oyunlar kuralı bozarak onu görünür kılar. Kimi bakış açısını değiştirir, kimi mekânı deler, kimi de ölçeği kandırır.
+d.fr: Les peintres ont codifié la perspective au XVe siècle ; ces jeux la rendent visible en la cassant. L'un change de point de vue, l'autre perce l'espace, un autre trompe l'échelle.
+d.en: Painters set down the rules of perspective in the fifteenth century; these games make it visible by breaking it. One changes the viewpoint, another pierces space, another cheats with scale.
+h1.tr: Göz birleştirir, ayak yürür
+h1.fr: L'œil relie, le pied suit
+h1.en: The eye joins, the foot follows
+t1.tr: Monument Valley derinliği göstermez: uzaktaki ve yakındaki iki köşe ekranda değiyorsa gerçekten birleşir. Mimarlıkta buna aksonometrik çizim denir; paralel çizgiler uzaklaştıkça küçülmez, bu yüzden göz aldanır.
+t1.fr: Monument Valley cache la profondeur : si deux angles, l'un loin, l'autre près, se touchent à l'écran, ils se rejoignent pour de bon. C'est le dessin axonométrique : les parallèles ne rapetissent pas au loin, et l'œil s'y trompe.
+t1.en: Monument Valley hides depth: if two corners, one far and one near, touch on the screen, they really join. Architects call this axonometric drawing; parallel lines do not shrink with distance, so the eye is fooled.
+w1: monument-valley
+h2.tr: Ölçek kime göre?
+h2.fr: L'échelle, par rapport à qui ?
+h2.en: Scale, compared with whom?
+t2.tr: Superliminal'de bir satranç taşını havaya kaldırıp uzaktaki duvara bırakırsan dev olur. Beyin, yakındaki küçük ile uzaktaki büyüğü ayıramaz. Film dekorcuları ve Barok ressamlar aynı hileyi yüzyıllardır kullanır.
+t2.fr: Dans Superliminal, on soulève une pièce d'échecs, on la lâche vers un mur lointain et elle devient géante. Le cerveau confond le petit proche et le grand lointain. Décorateurs et peintres baroques usent de cette ruse depuis des siècles.
+t2.en: In Superliminal you lift a chess piece, let go towards a far wall and it becomes huge. The brain cannot tell small and near from big and far. Set designers and Baroque painters have used the same trick for centuries.
+w2: superliminal
+s.tr: İmkânsız mekân, bakmanın ne kadar tahmine dayandığını gösterir. Gördüğümüz dünya, gözün kurduğu bir anlaşmadır.
+s.fr: L'espace impossible montre combien voir repose sur des suppositions. Le monde visible est un accord passé par l'œil.
+s.en: Impossible space shows how much seeing depends on guesswork. The world we see is an agreement made by the eye.
+@vk-arch|vgarch|1993–2021|control|world|ico,shadow-of-the-colossus,simcity-2000,control,minecraft
+i.tr: Oyunda mimari, yalnız arka plan değildir; nereye gideceğini, ne hissedeceğini ve kimin güçlü olduğunu o söyler. Gerçek mimarlığın tersine ne yerçekimi ne bütçe vardır, ama insan ölçüsü yine gerekir.
+i.fr: Dans un jeu, l'architecture n'est pas un simple fond : elle dit où aller, quoi ressentir et qui détient le pouvoir. Ni pesanteur ni budget, contrairement au bâtiment réel, mais l'échelle humaine reste nécessaire.
+i.en: In a game architecture is not just background: it tells you where to go, what to feel and who holds power. Unlike real building there is no gravity and no budget, but human scale is still needed.
+d.tr: Kaynaklar açıktır: Ico'da boş taş kaleler, Bloodborne'da Viktorya gotiği, Control'de savaş sonrası brütalizmi. SimCity ve Minecraft ise başka bir yol açtı: mimarı oyuncu yaptı.
+d.fr: Les sources sont claires : forteresses vides dans Ico, gothique victorien dans Bloodborne, brutalisme d'après-guerre dans Control. SimCity et Minecraft ouvrent une autre voie : le joueur devient l'architecte.
+d.en: The sources are clear: empty stone castles in Ico, Victorian Gothic in Bloodborne, post-war brutalism in Control. SimCity and Minecraft opened another way: they made the player the architect.
+h1.tr: Bina bir karakterdir
+h1.fr: Le bâtiment est un personnage
+h1.en: The building is a character
+t1.tr: Control'deki gökdelen dışarıdan penceresiz, içeriden sonsuzdur. Çıplak beton, simetri ve alçak tavanlar insana dosyadaki bir numara olduğunu hissettirir. Brütalizmin devlet yapılarıyla anılması burada hikâyeye dönüşür.
+t1.fr: La tour de Control est sans fenêtres au-dehors, infinie au-dedans. Béton nu, symétrie et plafonds bas font sentir qu'on n'est qu'un numéro de dossier. Le lien du brutalisme avec l'État devient ici récit.
+t1.en: The tower in Control has no windows outside and no end inside. Bare concrete, symmetry and low ceilings make you feel like a number in a file. Brutalism's link with government buildings becomes the story here.
+w1: control
+h2.tr: Kenti kim çizer?
+h2.fr: Qui dessine la ville ?
+h2.en: Who draws the city?
+t2.tr: SimCity'de tasarımcı kenti değil, kentin nasıl davranacağını yazar: yol trafiği, trafik kirliliği doğurur. Townscaper'da ise tek tıkla kemer ve merdiven çıkar. İkisinde de üslup, kurallardan doğar.
+t2.fr: Dans SimCity, l'auteur n'écrit pas la ville mais son comportement : la route crée le trafic, le trafic la pollution. Dans Townscaper, un clic fait naître arche et escalier. Dans les deux cas, le style naît des règles.
+t2.en: In SimCity the designer does not write the city but how it behaves: roads make traffic and traffic makes pollution. In Townscaper one click brings an arch or a stair. In both, style grows out of rules.
+w2: simcity-2000
+s.tr: Oyunda bir yapıyı plandan değil, içinden geçerek öğreniriz. Mimarlığın en temel sorusu da budur: bir mekân bize ne yaptırır?
+s.fr: Dans un jeu, on apprend un bâtiment en le traversant, pas sur plan. C'est la question première de l'architecture : que nous fait faire un lieu ?
+s.en: In a game we learn a building by walking through it, not from a plan. That is architecture's first question: what does a place make us do?
+@vk-walk|vgwalk|2009–2021|firewatch|world|firewatch,flower,dear-esther,edith-finch,proteus
+i.tr: Bu oyunlarda düşman yoktur, kaybetmek de. Yürür, bakar ve dinlersin. Önce alay için takılan "yürüme simülatörü" adı zamanla bir türün adına dönüştü.
+i.fr: Dans ces jeux, pas d'ennemi ni de défaite. On marche, on regarde, on écoute. Le surnom moqueur de « simulateur de marche » a fini par nommer un genre.
+i.en: In these games there are no enemies and no losing. You walk, look and listen. The name "walking simulator", first a joke, became the name of a genre.
+d.tr: Dear Esther 2008'de bir üniversitede, eylemi çıkarırsak geriye ne kalır sorusuyla başladı. Geriye manzara, ses ve hız kaldı. Bu, 18. yüzyılın pitoresk gezintisine ve Romantik manzara resmine yakın bir deneyimdir.
+d.fr: Dear Esther naît à l'université en 2008 d'une question : que reste-t-il si l'on retire l'action ? Il reste le paysage, le son et l'allure. L'expérience est proche de la promenade pittoresque et du paysage romantique.
+d.en: Dear Esther began at a university in 2008 with a question: what is left if we remove the action? What was left was landscape, sound and pace. The experience is close to the picturesque walk and to Romantic landscape painting.
+h1.tr: Derinliği renkle kurmak
+h1.fr: La profondeur par la couleur
+h1.en: Depth through colour
+t1.tr: Firewatch'ta uzaktaki tepeler ayrıntısını yitirir ve tek renge iner: sıcak turuncudan soluk mora. Ressamlar buna hava perspektifi der. Böylece ekran, katman katman kesilmiş bir ulusal park afişine benzer.
+t1.fr: Dans Firewatch, les collines lointaines perdent leurs détails et se réduisent à une teinte, de l'orange chaud au mauve pâle. Les peintres parlent de perspective aérienne. L'écran ressemble à une affiche de parc national découpée en plans.
+t1.en: In Firewatch distant hills lose detail and come down to a single colour, from warm orange to pale purple. Painters call this aerial perspective. The screen looks like a national park poster cut in layers.
+w1: firewatch
+h2.tr: Ev de bir manzaradır
+h2.fr: La maison aussi est un paysage
+h2.en: A house is a landscape too
+t2.tr: Gone Home ve Edith Finch'te gezilen yer bir evdir. Kitaplıktaki sıra, yatağın altındaki kutu, duvardaki boş çivi; kişileri görmeden tanırız. Bu yönteme mekânla anlatım denir.
+t2.fr: Dans Gone Home et Edith Finch, le lieu parcouru est une maison. L'ordre d'une étagère, une boîte sous le lit, un clou nu au mur : on connaît les gens sans les voir. C'est la narration par l'environnement.
+t2.en: In Gone Home and Edith Finch the place you walk through is a house. The order of a shelf, a box under a bed, a bare nail in the wall: we know people without seeing them. This is called environmental storytelling.
+w2: edith-finch
+s.tr: Yavaşlık da bir tasarım kararıdır. Yapacak iş azaldıkça bakış keskinleşir; manzara resminin istediği de budur.
+s.fr: La lenteur est un choix de conception. Moins il y a à faire, plus le regard s'aiguise ; la peinture de paysage ne demande pas autre chose.
+s.en: Slowness is a design decision. The less there is to do, the sharper the eye becomes, which is what landscape painting asks for too.
+@vk-lit|vglit|2012–2022|kentucky-route-zero|world|kentucky-route-zero,disco-elysium,journey,return-of-the-obra-dinn,the-stanley-parable
+i.tr: Oyun da kitap gibi sözcükle, tiyatro gibi sahneyle çalışabilir. Bu kümedeki yapımlar romandan, oyun metninden ve polisiyeden beslenir; ama okurun yapamadığı bir şeyi ister: karar.
+i.fr: Le jeu peut travailler avec des mots comme le livre, avec une scène comme le théâtre. Ces œuvres se nourrissent du roman, de la pièce et du policier, mais demandent ce que le lecteur ne fait pas : décider.
+i.en: A game can work with words like a book and with a stage like the theatre. These works feed on the novel, the play and the detective story, but ask for something a reader cannot do: decide.
+d.tr: Kentucky Route Zero beş perdelik bir oyun gibi yazıldı, aralarında küçük deneysel bölümler yayımlandı. Disco Elysium'un bir milyonu aşkın sözcüğü vardır. Journey ise tam tersini yapar: tek söz etmeden, yalnız hareketle anlatır.
+d.fr: Kentucky Route Zero est écrit comme une pièce en cinq actes, avec de petits intermèdes expérimentaux. Disco Elysium dépasse le million de mots. Journey fait l'inverse : sans un mot, par le seul mouvement.
+d.en: Kentucky Route Zero was written like a play in five acts, with small experimental interludes between them. Disco Elysium has more than a million words. Journey does the opposite: it tells its story without one, through movement alone.
+h1.tr: Sahne ışığı
+h1.fr: La lumière de scène
+h1.en: Stage light
+t1.tr: Kentucky Route Zero'da duvarlar tiyatro dekoru gibi kayıp açılır, spot yalnız konuşanı aydınlatır. Bir ormanda ağaçların arasından geçen figür, önde mi arkada mı belli olmaz: Magritte'in Boş İmza tablosu hareket eder.
+t1.fr: Dans Kentucky Route Zero, les murs coulissent comme un décor et le projecteur n'éclaire que celui qui parle. Dans une forêt, une figure passe devant et derrière les arbres à la fois : Le Blanc-Seing de Magritte se met en mouvement.
+t1.en: In Kentucky Route Zero walls slide open like stage scenery and the spotlight falls only on whoever speaks. In a forest a figure passes both before and behind the trees: Magritte's The Blank Signature begins to move.
+w1: kentucky-route-zero
+h2.tr: Parçaları okur birleştirir
+h2.fr: Au lecteur d'assembler
+h2.en: The reader joins the pieces
+t2.tr: Her Story'de videolar sırasızdır, Obra Dinn'de ise yalnız ölüm anları vardır. Oyuncu tarihçi gibi çalışır: boşlukları tahminle doldurur, sonra kanıt arar. Anlatının sırası artık yazarın değildir.
+t2.fr: Dans Her Story les vidéos sont sans ordre ; dans Obra Dinn il ne reste que les instants de mort. Le joueur travaille en historien : il comble les vides, puis cherche la preuve. L'ordre du récit n'appartient plus à l'auteur.
+t2.en: In Her Story the videos have no order; in Obra Dinn only the moments of death remain. The player works like a historian, filling the gaps with guesses and then looking for proof. The order of the story no longer belongs to the author.
+w2: return-of-the-obra-dinn
+s.tr: Edebiyata yakın oyunlar, metni uzattıkları için değil, okuma biçimini değiştirdikleri için ilginçtir: susmak, seçmek ve beklemek de okumadır.
+s.fr: Ces jeux sont intéressants non par la longueur du texte, mais parce qu'ils changent la lecture : se taire, choisir et attendre, c'est encore lire.
+s.en: Games close to literature are interesting not because the text is long but because they change how we read: silence, choice and waiting are reading too.
+@vk-art|vgart|2001–2017|passage|world|passage,the-graveyard,braid,everything,flow
+i.tr: 2000'lerin ortasında tek kişilik yapımcılar küçük bir soru sordu: oyunun kuralı tek başına bir duyguyu anlatabilir mi? Ortaya kısa, tuhaf ve çoğu ücretsiz işler çıktı; adına "sanat oyunu" dendi.
+i.fr: Au milieu des années 2000, des auteurs solitaires posent une petite question : la règle du jeu peut-elle, seule, exprimer un sentiment ? Il en sort des œuvres brèves, étranges, souvent gratuites : les « art games ».
+i.en: In the mid-2000s solo makers asked a small question: can the rule of a game express a feeling on its own? The results were short, strange and mostly free works that came to be called "art games".
+d.tr: Passage ve The Marriage aynı yıl, 2007'de yayımlandı. Belçikalı ikili Tale of Tales oyunu kazanmaktan kurtarmak istedi. Galeriler de ilgilendi: Feng Mengbo'nun Uzun Yürüyüş'ü bir sergi salonunu kaplar, PainStation müzelerde oynanır.
+d.fr: Passage et The Marriage paraissent la même année, en 2007. Le duo belge Tale of Tales veut libérer le jeu de la victoire. Les galeries suivent : la Longue Marche de Feng Mengbo occupe toute une salle, PainStation se joue au musée.
+d.en: Passage and The Marriage came out in the same year, 2007. The Belgian duo Tale of Tales wanted to free games from winning. Galleries took an interest too: Feng Mengbo's Long March fills an exhibition hall, and PainStation is played in museums.
+h1.tr: Kural bir benzetmedir
+h1.fr: La règle est une métaphore
+h1.en: The rule is a metaphor
+t1.tr: Passage'da bir eşle yürürsen puan artar ama dar yollara giremezsin. Kimse "ilişki özgürlüğü azaltır, hayatı zenginleştirir" demez; bunu bedenin yaptığı yoldan anlarsın. Buna işleyişle anlatım denir.
+t1.fr: Dans Passage, à deux on marque plus de points mais on ne passe plus dans les couloirs étroits. Personne ne dit que l'amour réduit la liberté et enrichit la vie : on le comprend en marchant. C'est la rhétorique des règles.
+t1.en: In Passage walking with a partner earns more points but shuts you out of narrow paths. Nobody says that love limits freedom and enriches life; you grasp it from the way you move. This is meaning made through rules.
+w1: passage
+h2.tr: Kazanmadan oynamak
+h2.fr: Jouer sans gagner
+h2.en: Playing without winning
+t2.tr: The Graveyard'da yapılacak tek şey bir banka kadar yürümektir. Mountain'da neredeyse hiçbir şey yapılmaz. Bu boşluk, Cage'in sessizliği ya da minimalizm gibi, dikkati izleyicinin kendisine çevirir.
+t2.fr: Dans The Graveyard, il suffit de marcher jusqu'à un banc. Dans Mountain, on ne fait presque rien. Ce vide, comme le silence de Cage ou l'art minimal, renvoie l'attention vers le spectateur.
+t2.en: In The Graveyard the only thing to do is walk to a bench. In Mountain you do almost nothing. This emptiness, like Cage's silence or minimalism, turns attention back on the viewer.
+w2: the-graveyard
+s.tr: Sanat oyunu, güzel görüntülü oyun demek değildir. Oynama biçiminin kendisi bir düşünce taşıyorsa, tek bir kare bile yeter.
+s.fr: Un « art game » n'est pas un jeu aux belles images. Si la manière de jouer porte une idée, un seul carré suffit.
+s.en: An art game does not mean a game with beautiful pictures. If the way of playing carries an idea, a single square is enough.
+@vk-mono|vgmono|2008–2023|limbo|world|limbo,return-of-the-obra-dinn,inside,genesis-noir,world-of-horror
+i.tr: Milyonlarca renk gösterebilen bir ekranda yalnız siyah ve beyaz kullanmak bir karardır. Bu kümedeki oyunlar kara filmden, gravürden, mangadan ve eski bilgisayarlardan gelen bir yoksulluğu bilerek seçer.
+i.fr: Sur un écran capable de millions de couleurs, n'utiliser que le noir et le blanc est une décision. Ces jeux choisissent une pauvreté venue du film noir, de la gravure, du manga et des vieux ordinateurs.
+i.en: On a screen that can show millions of colours, using only black and white is a decision. The games in this cluster choose a poverty that comes from film noir, engraving, manga and old computers.
+d.tr: Renk çıkınca biçim ve ışık öne geçer. Limbo'da siluet korkutur, Closure'da ışık zemini var eder. Tek bir renk geri gelince de göz ona kilitlenir: Inside'da ve Monochroma'da kırmızı böyle çalışır.
+d.fr: Sans couleur, la forme et la lumière prennent le dessus. Dans Limbo la silhouette fait peur, dans Closure la lumière crée le sol. Qu'une seule teinte revienne et l'œil s'y accroche : le rouge d'Inside et de Monochroma.
+d.en: When colour goes, shape and light come forward. In Limbo the silhouette frightens; in Closure light makes the floor exist. When one colour returns, the eye locks onto it: that is how red works in Inside and Monochroma.
+h1.tr: İki tonla gri yapmak
+h1.fr: Faire du gris avec deux tons
+h1.en: Making grey from two tones
+t1.tr: Obra Dinn'de gri yoktur: siyah ve beyaz noktalar sıklaşıp seyrekleşerek gölge kurar. Gazete baskısı ve 1980'lerin Macintosh ekranı da aynı yolu kullandı. Uzaktan bakınca göz noktaları karıştırır.
+t1.fr: Obra Dinn n'a pas de gris : des points noirs et blancs, plus ou moins serrés, font l'ombre. La presse et l'écran Macintosh des années 1980 procédaient ainsi. De loin, l'œil mélange les points.
+t1.en: Obra Dinn has no grey: black and white dots, closer or further apart, make the shadow. Newspaper printing and the Macintosh screen of the 1980s worked the same way. From a distance the eye mixes the dots.
+w1: return-of-the-obra-dinn
+h2.tr: Karanlığın dili
+h2.fr: La langue de l'obscurité
+h2.en: The language of darkness
+t2.tr: Limbo'nun sisi ve greni, sessiz dönem Alman filmlerini hatırlatır. Genesis Noir'da beyaz çizgi siyah zeminden kazınmış gibidir; gravürcünün ışığı kazıyarak bulması gibi. Karanlık boşluk değil, yüzeydir.
+t2.fr: La brume et le grain de Limbo rappellent le cinéma muet allemand. Dans Genesis Noir, le trait blanc semble gratté dans le noir, comme le graveur qui trouve la lumière en creusant. L'obscurité est une surface, pas un vide.
+t2.en: Limbo's mist and grain recall silent German film. In Genesis Noir the white line seems scratched out of black, as an engraver finds light by scraping. Darkness is a surface, not an emptiness.
+w2: limbo
+s.tr: Siyah beyaz eksiltme değil, seçmedir. Ne kadar az ton varsa her kenar o kadar çok şey söyler.
+s.fr: Le noir et blanc n'est pas un manque, c'est un choix. Moins il y a de tons, plus chaque contour parle.
+s.en: Black and white is a choice, not a lack. The fewer the tones, the more every edge has to say.

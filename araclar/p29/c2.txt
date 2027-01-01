@@ -1,0 +1,240 @@
+@vk-sound|vgsound|1987–2019|rez|world|rez,vib-ribbon,parappa-the-rapper,sayonara-wild-hearts,thumper
+i.tr: Sesi dinlediğimiz kadar oynayabiliriz de. Bu kümede müzik fon değildir: engelleri kurar, manzarayı hareket ettirir, oyuncunun eline bir çalgı verir.
+i.fr: Le son ne s'écoute pas seulement, il se joue. Dans ces jeux, la musique n'est pas un fond : elle dresse les obstacles, fait bouger le paysage et met un instrument entre les mains.
+i.en: Sound can be played as well as heard. In this cluster music is not a background: it builds the obstacles, moves the landscape and puts an instrument in the player's hands.
+d.tr: Japon medya sanatçısı Toshio Iwai 1987'de ateş ederken beste yapan bir oyun tasarladı, yıllar sonra aynı düşünceyi Electroplankton'a taşıdı. 1990'larda PaRappa ritim oyununu sevdirdi. Rez ise kulüp kültürünü soyut resimle buluşturdu.
+d.fr: L'artiste japonais Toshio Iwai imagine en 1987 un jeu où tirer compose une musique ; il reprend l'idée bien plus tard dans Electroplankton. Dans les années 1990, PaRappa popularise le jeu de rythme. Rez unit la culture club et la peinture abstraite.
+d.en: In 1987 the Japanese media artist Toshio Iwai designed a game in which shooting composes music; years later he took the same idea into Electroplankton. In the 1990s PaRappa made rhythm games popular. Rez brought club culture together with abstract painting.
+h1.tr: Kandinsky'nin düşü
+h1.fr: Le rêve de Kandinsky
+h1.en: Kandinsky's dream
+t1.tr: Kandinsky renklerin sesi olduğunu düşünüyor, tablolarına "beste" diyordu. Rez'de her atış bir nota, her patlama bir renktir; kol da vuruşla titrer. Duyuların birbirine karışmasına eşduyum (sinestezi) denir.
+t1.fr: Kandinsky pensait que les couleurs avaient un son et nommait ses toiles « compositions ». Dans Rez, chaque tir est une note, chaque explosion une couleur, et la manette vibre en rythme. Ce mélange des sens s'appelle la synesthésie.
+t1.en: Kandinsky thought colours had sound and called his paintings "compositions". In Rez every shot is a note and every burst a colour, and the controller shakes with the beat. This mixing of the senses is called synaesthesia.
+w1: rez
+h2.tr: Şarkı, yolu çizer
+h2.fr: La chanson trace la route
+h2.en: The song draws the road
+t2.tr: Vib-Ribbon, CD'deki sesi ölçer ve tepe noktalarını engele çevirir: hızlı şarkı zor, yavaş şarkı kolay parkur olur. Görüntü belleğe sığsın diye yalnız çizgidir. Böylece her plak bir çizime dönüşür.
+t2.fr: Vib-Ribbon mesure le son du CD et change ses pics en obstacles : chanson rapide, parcours difficile ; chanson lente, parcours facile. L'image n'est que ligne pour tenir en mémoire. Chaque disque devient un dessin.
+t2.en: Vib-Ribbon measures the sound on a CD and turns its peaks into obstacles: a fast song makes a hard course, a slow one an easy course. The picture is only line so that it fits in memory. Every record becomes a drawing.
+w2: vib-ribbon
+s.tr: Bu oyunlarda doğru basmak, doğru duymaktır. Müzik ile görüntünün sınırı, oyuncunun parmağında kaybolur.
+s.fr: Ici, bien jouer, c'est bien entendre. La frontière entre musique et image s'efface sous le doigt du joueur.
+s.en: In these games to press well is to hear well. The border between music and image disappears under the player's finger.
+@vk-pol|vgpol|2006–2022|papers-please|world|papers-please,this-war-of-mine,bury-me-my-love,through-the-darkest-of-times,mcdonalds-video-game
+i.tr: Afiş bir düşünceyi söyler, oyun onu yaptırır. Bu kümede kâğıt damgalar, kuyrukta bekler, fabrika yönetirsin; rahatsızlık, kararı senin vermenden gelir.
+i.fr: L'affiche dit une idée, le jeu la fait faire. Ici l'on tamponne, l'on attend, l'on gère une usine ; le malaise vient de ce que la décision est la nôtre.
+i.en: A poster states an idea; a game makes you carry it out. In this cluster you stamp papers, wait in line and run a factory; the discomfort comes from the decision being yours.
+d.tr: İtalyan Molleindustria, oyun endüstrisine karşı küçük hicivler yayımladı. Varşova'daki 11 bit, savaşı sivilin gözünden anlattı; 2020'de Polonya onu lise okuma listesine önerdi. Avrupa'da tarihçiler de bu dili kullanmaya başladı.
+d.fr: L'Italien Molleindustria publie de petites satires contre l'industrie. À Varsovie, 11 bit raconte la guerre du côté des civils ; en 2020, la Pologne le propose dans les lectures du lycée. Des historiens européens adoptent à leur tour ce langage.
+d.en: The Italian Molleindustria published small satires against the industry. In Warsaw 11 bit told of war from the civilian side, and in 2020 Poland put the game forward for its school reading list. Historians in Europe began to use this language too.
+h1.tr: Kötü olmak ne kadar kolay
+h1.fr: Comme il est facile d'être cruel
+h1.en: How easy it is to be cruel
+t1.tr: Papers, Please'de kimse sana kötü ol demez. Kira, ısınma ve ilaç parası vardır; yavaş çalışırsan oğlun hastalanır. Kısa sürede yüzlere değil mühürlere bakmaya başlarsın. Oyun bürokrasinin nasıl işlediğini böyle gösterir.
+t1.fr: Dans Papers, Please, personne n'ordonne d'être cruel. Il y a le loyer, le chauffage, les médicaments ; trop lent, et le fils tombe malade. Très vite on regarde les tampons, plus les visages. Voilà comment fonctionne la bureaucratie.
+t1.en: In Papers, Please nobody tells you to be cruel. There is rent, heating and medicine; work slowly and your son falls ill. Soon you look at stamps instead of faces. That is how the game shows bureaucracy at work.
+w1: papers-please
+h2.tr: Belge ile çizgi arasında
+h2.fr: Entre document et dessin
+h2.en: Between document and drawing
+t2.tr: Attentat 1942 tanık görüşmelerini çizgi romanla, Through the Darkest of Times tarihî olayları sert yüzlü çizimlerle anlatır. Çizgi, gerçeği küçültmez; gösterilemeyen şeye bir mesafe koyar.
+t2.fr: Attentat 1942 mêle entretiens et bande dessinée ; Through the Darkest of Times raconte les faits avec des visages durs. Le dessin ne réduit pas le réel : il met une distance devant ce qu'on ne peut montrer.
+t2.en: Attentat 1942 combines interviews with comics, and Through the Darkest of Times tells events in hard-faced drawings. Drawing does not shrink the truth; it sets a distance before what cannot be shown.
+w2: through-the-darkest-of-times
+s.tr: Politik oyun sana ne düşüneceğini söylemez, bir düzenin içinde yer verir. Oradan nasıl çıkacağın, tartışmanın kendisidir.
+s.fr: Le jeu politique ne dit pas quoi penser ; il donne une place dans un système. Comment en sortir : voilà le débat.
+s.en: A political game does not tell you what to think; it gives you a place in a system. How you get out of it is the debate itself.
+@vk-self|vgself|2010–2025|florence|world|celeste,florence,that-dragon-cancer,hellblade,dys4ia
+i.tr: Ressamın otoportresi, yazarın günlüğü varsa oyun yapımcısının da kendi hikâyesi vardır. 2010'larda ucuz araçlar, tek kişinin kendi hayatından bir oyun yapmasını mümkün kıldı.
+i.fr: Le peintre a l'autoportrait, l'écrivain le journal ; l'auteur de jeux a aussi son histoire. Dans les années 2010, des outils bon marché permettent à une seule personne de faire un jeu de sa vie.
+i.en: The painter has the self-portrait and the writer the diary; a game maker has a story too. In the 2010s cheap tools made it possible for one person to make a game out of their own life.
+d.tr: Anna Anthropy bu oyunları fanzinlere benzetti: kusurlu, hızlı ve kişisel. Konular da değişti: cinsiyet geçişi, yas, kaygı, göç, iş güvencesizliği. Oyuncu başkasının yerine geçmez, yalnız bir süre yanında yürür.
+d.fr: Anna Anthropy compare ces jeux aux fanzines : imparfaits, rapides, personnels. Les sujets changent : transition, deuil, anxiété, exil, précarité. Le joueur ne prend pas la place d'un autre, il marche un moment à ses côtés.
+d.en: Anna Anthropy compared these games to zines: imperfect, quick and personal. The subjects changed too: gender transition, grief, anxiety, migration, insecure work. The player does not become someone else but walks beside them for a while.
+h1.tr: Duyguyu ele vermek
+h1.fr: Mettre l'émotion dans la main
+h1.en: Putting feeling in the hand
+t1.tr: Florence'ta konuşma bir yapbozdur. İlk buluşmada çok parça vardır, tanıştıkça azalır; kavgada parçaların köşeleri sivrileşir. Ne söylendiğini hiç okumazsın ama nasıl bir konuşma olduğunu parmağınla bilirsin.
+t1.fr: Dans Florence, la conversation est un puzzle. Beaucoup de pièces au premier rendez-vous, puis de moins en moins ; lors d'une dispute, les bords deviennent pointus. On ne lit jamais les mots, mais le doigt sait quel échange a lieu.
+t1.en: In Florence conversation is a jigsaw. There are many pieces on the first date and fewer as the couple grow close; in a quarrel the pieces turn sharp. You never read the words, but your finger knows what kind of talk it is.
+w1: florence
+h2.tr: Canavar bir benzetme olunca
+h2.fr: Quand le monstre est une image
+h2.en: When the monster is a metaphor
+t2.tr: Papo & Yo'daki canavar öfkeli bir baba, Celeste'teki gölge kaygıdır. Hellblade sesleri çift kulaklı kayıtla başının çevresine yerleştirir. Hastalığı düşman gibi yenmek yerine onunla yaşamayı anlatırlar.
+t2.fr: Dans Papo & Yo le monstre est un père en colère, dans Celeste l'ombre est l'anxiété. Hellblade place les voix autour de la tête grâce au son binaural. Il ne s'agit pas de vaincre la maladie, mais de vivre avec elle.
+t2.en: In Papo & Yo the monster is an angry father; in Celeste the shadow is anxiety. Hellblade uses binaural sound to place voices around your head. They are about living with illness rather than defeating it.
+w2: papo-and-yo
+s.tr: Kişisel oyun, büyük bütçe olmadan da büyük bir şey söyler. Küçük bir mekanik, bazen bir itirafın en açık biçimidir.
+s.fr: Le jeu personnel dit de grandes choses sans gros budget. Une petite mécanique est parfois la forme la plus franche d'un aveu.
+s.en: A personal game says large things without a large budget. A small mechanic is sometimes the clearest form of confession.
+@vk-jap|vgjap|1994–2005|katamari-damacy|asia|katamari-damacy,silent-hill-2,earthbound,yume-nikki,lsd-dream-emulator
+i.tr: 1990'ların ortasında PlayStation üretimi ucuzlattı, Japon yayıncılar da garip fikirlere para verdi. Reklam yazarları, müzisyenler ve heykeltıraşlar oyun yaptı. Bu bir akım değil, kısa süren bir özgürlük dönemidir.
+i.fr: Au milieu des années 1990, la PlayStation fait baisser les coûts et les éditeurs japonais financent d'étranges idées. Publicitaires, musiciens et sculpteurs font des jeux. Ce n'est pas un courant mais un bref moment de liberté.
+i.en: In the mid-1990s the PlayStation made production cheaper and Japanese publishers paid for odd ideas. Copywriters, musicians and sculptors made games. It is not a movement but a short period of freedom.
+d.tr: Yazar oyunu deyince akla tek kişinin bakışı gelir. Itoi cümleyle, Osamu Sato desenle, Suda Goichi siyah gölgeyle tanınır. 2004'te Kikiyama takma adlı biri, yayıncı olmadan Yume Nikki'yi internete bıraktı; bağımsız oyunun yolu böyle açıldı.
+d.fr: Un jeu d'auteur porte le regard d'une personne. Itoi se reconnaît à la phrase, Osamu Sato au motif, Goichi Suda à l'ombre noire. En 2004, une personne au pseudonyme de Kikiyama met Yume Nikki en ligne sans éditeur ; la voie des indépendants s'ouvre.
+d.en: An author's game carries one person's way of seeing. Itoi is known by his sentences, Osamu Sato by pattern, Goichi Suda by black shadow. In 2004 someone using the name Kikiyama put Yume Nikki online without a publisher, opening the way for independent games.
+h1.tr: Düş, bir oyun biçimidir
+h1.fr: Le rêve comme forme de jeu
+h1.en: The dream as a form of play
+t1.tr: LSD ve Yume Nikki'de görev yoktur. Kapı, başka bir yere açılır; aynı koridor iki kez aynı değildir. Sürrealistler otomatik yazıyla düşü kâğıda geçirmek istemişti; burada oyuncu düşün içinde dolaşır.
+t1.fr: LSD et Yume Nikki n'ont pas de mission. La porte mène ailleurs, le même couloir change. Les surréalistes voulaient transcrire le rêve par l'écriture automatique ; ici le joueur s'y promène.
+t1.en: LSD and Yume Nikki have no missions. A door leads somewhere else and the same corridor is never the same twice. The Surrealists wanted to put dreams on paper through automatic writing; here the player walks around inside one.
+w1: lsd-dream-emulator
+h2.tr: Eşyanın şakası
+h2.fr: La plaisanterie des objets
+h2.en: A joke about things
+t2.tr: Katamari'de top önce raptiyeye, sonra masaya, sonra kente yapışır. Takahashi heykel okumuştu ve tüketim toplumuyla eğleniyordu: ne kadar çok şey toplarsan o kadar az şeyin anlamı kalır.
+t2.fr: Dans Katamari, la boule colle d'abord aux punaises, puis aux tables, puis aux villes. Takahashi, formé à la sculpture, s'amuse de la consommation : plus on accumule, moins chaque chose a de sens.
+t2.en: In Katamari the ball sticks first to pins, then tables, then cities. Takahashi studied sculpture and was making fun of consumer society: the more you gather, the less each thing means.
+w2: katamari-damacy
+s.tr: Bu oyunlar, büyük bir sektörün içinde de kişisel bir ses çıkabileceğini gösterdi. Bugünün bağımsız yapımcıları onları hâlâ ilk kaynak olarak anar.
+s.fr: Ces jeux ont montré qu'une voix personnelle pouvait naître au cœur d'une grande industrie. Les indépendants d'aujourd'hui les citent encore comme leur source.
+s.en: These games showed that a personal voice could come from inside a big industry. Today's independent makers still name them as their first source.
+@vk-china|vgchina|1995–2021|detention|asia|detention,eastward,behind-the-frame,chinese-parents,devotion
+i.tr: Tayvan, Çin ve Güney Kore'nin oyunları uzun süre yalnız yerel pazarda bilindi. 2010'larda dijital mağazalarla birlikte küçük ekipler kendi tarihlerini ve ev hayatını dünyaya anlatmaya başladı.
+i.fr: Les jeux de Taïwan, de Chine et de Corée du Sud sont longtemps restés sur leur marché local. Dans les années 2010, grâce aux boutiques en ligne, de petites équipes racontent au monde leur histoire et leur vie de famille.
+i.en: Games from Taiwan, China and South Korea were long known only at home. In the 2010s, with online stores, small teams began to tell the world about their own history and family life.
+d.tr: Kökte wuxia vardır: kılıç ustalarının romanları 1990'larda rol oyununa dönüştü. Bugünün bağımsızları başka sorular sorar: sansür, sınav baskısı, gözetim. Tayvanlı Red Candle'ın iki oyunu, korku türünü bir tarih dersine çevirdi.
+d.fr: À l'origine, le wuxia : dans les années 1990, les romans de sabre deviennent jeux de rôle. Les indépendants d'aujourd'hui posent d'autres questions : censure, pression des examens, surveillance. Les deux jeux du Taïwanais Red Candle font de l'horreur une leçon d'histoire.
+d.en: At the root is wuxia: novels of swordsmen became role-playing games in the 1990s. Today's independents ask other questions: censorship, exam pressure, surveillance. Two games by Taiwan's Red Candle turned horror into a history lesson.
+h1.tr: Korku, hatırlamaktır
+h1.fr: Avoir peur, c'est se souvenir
+h1.en: Fear is remembering
+t1.tr: Detention'da hayalet, bir ihbarın sonucudur. 1947'den sonra on yıllarca süren Beyaz Terör döneminde yasak kitap okumak ölümle sonuçlanabiliyordu. Oyun 2019'da filme uyarlandı ve genç kuşağa bu dönemi yeniden anlattı.
+t1.fr: Dans Detention, le fantôme est la suite d'une dénonciation. Pendant la Terreur blanche, qui dura des décennies après 1947, lire un livre interdit pouvait coûter la vie. Adapté au cinéma en 2019, le jeu a raconté cette époque aux jeunes.
+t1.en: In Detention the ghost is the result of someone being informed on. During the White Terror, which lasted for decades after 1947, reading a banned book could mean death. The game was made into a film in 2019 and told a younger generation about that time.
+w1: detention
+h2.tr: Bir apartman dairesi yeter
+h2.fr: Un appartement suffit
+h2.en: One flat is enough
+t2.tr: Devotion aynı daireyi farklı yıllarda gezdirir: takvim, televizyon ve duvar rengi değişir, mutluluk azalır. Chinese Parents da evden çıkmaz. Büyük dünyalar yerine dört duvar, bir toplumu anlatmaya yeter.
+t2.fr: Devotion fait visiter le même appartement à différentes années : calendrier, téléviseur et couleur des murs changent, le bonheur s'amenuise. Chinese Parents ne sort guère de la maison. Quatre murs suffisent à raconter une société.
+t2.en: Devotion takes you round the same flat in different years: the calendar, the television and the wall colour change and happiness shrinks. Chinese Parents hardly leaves home either. Four walls are enough to describe a society.
+w2: devotion
+s.tr: Bu oyunlar yerel ayrıntıdan korkmaz: bir muska, bir sınav kâğıdı ya da bir mutfak, evrensel bir duyguyu daha iyi taşır.
+s.fr: Ces jeux ne craignent pas le détail local : une amulette, une copie d'examen ou une cuisine portent mieux une émotion universelle.
+s.en: These games are not afraid of local detail: a charm, an exam paper or a kitchen carries a universal feeling all the better.
+@vk-sea|vgsea|2018–2025|a-space-for-the-unbound|asia|raji,a-space-for-the-unbound,coffee-talk,when-the-past-was-around,until-then
+i.tr: Hindistan'dan Filipinler'e uzanan genç bir oyun kuşağı, 2010'ların sonunda dünyaya açıldı. Merkezlerinden biri Endonezya'dır: bu kümedeki oyunların yarısından çoğu oradan çıktı.
+i.fr: De l'Inde aux Philippines, une jeune génération s'ouvre au monde à la fin des années 2010. L'un de ses foyers est l'Indonésie : plus de la moitié de ces jeux en viennent.
+i.en: From India to the Philippines a young generation of game makers reached the world at the end of the 2010s. One of its centres is Indonesia: more than half the games in this cluster come from there.
+d.tr: Ortak nokta gündelik hayattır: seyyar yemekçi, motosiklet, liseli forması, muson yağmuru. Raji ise eski anlatılara döner: Racastan saraylarını, Pahari minyatürünü ve gölge oyununu bir araya getirir.
+d.fr: Le point commun est le quotidien : marchand ambulant, scooter, uniforme de lycée, pluie de mousson. Raji se tourne vers les récits anciens : palais du Rajasthan, miniature pahari et théâtre d'ombres.
+d.en: What they share is daily life: street food, motorbikes, school uniforms, monsoon rain. Raji turns to old tales instead, joining Rajasthan's palaces, Pahari miniature painting and shadow theatre.
+h1.tr: Küçük kentin ışığı
+h1.fr: La lumière d'une petite ville
+h1.en: The light of a small town
+t1.tr: A Space for the Unbound'da iri pikseller akşamüstü ışığıyla boyanır. Oyuncu kedileri sever, dükkânın önünde durur, sokak köftesi yer. Ayrıntı, 1990'ların sonundaki kriz yıllarını bilmeyene de bir yer duygusu verir.
+t1.fr: Dans A Space for the Unbound, de gros pixels baignent dans la lumière du soir. On caresse les chats, on s'arrête devant une échoppe, on mange dans la rue. Le détail donne le sentiment d'un lieu, même à qui ignore la crise de la fin des années 1990.
+t1.en: In A Space for the Unbound large pixels are painted with late afternoon light. You stroke cats, stop outside a shop and eat in the street. The detail gives a sense of place even to those who know nothing of the crisis years of the late 1990s.
+w1: a-space-for-the-unbound
+h2.tr: Minyatürden oyuna
+h2.fr: De la miniature au jeu
+h2.en: From miniature to game
+t2.tr: Raji'nin ekibi sarayları yerinde inceledi, duvar resimlerini oyunun içine yerleştirdi. Renk, Himalaya eteklerindeki Pahari minyatürlerinin düz ve parlak yüzeylerinden gelir. Ara sahneler ise Güneydoğu Asya'nın deri kuklaları gibi siluetlerle oynar.
+t2.fr: L'équipe de Raji a étudié les palais sur place et glissé des peintures murales dans le jeu. La couleur vient des aplats vifs des miniatures pahari, au pied de l'Himalaya. Les intermèdes jouent en silhouettes, comme les marionnettes de cuir d'Asie du Sud-Est.
+t2.en: The Raji team studied palaces on site and placed wall paintings inside the game. Its colour comes from the flat, bright surfaces of Pahari miniatures from the Himalayan foothills. The interludes play in silhouette like the leather puppets of South-East Asia.
+w2: raji
+s.tr: Bu kuşak, büyük stüdyoları taklit etmek yerine kendi sokağını çizdi. Yerel olan, uzaktaki oyuncuya da yakın geldi.
+s.fr: Cette génération a dessiné sa propre rue au lieu d'imiter les grands studios. Le local a touché aussi les joueurs lointains.
+s.en: This generation drew its own street instead of copying the big studios. What was local felt close to distant players too.
+@vk-mid|vgmid|1994–2017|engare|middleeast|engare,1979-revolution,liyla,monochroma,the-cat-and-the-coup
+i.tr: Ana akım oyunlarda Orta Doğu çoğu zaman bir savaş haritasıdır. Bu kümede aynı coğrafyayı içinden gelenler anlatır: bir geometri dersi, bir darbe, bir kaçış, bir İstanbul şakası.
+i.fr: Dans les jeux grand public, le Moyen-Orient n'est souvent qu'une carte de guerre. Ici, ceux qui en viennent racontent : une leçon de géométrie, un coup d'État, une fuite, une blague d'Istanbul.
+i.en: In mainstream games the Middle East is often just a war map. In this cluster the same lands are described by people who come from them: a geometry lesson, a coup, an escape, an Istanbul joke.
+d.tr: Türkiye'de ilk rol oyunu 1994'te, disketlerle yapıldı. İranlı Mahdi Bahrami desenleri oyuna çevirdi. Yapımcıların bir bölümü göçmendir: Navid Khonsari Tahran'da doğdu, Abdullah Karam Suriye'den Avusturya'ya kaçtı.
+d.fr: Le premier jeu de rôle turc date de 1994. L'Iranien Mahdi Bahrami fait des motifs un jeu. Plusieurs auteurs ont émigré : Navid Khonsari est né en Iran, Abdullah Karam a fui la Syrie pour l'Autriche.
+d.en: The first Turkish role-playing game dates from 1994. The Iranian Mahdi Bahrami turned patterns into play. Some of the makers are migrants: Navid Khonsari was born in Iran, and Abdullah Karam fled Syria for Austria.
+h1.tr: Deseni hareket çizer
+h1.fr: Le mouvement trace le motif
+h1.en: Movement draws the pattern
+t1.tr: İslam sanatında yıldız deseni cetvel ve pergelle, tekrarla kurulur. Engare bu yöntemi görünür yapar: dönen bir çubuğun ucuna nokta koyarsın, iz kendiliğinden bir rozete dönüşür. Süs, bir kuralın ardında bıraktığı yoldur.
+t1.fr: Dans l'art islamique, l'étoile se construit à la règle et au compas, par répétition. Engare rend la méthode visible : on pose un point au bout d'une tige qui tourne et la trace devient rosace. L'ornement est le chemin laissé par une règle.
+t1.en: In Islamic art a star pattern is built with ruler and compass, through repetition. Engare makes the method visible: you put a point on the end of a turning rod and its trail becomes a rosette. Ornament is the path a rule leaves behind.
+w1: engare
+h2.tr: Tarihi fotoğrafla kurmak
+h2.fr: Bâtir l'histoire avec la photo
+h2.en: Building history with photographs
+t2.tr: 1979 Revolution'da çektiğin kare, gerçek belgesel fotoğrafla yan yana açılır. The Cat and the Coup ise gazete kesiği ile minyatürü aynı odaya koyar. İkisi de sorar: geçmişi kim çerçeveledi?
+t2.fr: Dans 1979 Revolution, l'image prise s'ouvre à côté de la vraie photo documentaire. The Cat and the Coup réunit coupure de presse et miniature dans une même pièce. Tous deux demandent : qui a cadré le passé ?
+t2.en: In 1979 Revolution the shot you take opens beside the real documentary photograph. The Cat and the Coup puts newspaper cuttings and miniature in the same room. Both ask: who framed the past?
+w2: 1979-revolution
+s.tr: Bu yapımlar az sayıda ve küçük bütçelidir, ama bir bölgenin yalnız haberlerden tanınmadığını gösterir.
+s.fr: Ces œuvres sont peu nombreuses et modestes, mais elles montrent qu'une région ne se résume pas aux informations.
+s.en: These works are few and made on small budgets, but they show that a region is more than what the news says about it.
+@vk-afr|vgafr|2013–2026|aurion|africa|aurion,relooted,semblance,tales-of-kenzera,beautiful-desolation
+i.tr: Afrika'da oyun sektörü genç ve eşitsizdir: bu kümenin çoğu Güney Afrika'dan, biri Kamerun'dan gelir. Yine de ortak bir istek görülür: kıtayı başkasının dekoru olmaktan çıkarmak.
+i.fr: En Afrique, le secteur est jeune et inégal : la plupart de ces jeux viennent d'Afrique du Sud, un du Cameroun. On y lit pourtant un même désir : que le continent cesse d'être le décor des autres.
+i.en: In Africa the industry is young and uneven: most of this cluster comes from South Africa and one game from Cameroon. Still, a shared wish can be seen: to stop the continent being someone else's backdrop.
+d.tr: Yaundé'de Kiro'o Games, elektrik kesintileri arasında Aurion'u yaptı ve parasını Afrika ile dünyadan küçük yatırımcılardan topladı. Johannesburglu Nyamakop önce soyut bir bulmaca, sonra müze iadesi üzerine bir soygun oyunu çıkardı.
+d.fr: À Yaoundé, Kiro'o Games a créé Aurion entre deux coupures de courant, financé par de petits investisseurs. Nyamakop, à Johannesburg, passe d'une énigme abstraite à un casse sur la restitution des œuvres.
+d.en: In Yaoundé Kiro'o Games made Aurion between power cuts, with money from small investors. Nyamakop in Johannesburg went from an abstract puzzle to a heist game about returning museum objects.
+h1.tr: Müzeden geri almak
+h1.fr: Reprendre au musée
+h1.en: Taking back from the museum
+t1.tr: Relooted'daki yetmiş nesne gerçektir: maske, davul, taç. Oyuncu bir eseri almadan önce nereden ve nasıl götürüldüğünü öğrenir. Benin bronzlarının iadesiyle büyüyen tartışma burada bir kurala dönüşür: eser eve dönmeden bölüm bitmez.
+t1.fr: Les soixante-dix objets de Relooted existent : masque, tambour, couronne. Avant de prendre une œuvre, on apprend d'où et comment elle fut emportée. Le débat ravivé par les bronzes du Bénin devient une règle : la mission finit quand l'œuvre rentre.
+t1.en: The seventy objects in Relooted are real: a mask, a drum, a crown. Before taking a work you learn where it came from and how it was carried off. The debate that grew with the return of the Benin Bronzes becomes a rule: the mission ends when the work goes home.
+w1: relooted
+h2.tr: Afrika fütürizmi
+h2.fr: Le futurisme africain
+h2.en: African futurism
+t2.tr: Gelecek genellikle New York ya da Tokyo'da geçer. Beautiful Desolation ve Relooted onu Cape Town'a ve Johannesburg'a taşır. Çıkış noktası uzay değil, yerel dil, kumaş ve atalarla kurulan bağdır.
+t2.fr: Le futur se passe d'ordinaire à New York ou à Tokyo. Beautiful Desolation et Relooted le placent au Cap et à Johannesburg. On part non de l'espace, mais des langues, des tissus et du lien aux ancêtres.
+t2.en: The future is usually set in New York or Tokyo. Beautiful Desolation and Relooted move it to Cape Town and Johannesburg. The starting point is not outer space but local language, cloth and ties with ancestors.
+w2: beautiful-desolation
+s.tr: Küme küçüktür, çünkü sektör küçüktür. Her yeni oyun yalnız bir hikâye değil, bir üretim imkânı da kurar.
+s.fr: Le groupe est petit parce que le secteur l'est. Chaque nouveau jeu crée une histoire, mais aussi une possibilité de produire.
+s.en: The cluster is small because the industry is small. Each new game builds not only a story but also a way of making things.
+@vk-lat|vglat|2008–2025|despelote|americas|despelote,dandara,storyteller,zeno-clash,atuel
+i.tr: Latin Amerika'da oyun yapmak uzun süre korsan kopyalar, yüksek vergiler ve küçük ekipler demekti. Buna rağmen Arjantin'de oynanabilir şiir, Şili'de tuhaf dünyalar, Ekvador'da bir çocukluk anısı doğdu.
+i.fr: En Amérique latine, créer un jeu a longtemps signifié copies pirates, taxes élevées et petites équipes. Sont pourtant nés un poème jouable en Argentine, des mondes étranges au Chili, un souvenir d'enfance en Équateur.
+i.en: Making games in Latin America long meant pirate copies, high taxes and small teams. Even so a playable poem was born in Argentina, strange worlds in Chile and a childhood memory in Ecuador.
+d.tr: Arjantinli Daniel Benmergui 2008'de sözcüklerle değişen sahneler yaptı ve Storyteller'ı on yılı aşkın sürede bitirdi. Şilili ACE Team kil gibi şekilsiz bedenler tasarladı. Yeni kuşak ise kendi kentine, diline ve futboluna bakıyor.
+d.fr: L'Argentin Daniel Benmergui crée en 2008 des scènes qui changent avec les mots et met plus de dix ans à finir Storyteller. Les Chiliens d'ACE Team imaginent des corps difformes. La nouvelle génération regarde sa ville, sa langue et son football.
+d.en: The Argentine Daniel Benmergui made scenes that change with words in 2008 and took more than ten years to finish Storyteller. Chile's ACE Team designed misshapen bodies. The new generation looks at its own city, language and football.
+h1.tr: Anının rengi
+h1.fr: La couleur du souvenir
+h1.en: The colour of memory
+t1.tr: Despelote'de Quito sokakları taranmış gerçek görüntülerdir, ama tek bir grenli renge boyanır. Yalnız top ve insanlar çizgiyle öne çıkar. Çocuk da zaten bunları hatırlar: kenti değil, topun nereye gittiğini.
+t1.fr: Dans Despelote, les rues de Quito sont numérisées puis noyées dans une seule teinte granuleuse. Seuls le ballon et les gens ressortent au trait. C'est bien ce dont l'enfant se souvient : non la ville, mais où est parti le ballon.
+t1.en: In Despelote the streets of Quito are real scans washed in a single grainy colour. Only the ball and the people stand out in line. That is what a child remembers: not the city but where the ball went.
+w1: despelote
+h2.tr: Çizgi roman karesinin mantığı
+h2.fr: La logique de la case
+h2.en: The logic of the comic panel
+t2.tr: Storyteller'da aynı iki figürü önce düğün, sonra mezarlık karesine koyarsan bir trajedi olur; sırayı çevirirsen hayalet hikâyesi. Anlam, karelerin arasındaki boşlukta doğar. Sinemada kurgunun yaptığı da budur.
+t2.fr: Dans Storyteller, placez deux figures dans la case du mariage puis du cimetière : une tragédie ; inversez : une histoire de fantôme. Le sens naît entre les cases, comme au cinéma entre les plans.
+t2.en: In Storyteller put the same two figures first in a wedding panel and then in a graveyard and you have a tragedy; reverse them and it is a ghost story. Meaning is born between the panels, as it is between shots in film.
+w2: storyteller
+s.tr: Bu oyunlar tek bir "Latin Amerika tarzı" kurmaz. Ortak olan, küçük imkânla kendi yerini anlatma ısrarıdır.
+s.fr: Ces jeux ne forment pas un « style latino-américain ». Ils partagent l'obstination à dire leur lieu avec peu de moyens.
+s.en: These games do not make up a single "Latin American style". What they share is the persistence to describe their own place with small means.
+@vk-ind|vgind|2014–2024|never-alone|world|never-alone,tchia,umurangi-generation,mulaka,thunderbird-strike
+i.tr: Yerli halkların anlatıları oyunlarda uzun süre yabancıların elinde bir kostüm oldu. Bu kümede topluluklar hikâyenin ortağı, çoğu zaman da sahibidir; yaşlılar, dilciler ve sanatçılar yapımın içindedir.
+i.fr: Les récits des peuples autochtones ont longtemps servi de costume entre des mains étrangères. Ici les communautés sont partenaires, souvent propriétaires de l'histoire ; anciens, linguistes et artistes participent à la création.
+i.en: For a long time the stories of indigenous peoples were a costume in other people's hands. In this cluster the communities are partners in the story and often its owners; elders, language workers and artists take part in the making.
+d.tr: Alaska'da Cook Inlet kabile konseyi 2010'larda kendi oyun şirketini kurdu ve Never Alone'u Iñupiat anlatıcılarla yaptı. Aynı yıllarda Anişinaabe, Cree, Sámi, Māori ve Kanak sanatçılar da kendi dillerini oyuna taşıdı. Coğrafyaları uzak, soruları ortaktır: kim anlatıyor?
+d.fr: En Alaska, le conseil tribal de Cook Inlet fonde sa société de jeux et crée Never Alone avec des conteurs iñupiat. Des artistes anichinabés, cris, sames, maoris et kanak portent aussi leurs langues dans le jeu. Leurs terres sont éloignées, leur question commune : qui raconte ?
+d.en: In Alaska the Cook Inlet Tribal Council set up its own game company and made Never Alone with Iñupiat storytellers. Anishinaabe, Cree, Sámi, Māori and Kanak artists also brought their languages into games. Their lands are far apart but they share a question: who is telling the story?
+h1.tr: Anlatıcının sesi
+h1.fr: La voix du conteur
+h1.en: The storyteller's voice
+t1.tr: Never Alone'da hikâyeyi Iñupiaq dilinde bir yaşlı anlatır, ekranda kemik oyması (scrimshaw) gibi çizimler belirir. Bölümler ilerledikçe toplulukla çekilmiş kısa belgeseller açılır. Oyun böylece bir arşive dönüşür.
+t1.fr: Dans Never Alone, un ancien raconte en iñupiaq et des dessins de type scrimshaw, gravés sur os, apparaissent. En avançant, on débloque de courts documentaires tournés avec la communauté. Le jeu devient une archive.
+t1.en: In Never Alone an elder tells the story in Iñupiaq while drawings in the style of scrimshaw, carving on bone, appear. As you go on, short documentaries filmed with the community open up. The game becomes an archive.
+w1: never-alone
+h2.tr: Güncel olan da yerlidir
+h2.fr: L'autochtone est aussi actuel
+h2.en: Indigenous is also present-day
+t2.tr: Umurangi Generation geçmişte değil, yakın gelecekte geçer: elinde fotoğraf makinesi, duvarlarda grafiti vardır. Hill Agency bir kara filmdir. Yerli sanatı yalnız efsaneyle özdeşleştirmek de bir kalıptır, bu oyunlar onu kırar.
+t2.fr: Umurangi Generation ne se passe pas jadis mais dans un futur proche : un appareil photo, des graffitis aux murs. Hill Agency est un film noir. Réduire l'art autochtone à la légende est aussi un cliché, et ces jeux le brisent.
+t2.en: Umurangi Generation is not set in the past but in the near future: you have a camera and there is graffiti on the walls. Hill Agency is a film noir. To tie indigenous art only to legend is a cliché too, and these games break it.
+w2: umurangi-generation
+s.tr: Bu küme bir bölgeyi değil, bir yöntemi anlatır: hikâyeyi sahibinden dinlemek ve kararı onunla birlikte vermek.
+s.fr: Ce groupe ne décrit pas une région mais une méthode : écouter le récit de ceux à qui il appartient et décider avec eux.
+s.en: This cluster describes not a region but a method: hearing the story from those it belongs to and deciding together with them.
