@@ -8,4 +8,5 @@ def r(a,b,n=1):
 m='/* ================= boot ================= */'; r(m,open(D+'/v41.js',encoding='utf8').read()+'\n'+open(D+'/../p29/v41g.js',encoding='utf8').read()+'\n'+m)
 r("APP_VER='v40'","APP_VER='v41'"); h=h.replace('?v=40b"','?v=41"')
 t='<script src="data/kareler.js?v=41"></script>'; r(t,t+'<script src="data/sinema28.js?v=41"></script><script src="data/oyunlar29.js?v=41"></script><script src="data/sorular-oyun.js?v=41"></script>')
+h=h.replace('?v=41"','?v=41b"')
 open(R+'/index.html','w',encoding='utf8').write(h); print(len(h))

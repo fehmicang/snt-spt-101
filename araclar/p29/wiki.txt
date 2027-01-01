@@ -1,12 +1,10 @@
 pong|https://upload.wikimedia.org/wikipedia/commons/6/62/Pong_Game_Test2.gif|https://commons.wikimedia.org/wiki/File:Pong_Game_Test2.gif|CC BY 3.0|Pong Game Test.webm: pong74ls derivative work: WikiJunkie
-pong|https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pong_prototype.jpg/1280px-Pong_prototype.jpg|https://commons.wikimedia.org/wiki/File:Pong_prototype.jpg|CC BY-SA 4.0|Frmorrison
 computer-space|https://upload.wikimedia.org/wikipedia/commons/6/69/Computer_Space_-_Vintage_Computer_Fair_2006.jpg|https://commons.wikimedia.org/wiki/File:Computer_Space_-_Vintage_Computer_Fair_2006.jpg|CC BY-SA 2.0|Alex Handy
 computer-space|https://upload.wikimedia.org/wikipedia/commons/5/52/Nutting_ComputerSpace-Blue.JPG|https://commons.wikimedia.org/wiki/File:Nutting_ComputerSpace-Blue.JPG|Public domain|
 computer-space|https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Computer_Space_monitor_close-up%2C_game_powered_on_-_at_Billy%27s_Midway_Arcade_-_January_2025.jpg/1280px-Computer_Space_monitor_close-up%2C_game_powered_on_-_at_Billy%27s_Midway_Arcade_-_January_2025.jpg|https://commons.wikimedia.org/wiki/File:Computer_Space_monitor_close-up,_game_powered_on_-_at_Billy%27s_Midway_Arcade_-_January_2025.jpg|CC BY 4.0|Logg Tandy
 colossal-cave|https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Colossal_Cave_Adventure_on_VT100_terminal.jpg/1280px-Colossal_Cave_Adventure_on_VT100_terminal.jpg|https://commons.wikimedia.org/wiki/File:Colossal_Cave_Adventure_on_VT100_terminal.jpg|CC BY-SA 3.0|Autopilot
 colossal-cave|https://upload.wikimedia.org/wikipedia/commons/2/25/ADVENT_--_Crowther_Woods.png|https://commons.wikimedia.org/wiki/File:ADVENT_--_Crowther_Woods.png|Public domain|William Crowther and Don Woods
 space-invaders|https://upload.wikimedia.org/wikipedia/en/2/20/SpaceInvaders-Gameplay.gif|https://en.wikipedia.org/wiki/File:SpaceInvaders-Gameplay.gif|Fair use|
-space-invaders|https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/SPACE_INVADERS_FRENZY.jpg/1280px-SPACE_INVADERS_FRENZY.jpg|https://commons.wikimedia.org/wiki/File:SPACE_INVADERS_FRENZY.jpg|CC BY-SA 4.0|小石川人晃
 asteroids|https://upload.wikimedia.org/wikipedia/en/1/13/Asteroi1.png|https://en.wikipedia.org/wiki/File:Asteroi1.png|Fair use|
 pac-man|https://upload.wikimedia.org/wikipedia/commons/c/c0/Pac-Man_gameplay_%281x_pixel-perfect_recreation%29.png|https://commons.wikimedia.org/wiki/File:Pac-Man_gameplay_(1x_pixel-perfect_recreation).png|CC BY 3.0|Bandai Namco Entertainment America
 pac-man|https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Art_of_Video_Games_2012_%286848237506%29.jpg/1280px-The_Art_of_Video_Games_2012_%286848237506%29.jpg|https://commons.wikimedia.org/wiki/File:The_Art_of_Video_Games_2012_(6848237506).jpg|CC BY 2.0|Blake Patterson from Alexandria, VA, USA
@@ -16,7 +14,6 @@ yars-revenge|https://upload.wikimedia.org/wikipedia/en/8/85/A2600_Yars_Revenge.p
 marble-madness|https://upload.wikimedia.org/wikipedia/en/e/ec/Marblemadnessscreenshot.png|https://en.wikipedia.org/wiki/File:Marblemadnessscreenshot.png|Fair use|
 marble-madness|https://upload.wikimedia.org/wikipedia/en/1/15/MarbleMadness-diagrams.jpg|https://en.wikipedia.org/wiki/File:MarbleMadness-diagrams.jpg|Fair use|
 tetris|https://upload.wikimedia.org/wikipedia/en/0/0b/Tetris_%28Elektronika_60%29_screenshot.png|https://en.wikipedia.org/wiki/File:Tetris_(Elektronika_60)_screenshot.png|Fair use|Alexey Pajitnov
-tetris|https://upload.wikimedia.org/wikipedia/commons/9/96/Tetr9999.jpg|https://commons.wikimedia.org/wiki/File:Tetr9999.jpg|CC0|Александр Рыбак
 another-world|https://upload.wikimedia.org/wikipedia/en/8/81/Megadrive_another_world.png|https://en.wikipedia.org/wiki/File:Megadrive_another_world.png|Fair use|
 another-world|https://upload.wikimedia.org/wikipedia/en/2/23/Out_Of_This_World_-_Amiga.png|https://en.wikipedia.org/wiki/File:Out_Of_This_World_-_Amiga.png|Fair use|
 the-neverhood|https://upload.wikimedia.org/wikipedia/en/1/12/The_Neverhood_-_box_art.jpg|https://en.wikipedia.org/wiki/File:The_Neverhood_-_box_art.jpg|Fair use|
