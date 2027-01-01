@@ -215,7 +215,7 @@ for g in NG:
 for g in NG:
     for x in games[g]:
         w=EW[x]; tk=TK[x]
-        if main[x]!=g or not w.get('img') or tk in ('vg-3d','vg-poly','vg-txt','vg-snd'): continue
+        if main[x]!=g or not w.get('img') or w.get('ti') or tk in ('vg-3d','vg-poly','vg-txt','vg-snd'): continue
         pool=[k for k in T if k!=tk and k not in T[tk][2] and k not in ('vg-snd','vg-txt')]
         if len(pool)<3: pool=[k for k in T if k!=tk and k not in T[tk][2]]
         a,o=opts(tk,R.sample(pool,3),lambda k,lg:T[k][0][LG.index(lg)])

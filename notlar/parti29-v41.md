@@ -1,6 +1,6 @@
 # Parti 29 (v41): video oyunları
 
-193 oyun, 20 küme (`vk-*`), 777 soru (`vg-01`..`vg-09`), 135 yeni kişi. Dal: "Anlatı ve etkileşim" > Video oyunları.
+193 oyun, 20 küme (`vk-*`), 767 soru (`vg-01`..`vg-09`), 135 yeni kişi. Dal: "Anlatı ve etkileşim" > Video oyunları.
 
 - Kaynak: `araclar/p29/` (g1-g4.txt oyunlar, c1-c2.txt küme metinleri, groups29.py gruplar/komşular/teknikler/ülkeler, qhand29.txt elle yazılan 60 soru, steam1-2.txt + wiki.txt görsel adresleri, v41g.js motor eki, t29.js test).
 - Derleme sırası: `p28/build28.py` → `p29/build29.py` → `p28/apply28.py` (v41.js + v41g.js).
