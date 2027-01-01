@@ -1,0 +1,96 @@
+@ck-cam|camcin|1927–2015|barry-lyndon|world|black-narcissus,the-conformist,barry-lyndon,days-of-heaven,i-am-cuba
+i.tr: Görüntü yönetmeni, yönetmenin düşüncesini ışığa çeviren kişidir. Merceği, filmin duyarlılığını, kamera hareketini ve rengi o seçer. Fransızcada ona chef opérateur ya da directeur de la photographie denir. Bu kümede sorular yönetmeni değil onu sorar.
+i.fr: Le chef opérateur, ou directeur de la photographie, traduit en lumière l'idée du réalisateur. Il choisit l'objectif, la sensibilité du film, le mouvement et la couleur. Dans ce groupe, les questions portent sur lui et non sur le réalisateur.
+i.en: The cinematographer turns the director's idea into light: the lens, the film stock, the camera movement and the colour are their choices. In French they are called chef opérateur or directeur de la photographie. In this cluster the questions ask about them, not the director.
+d.tr: Gregg Toland 1941'de ön ve arka planı aynı anda net tutan derin odağı ünlendirdi. Jack Cardiff, Technicolor'ı Vermeer ve Caravaggio'ya bakarak kullandı. Raoul Coutard ve Subrata Mitra doğal ışığı ve yansıyan ışığı tercih etti. Her teknik, hangi duygunun görünür olacağına dair bir karardır.
+d.fr: En 1941, Gregg Toland rend célèbre la grande profondeur de champ, nette du premier plan au fond. Jack Cardiff règle le Technicolor en regardant Vermeer et Caravage. Raoul Coutard et Subrata Mitra préfèrent la lumière naturelle ou réfléchie. Chaque technique décide de l'émotion qui deviendra visible.
+d.en: In 1941 Gregg Toland made deep focus famous, sharp from foreground to background. Jack Cardiff used Technicolor with an eye on Vermeer and Caravaggio. Raoul Coutard and Subrata Mitra preferred natural or bounced light. Each technique decides which feeling becomes visible.
+h1.tr: Işık nereden geliyor?
+h1.fr: D'où vient la lumière ?
+h1.en: Where does the light come from?
+t1.tr: Bir kareye bakarken önce ışığın kaynağını ara. Barry Lyndon'da yalnız mumlar yanar, çünkü mercek olağanüstü ışık toplar. Cennet Günleri'nde güneş batmıştır ama gökyüzü hâlâ aydınlıktır: gölgesiz, yumuşak ve kısa süren bu ana "altın saat" ya da "büyülü saat" denir.
+t1.fr: Devant un plan, cherche d'abord la source. Dans Barry Lyndon, seules les bougies éclairent, grâce à un objectif très lumineux. Dans Les Moissons du ciel, le soleil est couché mais le ciel reste clair : ce bref moment doux, sans ombres, s'appelle « l'heure magique ».
+t1.en: When you look at a frame, first find the source. In Barry Lyndon only candles burn, because the lens gathers so much light. In Days of Heaven the sun has set but the sky is still bright: this short, soft, shadowless moment is called "magic hour".
+w1: barry-lyndon
+h2.tr: Kamera neden hareket eder?
+h2.fr: Pourquoi la caméra bouge-t-elle ?
+h2.en: Why does the camera move?
+t2.tr: Ben Küba'da kamera elden ele geçirildi ve kablolarla sokağın üstünden uçuruldu: kalabalığın içinde olma duygusu verir. Son Umut'ta kesme yokmuş gibi görünen plan, seyirciye kaçacak yer bırakmaz. Duran kamera ise çoğu kez karakterin sıkıştığını söyler.
+t2.fr: Dans Soy Cuba, la caméra passe de main en main et file sur des câbles au-dessus de la rue : on est dans la foule. Dans Les Fils de l'homme, le plan sans coupe apparente ne laisse aucune issue. Une caméra immobile dit souvent qu'un personnage est coincé.
+t2.en: In I Am Cuba the camera was passed from hand to hand and flown over the street on cables: we are inside the crowd. In Children of Men the seemingly uncut shot leaves no way out. A still camera often tells us a character is trapped.
+w2: i-am-cuba
+s.tr: Bir filmi hatırladığında aklına gelen ilk kare, çoğu kez adını bilmediğin bir görüntü yönetmeninin kararıdır. Artık birkaçının adını biliyorsun.
+s.fr: La première image qui revient d'un film est souvent la décision d'un chef opérateur dont on ignore le nom. Tu en connais maintenant quelques-uns.
+s.en: The first image you remember from a film is often the decision of a cinematographer whose name you do not know. Now you know a few.
+@ck-edit|editcin|1929–2015|mad-max-fury-road|world|rope,all-that-jazz,memento,jfk,mad-max-fury-road
+i.tr: Kurgucu, saatlerce çekimden filmin gerçek süresini, sırasını ve nabzını çıkarır. Kurgu sessiz dönemden beri kadınların çok çalıştığı bir alandır: Yelizaveta Svilova, Dede Allen, Verna Fields, Thelma Schoonmaker, Margaret Sixel. Bu kümede sorular kurgucuyu sorar.
+i.fr: À partir d'heures de rushes, le monteur ou la monteuse trouve la durée, l'ordre et le pouls du film. Dès le muet, beaucoup de femmes exercent ce métier : Elizaveta Svilova, Dede Allen, Verna Fields, Thelma Schoonmaker, Margaret Sixel. Ici, les questions portent sur le montage.
+i.en: From hours of footage the editor finds the film's length, order and pulse. Since the silent era many women have worked in editing: Yelizaveta Svilova, Dede Allen, Verna Fields, Thelma Schoonmaker, Margaret Sixel. In this cluster the questions ask about the editor.
+d.tr: 1967'de Dede Allen, Bonnie ve Clyde'da sesi görüntüden önce başlattı ve geçişleri sertleştirdi; Hollywood kurgusu o günden sonra hızlandı. 1990'larda bilgisayarda kurgu, binlerce kesmeyi denemeyi kolaylaştırdı. Hız tek başına beceri değildir: seyircinin gözünün nerede olduğunu bilmek gerekir.
+d.fr: En 1967, Dede Allen fait entendre le son avant l'image dans Bonnie et Clyde et durcit les transitions ; Hollywood accélère. Dans les années 1990, l'ordinateur permet d'essayer des milliers de coupes. La vitesse ne suffit pas : il faut savoir où se trouve l'œil du spectateur.
+d.en: In 1967 Dede Allen let sound start before the picture in Bonnie and Clyde and made transitions harder; Hollywood editing sped up. In the 1990s computers made it easy to try thousands of cuts. Speed alone is not skill: you must know where the viewer's eye is.
+h1.tr: Gözün nerede olduğunu bilmek
+h1.fr: Savoir où est l'œil
+h1.en: Knowing where the eye is
+t1.tr: Öfkeli Yollar'da ortalama plan iki üç saniyeden kısadır ama seyirci kaybolmaz, çünkü önemli olan her zaman karenin ortasındadır. Margaret Sixel yaklaşık 480 saatlik çekimle çalıştı. Göz aranmadan bulduğu için hız yormaz.
+t1.fr: Dans Fury Road, un plan dure en moyenne moins de trois secondes, mais on ne se perd pas : l'essentiel est toujours au centre. Margaret Sixel travailla à partir d'environ 480 heures d'images. L'œil trouve sans chercher, la vitesse ne fatigue pas.
+t1.en: In Fury Road the average shot lasts under three seconds, yet we do not get lost because what matters is always in the centre. Margaret Sixel worked from some 480 hours of footage. The eye finds without searching, so speed does not tire.
+w1: mad-max-fury-road
+h2.tr: Zamanın sırasını bozmak
+h2.fr: Défaire l'ordre du temps
+h2.en: Breaking the order of time
+t2.tr: Akıl Defteri'nde sahneler geriye doğru dizilir, böylece biz de kahraman gibi az önce ne olduğunu bilmeyiz. Şimdi Bakma'da kesmeler geleceği kısa bir an gösterir ama anlamını sonra kavrarız. Ayna'da sıra, olayların değil duyguların sırasıdır.
+t2.fr: Dans Memento, les scènes remontent le temps : comme le héros, nous ignorons ce qui vient d'arriver. Dans Ne vous retournez pas, le montage laisse voir l'avenir un instant, compris plus tard. Dans Le Miroir, l'ordre est celui des émotions.
+t2.en: In Memento scenes run backwards, so like the hero we do not know what has just happened. In Don't Look Now cuts give a glimpse of the future that we understand only later. In Mirror the order is that of feelings, not events.
+w2: memento
+s.tr: Kurgu, sinemanın en görünmez sanatıdır: iyi yapıldığında yalnızca hikâyeyi hatırlarsın. Dikkat edersen kesmenin yerini de duymaya başlarsın.
+s.fr: Le montage est l'art le plus invisible du cinéma : réussi, il ne laisse que l'histoire. En y prêtant attention, on commence à entendre où tombe la coupe.
+s.en: Editing is cinema's most invisible art: done well, you remember only the story. Pay attention and you start to hear where the cut falls.
+@ck-score|scorecin|1938–2013|elevator-to-the-gallows|world|alexander-nevsky,forbidden-planet,elevator-to-the-gallows,once-upon-a-time-in-the-west,koyaanisqatsi
+i.tr: Film müziği yalnızca duyguyu altını çizerek söylemez; mekân kurar, zamanı uzatır, bazen görüntüye karşı çıkar. Besteciler görüntü bitince çalışır ama kimi zaman müzik önce gelir. Bu kümede sorular yönetmeni değil, besteciyi ve sesi sorar.
+i.fr: La musique de film ne se contente pas de souligner l'émotion : elle crée un lieu, étire le temps, contredit parfois l'image. Le compositeur travaille d'ordinaire après le tournage, mais la musique peut venir d'abord. Ici, les questions portent sur la musique et le son.
+i.en: Film music does not only underline emotion: it builds a place, stretches time and sometimes argues with the image. Composers usually work after the shoot, but now and then the music comes first. In this cluster the questions ask about the composer and the sound.
+d.tr: 1930'larda Hollywood geç Romantik orkestrayı seçti. 1950'lerde Bernard Herrmann küçük ve tuhaf çalgı gruplarıyla, Barron'lar elektronik devrelerle başka yollar açtı. Morricone ıslık, kırbaç ve elektrogitar kullandı. Takemitsu ise geleneksel çalgıları ve sessizliği aynı değerde saydı.
+d.fr: Dans les années 1930, Hollywood choisit l'orchestre postromantique. Dans les années 1950, Bernard Herrmann, avec des formations réduites et étranges, et les Barron, avec des circuits électroniques, ouvrent d'autres voies. Morricone emploie sifflet, fouet et guitare électrique. Takemitsu donne au silence la valeur d'un instrument.
+d.en: In the 1930s Hollywood chose the late-Romantic orchestra. In the 1950s Bernard Herrmann, with small odd ensembles, and the Barrons, with electronic circuits, opened other paths. Morricone used whistling, whips and electric guitar. Takemitsu gave silence the same value as traditional instruments.
+h1.tr: Doğaçlama bir gece
+h1.fr: Une nuit d'improvisation
+h1.en: One night of improvisation
+t1.tr: Aralık 1957'de Miles Davis ve dört müzisyen, Paris'te bir stüdyoda İdam Sehpası'nın sahnelerini izleyerek çaldı. Yazılı parça neredeyse yoktu. Jeanne Moreau'nun gece yürüyüşünü taşıyan trompet, filmin iç sesi oldu.
+t1.fr: En décembre 1957, Miles Davis et quatre musiciens jouent dans un studio parisien en regardant les scènes d'Ascenseur pour l'échafaud. Presque rien n'est écrit. La trompette qui suit Jeanne Moreau dans la nuit devient la voix intérieure du film.
+t1.en: In December 1957 Miles Davis and four musicians played in a Paris studio while watching scenes from Elevator to the Gallows. Almost nothing was written down. The trumpet that follows Jeanne Moreau through the night became the film's inner voice.
+w1: elevator-to-the-gallows
+h2.tr: Ses tasarımı: dinlemenin filmi
+h2.fr: Le design sonore : un film sur l'écoute
+h2.en: Sound design: a film about listening
+t2.tr: Konuşma'da Walter Murch tek bir cümlenin vurgusunu değiştirerek bütün öyküyü ters çevirdi. Birkaç yıl sonra Kıyamet'teki çalışması için sound designer unvanı kullanıldı. Ses artık görüntünün eki değil, anlatının kendisidir.
+t2.fr: Dans Conversation secrète, Walter Murch retourne toute l'histoire en déplaçant l'accent d'une seule phrase. Quelques années plus tard, son travail sur Apocalypse Now lui vaut le titre de sound designer. Le son n'est plus un ajout : il raconte.
+t2.en: In The Conversation Walter Murch turned the whole story round by shifting the stress in one sentence. A few years later his work on Apocalypse Now was credited as sound design. Sound is no longer an extra to the picture: it tells the story.
+w2: the-conversation
+s.tr: Bir sahneyi bir kez sesi kapalı, bir kez gözün kapalı izle. İkincisinde daha çok şey anlıyorsan, film müziği ve ses işini yapmıştır.
+s.fr: Regarde une scène sans le son, puis écoute-la les yeux fermés. Si la seconde fois t'en dit plus, la musique et le son ont fait leur travail.
+s.en: Watch a scene once with the sound off and once with your eyes closed. If the second tells you more, music and sound have done their job.
+@ck-set|setcin|1920–2014|the-red-shoes|world|l-inhumaine,the-red-shoes,brazil,dogville,the-grand-budapest-hotel
+i.tr: Yapım tasarımcısı filmin dünyasını kurar: mekân, renk, eşya, doku. Unvan 1939'da Rüzgâr Gibi Geçti için William Cameron Menzies'e verildi; Fransızcada chef décorateur denir. Bu işi mimarlar, ressamlar ve grafik tasarımcılar da yaptı. Sorular bu kümede onları sorar.
+i.fr: Le chef décorateur bâtit le monde du film : espace, couleur, objets, matières. Le titre de production designer est créé en 1939 pour William Cameron Menzies sur Autant en emporte le vent. Architectes, peintres et graphistes ont exercé ce métier. Ici, les questions portent sur eux.
+i.en: The production designer builds the world of the film: space, colour, objects, texture. The title was created in 1939 for William Cameron Menzies on Gone with the Wind. Architects, painters and graphic designers have done the job. In this cluster the questions ask about them.
+d.tr: 1920'lerde modern mimarlar sinemayı bir sergi salonu gibi gördü: Mallet-Stevens'in cepheleri çoğu Parisliye ilk kez bir filmde göründü. Ressam Hein Heckroth baleyi yüzlerce eskizle tasarladı. Bugün maket, boyalı arka plan ve dijital uzantı çoğu kez aynı karede birleşir.
+d.fr: Dans les années 1920, des architectes modernes voient le cinéma comme une salle d'exposition : beaucoup découvrent les façades de Mallet-Stevens à l'écran. Le peintre Hein Heckroth prépare un ballet par des centaines d'esquisses. Aujourd'hui, maquettes, toiles peintes et extensions numériques se mêlent dans la même image.
+d.en: In the 1920s modern architects saw cinema as an exhibition hall: many Parisians first met Mallet-Stevens's façades on screen. The painter Hein Heckroth prepared a ballet with hundreds of sketches. Today models, painted backdrops and digital extensions often meet in one frame.
+h1.tr: Renkle mekân kurmak
+h1.fr: Bâtir l'espace par la couleur
+h1.en: Building space with colour
+t1.tr: Greenaway'in lokantasında her odanın bir rengi vardır ve giysiler kapıdan geçerken değişir. Suspiria'da renkli ışık duvarları ete dönüştürür. Anderson'da pembe otel, 1930'ların masalını; turuncu ve kahverengi lobi, 1960'ların yorgunluğunu anlatır.
+t1.fr: Dans le restaurant de Greenaway, chaque salle a sa couleur et les robes changent en passant la porte. Dans Suspiria, la lumière colorée donne chair aux murs. Chez Anderson, l'hôtel rose raconte la fable des années 1930, le hall orange et brun la fatigue des années 1960.
+t1.en: In Greenaway's restaurant each room has a colour and dresses change as they pass the door. In Suspiria coloured light turns walls into flesh. In Anderson the pink hotel tells the fable of the 1930s, the orange and brown lobby the tiredness of the 1960s.
+w1: the-grand-budapest-hotel
+h2.tr: Duvarsız kasaba
+h2.fr: Une ville sans murs
+h2.en: A town without walls
+t2.tr: Dogville'de evler yere çizilmiştir; kapı yoktur ama kapı sesi vardır. Seyirci hem evin içini hem dışındaki suskun komşuları aynı anda görür. Dekoru azaltmak burada bir tasarruf değil, suç ortaklığını görünür kılan bir tasarım kararıdır.
+t2.fr: Dans Dogville, les maisons sont dessinées au sol ; pas de porte, mais on l'entend. On voit à la fois l'intérieur et les voisins qui se taisent. Réduire le décor n'est pas une économie : c'est un choix qui rend la complicité visible.
+t2.en: In Dogville houses are drawn on the floor; there is no door, but we hear it. We see the inside of a house and the silent neighbours outside at once. Stripping the set is not thrift here but a design decision that makes complicity visible.
+w2: dogville
+s.tr: Dekor arka plan değildir: karakterin nasıl yaşadığını, neye inandığını ve nereye sıkıştığını tek kelime etmeden söyler.
+s.fr: Le décor n'est pas un fond : il dit sans un mot comment vit un personnage, ce qu'il croit et où il est enfermé.
+s.en: The set is not a background: without a word it says how a character lives, what they believe and where they are trapped.

@@ -1,0 +1,168 @@
+@ck-par|parallel|1955–1982|jalsaghar|asia|jalsaghar,the-cloud-capped-star,garm-hava,ankur,the-rat-trap
+i.tr: Paralel sinema, Hindistan'da şarkılı popüler filmlerin yanında ilerleyen gerçekçi ve edebî sinemadır. 1955'te Pather Panchali ile dünyaya açıldı. 1960'ların sonunda devletin Film Finance Corporation kredileri genç yönetmenlere küçük bütçeli filmler çekme olanağı verdi.
+i.fr: Le cinéma parallèle est le cinéma indien réaliste et littéraire qui avance à côté des films chantés populaires. Pather Panchali le révèle au monde en 1955. À la fin des années 1960, les prêts publics de la Film Finance Corporation permettent à de jeunes auteurs de tourner à petit budget.
+i.en: Parallel cinema is the realistic, literary Indian cinema that runs alongside popular song films. Pather Panchali showed it to the world in 1955. In the late 1960s loans from the state Film Finance Corporation let young directors make low-budget films.
+d.tr: Hareket tek bir kente ait değildir. Bengal'de bölünmenin göçmenleri, Bombay'da kast düzeni, Kerala'da çöken feodal evler anlatıldı. Kimi yönetmen gerçekçiliği seçti, Mani Kaul gibi kimileri de öyküyü neredeyse durdurdu. Filmler Hintçenin yanında Bengalce, Malayalam ve başka dillerde çekildi.
+d.fr: Le mouvement n'appartient pas à une seule ville. Au Bengale on filme les réfugiés de la partition, à Bombay l'ordre des castes, au Kerala les demeures féodales qui s'écroulent. Certains choisissent le réalisme ; d'autres, comme Mani Kaul, arrêtent presque le récit. On tourne en bengali, en malayalam et en d'autres langues, pas seulement en hindi.
+d.en: The movement does not belong to one city. Bengal filmed the refugees of partition, Bombay the caste order, Kerala its crumbling feudal houses. Some directors chose realism; others, like Mani Kaul, almost stopped the story. Films were made in Bengali, Malayalam and other languages, not only Hindi.
+h1.tr: Gerçek mekân, gerçek dil
+h1.fr: Lieux réels, langues réelles
+h1.en: Real places, real languages
+t1.tr: Filmler stüdyo yerine köylerde ve eski konaklarda çekilir, oyuncular yöresel dillerini konuşur. Işık çoğu zaman pencereden gelen doğal ışıktır. Şarkı varsa öykünün içinden doğar, araya giren bir gösteri değildir.
+t1.fr: On tourne dans les villages et les vieilles demeures plutôt qu'en studio, et les acteurs parlent la langue du lieu. La lumière vient souvent de la fenêtre. S'il y a un chant, il naît du récit et n'est pas un numéro ajouté.
+t1.en: Films are shot in villages and old houses rather than studios, and the actors speak the local language. Light often comes from the window. If there is a song, it grows out of the story and is not an added number.
+w1: ankur
+h2.tr: Ev, bir toplumun modelidir
+h2.fr: La maison, modèle d'une société
+h2.en: The house as a model of society
+t2.tr: Birçok filmde çöken bir ev, çöken bir düzeni anlatır: avizesi sallanan konser salonu, fare dolu kiler, boşaltılan aile konağı. Kamera koridorlarda ve avlularda kalır; dış dünyanın değişimi kapıdan giren seslerle duyulur.
+t2.fr: Dans beaucoup de films, une maison qui tombe raconte un ordre qui s'effondre : salon au lustre vacillant, réserve infestée de rats, demeure familiale vidée. La caméra reste dans les couloirs et les cours ; le changement du monde s'entend à la porte.
+t2.en: In many films a falling house tells of a falling order: a music hall with a swaying chandelier, a storeroom full of rats, a family mansion emptied out. The camera stays in corridors and courtyards; change in the world is heard at the door.
+w2: the-rat-trap
+s.tr: Paralel sinema, popüler Hint sinemasının karşıtı değil komşusudur: aynı ülkeyi dekor yerine gerçek evlerden, yıldız yerine sıradan insanlardan anlatır.
+s.fr: Le cinéma parallèle est le voisin du cinéma populaire indien plus que son contraire : il raconte le même pays depuis de vraies maisons et des gens ordinaires.
+s.en: Parallel cinema is the neighbour of popular Indian film rather than its opposite: it tells of the same country through real houses and ordinary people.
+@ck-bom|bomcin|1951–1975|awaara|asia|awaara,mother-india,pyaasa,mughal-e-azam,sholay
+i.tr: 1947'deki bağımsızlıktan sonra Bombay, dünyanın en üretken film kentlerinden biri oldu. Filmler şarkı, dans, güldürü ve melodramı tek gösteride topladı. Bu bir akım değil, yıldızların, bestecilerin ve büyük stüdyoların kurduğu bir üretim sistemidir.
+i.fr: Après l'indépendance de 1947, Bombay devient l'une des villes de cinéma les plus productives du monde. Ses films réunissent chant, danse, comédie et mélodrame. Ce n'est pas un courant, mais un système fondé sur les vedettes, les compositeurs et les grands studios.
+i.en: After independence in 1947 Bombay became one of the most productive film cities in the world. Its films gathered song, dance, comedy and melodrama in one show. It is not a movement but a system built on stars, composers and big studios.
+d.tr: 1950'ler bu sistemin altın çağı sayılır. Raj Kapoor, Mehboob Khan, Bimal Roy ve Guru Dutt yoksulluğu, kadınların yükünü ve sanatçının yalnızlığını büyük seyirciye anlattı. 1970'lerde tempo değişti: Sholay gibi filmler western ve aksiyonu işin içine kattı, "öfkeli genç adam" kahramanı doğdu.
+d.fr: Les années 1950 passent pour l'âge d'or du système. Raj Kapoor, Mehboob Khan, Bimal Roy et Guru Dutt parlent au grand public de pauvreté, du fardeau des femmes et de la solitude de l'artiste. Dans les années 1970, le rythme change : Sholay y mêle western et action, et naît le héros du « jeune homme en colère ».
+d.en: The 1950s are seen as the system's golden age. Raj Kapoor, Mehboob Khan, Bimal Roy and Guru Dutt spoke to mass audiences about poverty, women's burdens and the loneliness of the artist. In the 1970s the pace changed: films like Sholay brought in the western and action, and the "angry young man" was born.
+h1.tr: Şarkı ne işe yarar?
+h1.fr: À quoi sert la chanson ?
+h1.en: What is the song for?
+t1.tr: Şarkı, söylenemeyeni söyler: aşkı, utancı, isyanı. Sahne mantığı bir anda askıya alınır, mekân ve giysi değişebilir. Oyuncular çoğu zaman playback sanatçılarının sesine dudak uydurur; Lata Mangeshkar gibi sesler yıldızlar kadar ünlüydü.
+t1.fr: La chanson dit l'indicible : l'amour, la honte, la révolte. La logique de la scène se suspend, lieux et costumes peuvent changer. Les acteurs miment souvent la voix de chanteurs de playback ; Lata Mangeshkar était aussi célèbre que les vedettes.
+t1.en: The song says what cannot be said: love, shame, revolt. The logic of the scene is suspended and place and costume may change. Actors usually mime to playback singers; voices like Lata Mangeshkar's were as famous as the stars.
+w1: pyaasa
+h2.tr: Dekor ve ışıkla ölçek kurmak
+h2.fr: L'échelle par le décor et la lumière
+h2.en: Scale through sets and light
+t2.tr: Yüzlerce aynayla kaplı saray salonu, bulutlar arasında merdiven, geniş perde için kurulan boş stüdyo: dekor duygunun boyunu büyütür. Siyah beyaz filmlerde tek bir ışık huzmesi, oyuncuyu kalabalıktan ayırmaya yeter.
+t2.fr: Salle de palais couverte de miroirs, escalier dans les nuages, studio vide pensé pour l'écran large : le décor agrandit l'émotion. En noir et blanc, un seul rayon suffit à isoler l'acteur de la foule.
+t2.en: A palace hall covered in mirrors, a staircase in the clouds, an empty studio made for the wide screen: the set enlarges the emotion. In black and white a single beam is enough to part an actor from the crowd.
+w2: mughal-e-azam
+s.tr: Bombay sineması gerçekçi olmadığı için değil, duyguyu şarkı ve dekorla büyüttüğü için etkilidir. Düşünmeden geçilen bir şarkı, filmin asıl cümlesi olabilir.
+s.fr: Le cinéma de Bombay touche parce qu'il agrandit l'émotion par le chant et le décor, non par le réalisme. La chanson est souvent la vraie phrase du film.
+s.en: Bombay cinema moves us because it enlarges feeling through song and set, not through realism. The song is often the film's real sentence.
+@ck-kor|korcin|1960–2019|the-housemaid|asia|the-housemaid,mandala,seopyeonje,poetry,why-has-bodhi-dharma-left-for-the-east
+i.tr: Güney Kore sineması 1960'ta, kısa bir özgürlük aralığında Hizmetçi ve Başıboş Kurşun gibi filmlerle parladı. Askerî yönetimin sansürü onu uzun süre daralttı. 1990'larda demokrasiyle birlikte yeni bir kuşak geldi; 2019'da Parazit Altın Palmiye'yi aldı.
+i.fr: Le cinéma sud-coréen brille vers 1960, dans une brève éclaircie, avec La Servante et La Balle perdue. La censure militaire le bride longtemps. Avec la démocratie, une nouvelle génération arrive dans les années 1990 ; en 2019, Parasite reçoit la Palme d'or.
+i.en: South Korean cinema shone around 1960, in a brief opening, with The Housemaid and Aimless Bullet. Military censorship held it back for years. With democracy a new generation came in the 1990s, and in 2019 Parasite won the Palme d'Or.
+d.tr: Im Kwon-taek, yüzden fazla film çekmiş bir stüdyo yönetmeniyken Mandala ile geleneksel kültüre yöneldi. Bugünün yönetmenleri tür kalıplarını sever ama bozar: polisiye çözülmez, intikam rahatlatmaz. Jeong Jae-eun ve Kim Bora gibi kadın yönetmenler büyümeyi küçük ayrıntılardan anlatır.
+d.fr: Im Kwon-taek, réalisateur de studio auteur de plus de cent films, se tourne avec Mandala vers la culture traditionnelle. Les cinéastes d'aujourd'hui aiment les genres mais les dérèglent : l'enquête n'aboutit pas, la vengeance ne soulage pas. Jeong Jae-eun et Kim Bora racontent l'adolescence par de petits détails.
+d.en: Im Kwon-taek, a studio director with more than a hundred films, turned to traditional culture with Mandala. Today's directors love genre but upset it: the case is not solved, revenge brings no relief. Jeong Jae-eun and Kim Bora tell of growing up through small details.
+h1.tr: Merdiven ve kat: sınıfın haritası
+h1.fr: L'escalier, carte des classes
+h1.en: Stairs as a map of class
+t1.tr: Hizmetçi'de iki katlı ev orta sınıfın gururudur; tehlike de o merdivenden iner. Altmış yıl sonra Parazit aynı düşünceyi büyütür: zenginler tepede, yoksullar yarı bodrumda yaşar. Mimari, diyalog olmadan toplumsal düzeni gösterir.
+t1.fr: Dans La Servante, la maison à étage fait la fierté d'une famille moyenne, et le danger descend par l'escalier. Soixante ans après, Parasite agrandit l'idée : les riches en haut, les pauvres en demi-sous-sol. L'architecture montre l'ordre social sans dialogue.
+t1.en: In The Housemaid the two-storey house is a middle-class family's pride, and danger comes down its stairs. Sixty years later Parasite enlarges the idea: the rich on the hill, the poor in a semi-basement. Architecture shows the social order without dialogue.
+w1: the-housemaid
+h2.tr: Pansori ve "han" duygusu
+h2.fr: Le pansori et le « han »
+h2.en: Pansori and the feeling of "han"
+t2.tr: Pansori, bir şarkıcı ve bir davulcuyla saatler sürebilen anlatı şarkısıdır. Seopyeonje'de bir aile yol boyunca şarkı söylerken kamera tek planda onları bekler. Korecede "han", boşalamayan eski bir acıyı anlatır ve bu sinemada sık duyulur.
+t2.fr: Le pansori est un récit chanté de plusieurs heures, pour une voix et un tambour. Dans La Chanteuse de pansori, une famille marche en chantant et la caméra l'attend en un seul plan. Le « han », chagrin ancien qui ne se vide pas, traverse ce cinéma.
+t2.en: Pansori is sung storytelling that can last for hours, for one singer and one drum. In Seopyeonje a family walks along singing while the camera waits in a single shot. "Han" means an old sorrow that cannot be let out, and it runs through this cinema.
+w2: seopyeonje
+s.tr: Kore sineması, sınıf farkını ve tarihî acıyı tanıdık türlerin içine saklar. Güldüğün bir sahne birkaç dakika sonra seni suçlu hissettirebilir.
+s.fr: Le cinéma coréen glisse les écarts de classe et la douleur historique dans des genres familiers. On rit, puis on se sent coupable quelques minutes après.
+s.en: Korean cinema hides class and historical pain inside familiar genres. You laugh at a scene and feel guilty a few minutes later.
+@ck-hk|hkcin|1966–2000|a-touch-of-zen|asia|come-drink-with-me,a-touch-of-zen,police-story,days-of-being-wild,a-better-tomorrow
+i.tr: Hong Kong, küçük bir kentken Asya'nın en büyük film merkezlerinden biri oldu. 1960'larda Shaw Brothers stüdyosu kılıç filmlerini, 1970'lerde kung fuyu yaydı. 1979'dan sonra televizyondan ve yurt dışındaki okullardan gelen Yeni Dalga, kentin kendisini konu aldı.
+i.fr: Petite par la taille, Hong Kong devient l'un des grands centres de cinéma d'Asie. Les studios Shaw diffusent le film de sabre dans les années 1960, le kung-fu dans les années 1970. Après 1979, une Nouvelle Vague venue de la télévision et d'écoles étrangères prend la ville pour sujet.
+i.en: Small as it is, Hong Kong became one of Asia's great film centres. The Shaw Brothers studio spread swordplay films in the 1960s and kung fu in the 1970s. After 1979 a New Wave from television and foreign film schools took the city itself as its subject.
+d.tr: Bu sinemada hareket anlatının kendisidir. King Hu dövüşü operadan, Jackie Chan sessiz güldürüden öğrendi; John Woo silahlı çatışmayı baleye benzetti. 1984'te kentin 1997'de Çin'e döneceği açıklanınca filmlere bir saat sesi girdi: yitip giden zaman, ayrılık ve kimlik sorusu.
+d.fr: Ici, le mouvement est le récit même. King Hu apprend le combat de l'opéra, Jackie Chan du burlesque muet ; John Woo rapproche la fusillade du ballet. En 1984, on annonce le retour à la Chine pour 1997 : une horloge se met à battre dans les films, temps perdu, séparation, identité.
+d.en: Here movement is the story itself. King Hu learned fighting from opera, Jackie Chan from silent comedy; John Woo brought the gunfight close to ballet. In 1984 the return to China in 1997 was announced and a clock began to tick in the films: lost time, parting, identity.
+h1.tr: Dövüş nasıl kurulur?
+h1.fr: Comment construire un combat ?
+h1.en: How is a fight built?
+t1.tr: King Hu hareketin tamamını göstermez: sıçrayışın başını ve sonunu gösterir, arayı göz tamamlar. Trambolinler gizlenir, vuruşlar vurmalı çalgılara uyar. Lau Kar-leung ise uzun ve geniş planlarla hareketin gerçekten yapıldığını gösterir.
+t1.fr: King Hu ne montre pas tout le geste : le départ et l'arrivée d'un saut, l'œil fait le reste. Les trampolines sont cachés, les coups suivent les percussions. Lau Kar-leung, lui, prouve par des plans longs et larges que le geste est vrai.
+t1.en: King Hu does not show the whole move: the start and the end of a leap, and the eye fills the rest. Trampolines are hidden and blows follow the percussion. Lau Kar-leung instead uses long, wide shots to prove the move is real.
+w1: a-touch-of-zen
+h2.tr: 1997'yi bekleyen kent
+h2.fr: Une ville qui attend 1997
+h2.en: A city waiting for 1997
+t2.tr: Devirden önceki filmlerde saatler, takvimler ve verilen sözler önemlidir. Hayaletler eski kenti arar, gençler gideceği yeri bilmez. Boat People savaş sonrası Vietnam'ı anlatır ama Hong Kong seyircisi onu kendi geleceği için bir soru olarak da izledi.
+t2.fr: Avant la rétrocession, horloges, calendriers et promesses comptent. Des fantômes cherchent l'ancienne ville, des jeunes ne savent où aller. Boat People raconte le Vietnam d'après-guerre, mais le public local y lut aussi une question sur son propre avenir.
+t2.en: Before the handover, clocks, calendars and promises matter. Ghosts look for the old city and the young do not know where to go. Boat People is about post-war Vietnam, but local audiences also read it as a question about their own future.
+w2: made-in-hong-kong
+s.tr: Hong Kong sineması hızıyla ünlüdür ama konusu çoğu kez zamandır: biten bir dönem, kaçan bir an, tutulamayan bir söz.
+s.fr: On connaît le cinéma de Hong Kong pour sa vitesse, mais son sujet est souvent le temps : une époque qui finit, un instant manqué, une promesse non tenue.
+s.en: Hong Kong cinema is famous for speed, but its subject is often time: an era ending, a moment missed, a promise not kept.
+@ck-jnw|japnw|1960–1969|woman-in-the-dunes|asia|cruel-story-of-youth,woman-in-the-dunes,branded-to-kill,funeral-parade-of-roses,double-suicide
+i.tr: Japon Yeni Dalgası ilginç biçimde stüdyonun içinden doğdu. 1960'ta Shochiku, seyirci kaybını durdurmak için Oshima ve Shinoda gibi genç asistanlara yönetmenlik verdi. Kısa sürede stüdyoyla bozuştular ve çoğu kendi şirketini kurdu.
+i.fr: La Nouvelle Vague japonaise naît, curieusement, dans les studios. En 1960, la Shochiku confie des films à de jeunes assistants comme Oshima et Shinoda pour enrayer la baisse du public. Vite en conflit avec elle, la plupart fondent leur propre société.
+i.en: The Japanese New Wave was born, oddly, inside the studios. In 1960 Shochiku, losing its audience, let young assistants such as Oshima and Shinoda direct. They soon fell out with it and most founded companies of their own.
+d.tr: Ortak bir manifesto yoktur ama ortak bir öfke vardır: 1960'ta ABD ile güvenlik antlaşmasının yenilenmesine karşı büyük protestolar. Filmler savaş sonrası düzeni, ailenin baskısını ve azınlıklara ayrımcılığı sorgular. 1960'ların ortasından sonra Art Theatre Guild küçük bütçeli cesur filmlere ortak oldu.
+d.fr: Pas de manifeste commun, mais une colère commune : en 1960, d'immenses manifestations contre le traité de sécurité avec les États-Unis. Les films mettent en cause l'ordre d'après-guerre, la pression familiale et la discrimination des minorités. Plus tard, l'Art Theatre Guild coproduit des films audacieux à petit budget.
+d.en: There is no shared manifesto but there is shared anger: in 1960, huge protests against the security treaty with the United States. The films question the post-war order, family pressure and discrimination against minorities. Later the Art Theatre Guild co-produced daring low-budget films.
+h1.tr: Gelenekle hesaplaşan biçim
+h1.fr: Une forme qui affronte la tradition
+h1.en: Form against tradition
+t1.tr: Yönetmenler Kabuki ve kukla tiyatrosunu modern bir araca çevirir: siyah giysili sahne görevlileri görünür, dekor yazıyla kaplanır. Böylece seyirci karakterlerin özgür olmadığını, görünmez ellerle yönetildiğini anlar.
+t1.fr: Les cinéastes font du kabuki et du théâtre de marionnettes un outil moderne : les manipulateurs en noir restent visibles, le décor se couvre d'écriture. On comprend que les personnages ne sont pas libres, mais menés par des mains invisibles.
+t1.en: Directors turn kabuki and puppet theatre into a modern tool: stagehands in black stay visible and sets are covered in writing. We see that the characters are not free but moved by unseen hands.
+w1: double-suicide
+h2.tr: Kenara itilen kadraj
+h2.fr: Le cadre décentré
+h2.en: The off-centre frame
+t2.tr: Yüzler karenin köşesine sıkışır, tavan ve boş duvar öne çıkar. Kum, ter ve deri makro yakınlıkta çekilir. Ses görüntüyle çelişebilir: Toru Takemitsu'nun müziği kimi sahnede yalnızca sürtünen tellerden oluşur.
+t2.fr: Les visages sont coincés dans un angle, le plafond et le mur vide dominent. Sable, sueur et peau sont filmés de très près. Le son contredit parfois l'image : la musique de Toru Takemitsu se réduit à des cordes frottées.
+t2.en: Faces are pushed into a corner while ceiling and empty wall dominate. Sand, sweat and skin are shot in extreme close-up. Sound may contradict the image: Toru Takemitsu's music is sometimes only scraped strings.
+w2: woman-in-the-dunes
+s.tr: Japon Yeni Dalgası Fransız adaşından ad aldı ama derdi başkaydı: sokakta gezmek değil, toplumu kuran görünmez kuralları görünür kılmak.
+s.fr: Le nom vient de France, mais l'enjeu diffère : moins flâner dans la rue que rendre visibles les règles cachées qui tiennent la société.
+s.en: The name came from France but the aim was different: less strolling in the street than making visible the hidden rules that hold society together.
+@ck-sea|seacin|1954–2013|the-scent-of-green-papaya|asia|the-scent-of-green-papaya,manila-in-the-claws-of-light,the-missing-picture,ilo-ilo,after-the-curfew
+i.tr: Güneydoğu Asya tek bir film okulu değildir; farklı dillerden ve farklı siyasi tarihlerden gelen sinemaların ortak adıdır. Endonezya ve Filipinler 1950'lerde güçlü stüdyolar kurdu. 2000'den sonra küçük dijital kameralar bağımsız bir kuşağın önünü açtı.
+i.fr: L'Asie du Sud-Est n'est pas une école, mais un ensemble de cinémas aux langues et aux histoires politiques différentes. L'Indonésie et les Philippines ont de solides studios dès les années 1950. Après 2000, les petites caméras numériques ouvrent la voie à une génération indépendante.
+i.en: South-East Asia is not one school of film but a set of cinemas with different languages and political histories. Indonesia and the Philippines had strong studios in the 1950s. After 2000 small digital cameras opened the way for an independent generation.
+d.tr: Ortak konular vardır: sömürge sonrası düş kırıklığı, kente göç, ülke dışında çalışan anneler, resmî tarihin susturduğu şiddet. Lino Brocka, Marcos diktatörlüğü altında melodramı siyasi bir silaha çevirdi. Apichatpong Weerasethakul ise hayaletlerle gündelik hayatı aynı ormanda buluşturdu.
+d.fr: Des thèmes reviennent : désillusion postcoloniale, exode vers la ville, mères parties travailler à l'étranger, violences tues par l'histoire officielle. Sous la dictature de Marcos, Lino Brocka fait du mélodrame une arme politique. Apichatpong Weerasethakul réunit fantômes et vie quotidienne dans la même forêt.
+d.en: Some themes return: disillusion after independence, migration to the city, mothers working abroad, violence silenced by official history. Under the Marcos dictatorship Lino Brocka turned melodrama into a political weapon. Apichatpong Weerasethakul brings ghosts and daily life together in one forest.
+h1.tr: Eksik görüntüyü tamamlamak
+h1.fr: Combler l'image manquante
+h1.en: Filling in the missing picture
+t1.tr: Arşiv yoksa ne yapılır? Rithy Panh kamp yıllarını kil figürlerle yeniden kurar: kıpırdamayan figürler, hareketli haber filminden daha çok şey anlatır. Görüntünün eksikliği filmin konusu olur.
+t1.fr: Que faire sans archives ? Rithy Panh reconstitue les années de camp avec des figurines d'argile : immobiles, elles en disent plus que les actualités filmées. Le manque d'images devient le sujet du film.
+t1.en: What do you do without an archive? Rithy Panh rebuilds the camp years with clay figures: motionless, they say more than the newsreels. The lack of images becomes the film's subject.
+w1: the-missing-picture
+h2.tr: Evin içinden ülkeyi duymak
+h2.fr: Entendre le pays depuis la maison
+h2.en: Hearing a country from inside a house
+t2.tr: Kesilen papaya, damlayan su, uçak sesi: evin içindeki küçük sesler dışarıdaki tarihi sezdirir. Ilo Ilo'da mali krizi haberlerden değil, bakıcının ve çocuğun sofrasından anlarız.
+t2.fr: Une papaye qu'on tranche, l'eau qui goutte, un avion : les petits bruits de la maison laissent deviner l'histoire au-dehors. Dans Ilo Ilo, la crise se comprend à table, entre la nourrice et l'enfant, plutôt qu'aux informations.
+t2.en: A papaya being cut, dripping water, a plane overhead: small sounds in the house hint at history outside. In Ilo Ilo we understand the financial crisis at the table of the nanny and the boy, not from the news.
+w2: the-scent-of-green-papaya
+s.tr: Bu filmler bölgeyi egzotik bir manzara olarak değil, içeriden gelen seslerle anlatır: sofra, sokak, orman ve susturulan anılar.
+s.fr: Ces films montrent la région de l'intérieur, et non comme un décor exotique : la table, la rue, la forêt et les souvenirs tus.
+s.en: These films show the region from inside and not as exotic scenery: the table, the street, the forest and silenced memories.
+@ck-arab|arabcin|1958–2012|cairo-station|africa|cairo-station,the-night-of-counting-the-years,chronicle-of-the-years-of-fire,the-silences-of-the-palace,wadjda
+i.tr: Kahire, 1930'lardan başlayarak Arap dünyasının film başkenti oldu; Studio Misr 1935'te açıldı. Bağımsızlıktan sonra Cezayir, Tunus ve Fas kendi sinemalarını kurdu. Filistinli yönetmenler ise devletsiz bir halkın filmlerini çoğunlukla dışarıdan gelen ortaklıklarla çekti.
+i.fr: Le Caire devient dès les années 1930 la capitale du cinéma arabe ; les studios Misr ouvrent en 1935. Après les indépendances, l'Algérie, la Tunisie et le Maroc bâtissent leur propre cinéma. Les Palestiniens tournent souvent grâce à des coproductions étrangères.
+i.en: From the 1930s Cairo was the film capital of the Arab world; Studio Misr opened in 1935. After independence Algeria, Tunisia and Morocco built cinemas of their own. Palestinian directors often worked with foreign co-producers.
+d.tr: Youssef Chahine yarım yüzyıl boyunca melodram, müzikal, tarih filmi ve otobiyografi arasında dolaştı. Shadi Abdel Salam eski Mısır'ı bir kostüm gösterisi değil, ahlaki bir soru olarak ele aldı. Moufida Tlatli ve Haifaa al-Mansour gibi kadın yönetmenler, evin içinde susulanları anlattı.
+d.fr: Youssef Chahine passe en un demi-siècle du mélodrame à la comédie musicale, au film d'histoire et à l'autobiographie. Shadi Abdel Salam traite l'Égypte antique comme une question morale, non comme un spectacle costumé. Moufida Tlatli et Haifaa al-Mansour disent ce que l'on tait dans les maisons.
+d.en: Over half a century Youssef Chahine moved between melodrama, musical, history film and autobiography. Shadi Abdel Salam treated ancient Egypt as a moral question, not a costume show. Moufida Tlatli and Haifaa al-Mansour told what is kept silent inside the home.
+h1.tr: Tek mekânda bütün toplum
+h1.fr: Toute une société en un seul lieu
+h1.en: A whole society in one place
+t1.tr: Bir gar, bir düğün evi, bir saray mutfağı: dar bir mekân, toplumun bütün katlarını yan yana getirir. Kim hangi kapıdan girebiliyor, kim bekliyor? Filmler sınıfı ve cinsiyeti bu geçişlerle gösterir.
+t1.fr: Une gare, une maison en fête, une cuisine de palais : un lieu étroit réunit tous les étages de la société. Qui passe par quelle porte, qui attend ? C'est par ces passages que les films montrent la classe et le genre.
+t1.en: A station, a wedding house, a palace kitchen: one tight place brings all levels of society together. Who may use which door, and who waits? The films show class and gender through these passages.
+w1: cairo-station
+h2.tr: Sessiz mizah ve kontrol noktası
+h2.fr: L'humour muet et le checkpoint
+h2.en: Silent humour and the checkpoint
+t2.tr: Elia Suleiman işgali uzun konuşmalarla değil, sabit kadrajda tekrar eden küçük saçmalıklarla gösterir; kendisi de hiç konuşmayan bir tanığı oynar. Bu yüzden sık sık Buster Keaton ve Jacques Tati ile karşılaştırılır.
+t2.fr: Elia Suleiman montre l'occupation par de petites absurdités répétées en plan fixe, sans longs discours ; il y joue un témoin qui ne parle jamais. On le compare souvent à Buster Keaton et à Jacques Tati.
+t2.en: Elia Suleiman shows occupation through small absurdities repeated in a fixed frame, not through speeches, and plays a witness who never speaks. He is often compared to Buster Keaton and Jacques Tati.
+w2: divine-intervention
+s.tr: Arap sineması tek bir üslup değildir; ama birçok film aynı soruyu sorar: bu toprağın ve bu evin öyküsünü kim anlatabilir?
+s.fr: Le cinéma arabe n'a pas un style unique, mais beaucoup de films posent la même question : qui peut raconter l'histoire de cette terre et de cette maison ?
+s.en: Arab cinema has no single style, but many of its films ask the same question: who may tell the story of this land and this house?

@@ -1,0 +1,192 @@
+@ck-afr|afrcin|1966–2019|yeelen|africa|yeelen,sambizanga,hyenas,atlantics,soleil-o
+i.tr: Sömürge döneminde Afrikalıların kendi filmlerini çekmesi Fransız bölgelerinde 1934'ten beri izne bağlıydı. Ousmane Sembène'in Siyah Kız'ı (1966) bağımsızlıktan sonra dünyada yankı uyandıran ilk uzun filmlerden oldu. 1969'da kurulan FESPACO festivali, Ouagadougou'yu kıtanın sinema buluşması yaptı.
+i.fr: Dans les colonies françaises, un décret de 1934 soumettait à autorisation tout tournage par des Africains. La Noire de… d'Ousmane Sembène (1966) est l'un des premiers longs métrages remarqués dans le monde après les indépendances. Né en 1969, le FESPACO fait de Ouagadougou le rendez-vous du cinéma africain.
+i.en: In the French colonies a 1934 decree made Africans ask permission to film. Ousmane Sembène's Black Girl (1966) was one of the first features noticed worldwide after independence. FESPACO, founded in 1969, made Ouagadougou the meeting place of African cinema.
+d.tr: Sembène sinemayı okuma yazma bilmeyenlere de ulaşan bir "akşam okulu" sayıyordu. Cissé ve Ouédraogo köyü ve miti, Mambéty kentin alaycı düşlerini, Hondo sürgünü anlattı. Mati Diop ise amcası Mambéty'nin izinden giderek göçü bir hayalet öyküsüne dönüştürdü.
+d.fr: Sembène voyait le cinéma comme une « école du soir » ouverte à ceux qui ne lisent pas. Cissé et Ouédraogo filment le village et le mythe, Mambéty les rêves ironiques de la ville, Hondo l'exil. Mati Diop, nièce de Mambéty, change l'émigration en histoire de fantômes.
+d.en: Sembène called cinema a "night school" open to those who could not read. Cissé and Ouédraogo filmed village and myth, Mambéty the ironic dreams of the city, Hondo exile. Mati Diop, Mambéty's niece, turned migration into a ghost story.
+h1.tr: Griot gibi anlatmak
+h1.fr: Raconter comme un griot
+h1.en: Telling like a griot
+t1.tr: Batı Afrika'da griot, soyları ve öyküleri ezberden anlatan ozandır. Bu filmler onun yöntemini kullanır: tekrarlar, ara öyküler, şarkıyla verilen yorum. Zaman düz bir çizgi değildir; atalar ve yaşayanlar aynı sahnede olabilir.
+t1.fr: En Afrique de l'Ouest, le griot récite de mémoire généalogies et récits. Ces films empruntent sa méthode : reprises, histoires dans l'histoire, commentaire chanté. Le temps n'y est pas une ligne droite ; ancêtres et vivants partagent la scène.
+t1.en: In West Africa the griot recites family lines and stories from memory. These films borrow the method: repetition, stories within stories, comment given in song. Time is not a straight line; ancestors and the living may share a scene.
+w1: yeelen
+h2.tr: Renk, kumaş ve meydan
+h2.fr: Couleur, étoffe et place du village
+h2.en: Colour, cloth and the village square
+t2.tr: Köy meydanı bir tiyatro sahnesi gibi kullanılır: herkes görünür, karar orada verilir. Kumaşların rengi karakterin yerini söyler. Moolaadé'de bir ip, bir yasadan daha güçlü bir sınır çizer.
+t2.fr: La place du village sert de scène : tous y sont visibles, c'est là qu'on décide. La couleur des étoffes dit la position de chacun. Dans Moolaadé, une cordelette trace une frontière plus forte qu'une loi.
+t2.en: The village square is used like a stage: everyone is visible and decisions are made there. The colour of cloth tells a person's position. In Moolaadé a cord draws a border stronger than a law.
+w2: moolaade
+s.tr: Bu sinema Afrika'yı dışarıdan değil kendi dilleriyle anlatır. Masal, hiciv ve siyaset çoğu kez aynı filmin içindedir.
+s.fr: Ce cinéma raconte l'Afrique dans ses langues et de l'intérieur. Conte, satire et politique y vivent souvent dans le même film.
+s.en: This cinema tells of Africa in its own languages and from within. Tale, satire and politics often live in the same film.
+@ck-lat|latcin|1980–2019|embrace-of-the-serpent|latam|the-official-story,y-tu-mama-tambien,la-cienaga,the-milk-of-sorrow,embrace-of-the-serpent
+i.tr: 1980'lerde Arjantin, Brezilya ve Şili'de diktatörlükler çözülürken sinema kayıpların hesabını sormaya başladı. 1990'lardaki yeni film yasaları ve kamu destekleri, özellikle Arjantin ve Brezilya'da genç yönetmenlerin önünü açtı. Bugün Guatemala, Peru ve Kolombiya'dan da güçlü filmler geliyor.
+i.fr: Dans les années 1980, quand tombent les dictatures en Argentine, au Brésil puis au Chili, le cinéma demande des comptes pour les disparus. Les lois et aides publiques des années 1990 lancent de jeunes auteurs, surtout en Argentine et au Brésil. Des films forts viennent aussi du Guatemala, du Pérou et de Colombie.
+i.en: As dictatorships ended in Argentina, Brazil and then Chile in the 1980s, cinema began to ask about the disappeared. Film laws and public funds in the 1990s launched young directors, above all in Argentina and Brazil. Strong films now also come from Guatemala, Peru and Colombia.
+d.tr: 1960'ların Cinema Novo'su açlığı ve devrimi bağırarak anlatmıştı; bu kuşak daha çok ima eder. Lucrecia Martel'de tehlike bir bardak buz sesindedir, Alfonso Cuarón'da yol kenarındaki ayrıntıdadır. Ciro Guerra ve Jayro Bustamante yerli dillerini arka plandan alıp öykünün merkezine koydu.
+d.fr: Le Cinema Novo des années 1960 criait la faim et la révolution ; cette génération suggère. Chez Lucrecia Martel, le danger tient au bruit des glaçons, chez Alfonso Cuarón à un détail au bord de la route. Ciro Guerra et Jayro Bustamante placent les langues autochtones au centre du récit.
+d.en: The Cinema Novo of the 1960s shouted about hunger and revolution; this generation hints. In Lucrecia Martel danger lies in the sound of ice in a glass, in Alfonso Cuarón in a detail at the roadside. Ciro Guerra and Jayro Bustamante move indigenous languages from the background to the centre.
+h1.tr: Kadrajın dışındaki ses
+h1.fr: Le son hors champ
+h1.en: Sound outside the frame
+t1.tr: Hors-champ, kadrajın dışında kalan her şeydir. Bataklık'ta gök gürültüsünü, sürüklenen sandalyeleri ve çocuk seslerini kaynağını görmeden duyarız. Göz eksik kaldıkça kulak tetikte bekler ve gerilim artar.
+t1.fr: Le hors-champ est tout ce qui reste hors du cadre. Dans La Ciénaga, on entend l'orage, les chaises traînées et les enfants sans voir d'où vient le bruit. Plus l'œil manque, plus l'oreille guette, et la tension monte.
+t1.en: Off-screen space is everything left outside the frame. In La Ciénaga we hear thunder, dragged chairs and children without seeing where the noise comes from. The less the eye gets, the more the ear waits, and tension grows.
+w1: la-cienaga
+h2.tr: Amazon'u kim anlatıyor?
+h2.fr: Qui raconte l'Amazonie ?
+h2.en: Who tells the story of the Amazon?
+t2.tr: Batılı kâşif filmlerinde orman bir tehlike, yerliler ise dekordur. Yılanın Kucağında bakışı tersine çevirir: bilgili olan şamandır, bilgin yolunu yitirmiştir. Siyah beyaz görüntü, seyirciyi turistik yeşilden uzaklaştırır.
+t2.fr: Dans les films d'explorateurs, la forêt est un péril et les Indiens un décor. L'Étreinte du serpent inverse le regard : c'est le chaman qui sait, le savant est perdu. Le noir et blanc éloigne du vert touristique.
+t2.en: In explorer films the forest is a danger and its people scenery. Embrace of the Serpent reverses the gaze: the shaman is the one who knows and the scholar is lost. Black and white keeps us away from tourist green.
+w2: embrace-of-the-serpent
+s.tr: Bu filmlerde siyaset nadiren nutuktur; bir evlat edinme belgesinde, kirli bir havuzda ya da haritadan silinen bir köyde saklıdır.
+s.fr: La politique y est rarement un discours : elle se cache dans un papier d'adoption, une piscine sale ou un village effacé des cartes.
+s.en: Politics here is seldom a speech: it hides in an adoption paper, a dirty pool or a village wiped off the map.
+@ck-cau|caucin|1965–2008|the-color-of-pomegranates|asia|the-color-of-pomegranates,shadows-of-forgotten-ancestors,repentance,tulpan,the-first-teacher
+i.tr: Sovyetler Birliği'nde her cumhuriyetin kendi film stüdyosu vardı: Tiflis, Erivan, Kiev, Frunze, Almatı. 1950'lerin sonundaki yumuşamadan sonra yönetmenler Moskova'nın toplumcu gerçekçilik kalıbından uzaklaşıp yerel dile, masala ve resme döndü. Bu filmlerin birçoğu yasaklandı ya da rafa kaldırıldı.
+i.fr: En URSS, chaque république avait son studio : Tbilissi, Erevan, Kiev, Frounzé, Alma-Ata. Après le dégel de la fin des années 1950, des cinéastes s'éloignent du réalisme socialiste de Moscou vers la langue, le conte et la peinture locales. Beaucoup de ces films furent interdits ou mis au placard.
+i.en: In the Soviet Union each republic had its own studio: Tbilisi, Yerevan, Kyiv, Frunze, Alma-Ata. After the thaw of the late 1950s directors moved away from Moscow's socialist realism towards local language, folk tale and painting. Many of these films were banned or shelved.
+d.tr: Parajanov, Tiflis doğumlu bir Ermeniydi ve ünlü filmini Ukrayna'da çekti; tek başına bu sinemanın sınırları nasıl aştığını gösterir. 1973'te tutuklandı ve yıllarca film çekemedi. 1980'lerin sonunda Kazak Yeni Dalgası, Moskova'daki film okulunda yetişen genç bir kuşakla ortaya çıktı.
+d.fr: Paradjanov, Arménien né à Tbilissi, tourne son film célèbre en Ukraine : à lui seul, il montre combien ce cinéma passe les frontières. Arrêté en 1973, il est empêché de tourner pendant des années. À la fin des années 1980, une Nouvelle Vague kazakhe naît avec de jeunes cinéastes formés à Moscou.
+d.en: Parajanov, an Armenian born in Tbilisi, made his famous film in Ukraine, which shows how far this cinema crosses borders. Arrested in 1973, he could not make films for years. In the late 1980s a Kazakh New Wave arose with young directors trained in Moscow.
+h1.tr: Kadraj mı, minyatür mü?
+h1.fr: Plan de cinéma ou miniature ?
+h1.en: Film frame or miniature?
+t1.tr: Narın Rengi'nde kamera neredeyse kıpırdamaz; oyuncular bize dönük durur ve nesneler derinliksiz bir yüzeye dizilir. Ermeni el yazmalarındaki resimlerin düzeni budur. Anlam olaydan değil, nar, halı, kitap ve horoz gibi simgelerden çıkar.
+t1.fr: Dans Sayat Nova, la caméra bouge à peine ; les acteurs nous font face et les objets s'alignent sans profondeur, comme dans les manuscrits arméniens. Le sens vient des symboles, grenade, tapis, livre, coq, et non de l'action.
+t1.en: In The Color of Pomegranates the camera hardly moves; actors face us and objects are laid out without depth, as in Armenian manuscripts. Meaning comes from symbols such as pomegranate, carpet, book and rooster, not from action.
+w1: the-color-of-pomegranates
+h2.tr: Mesafeli montaj
+h2.fr: Le montage à distance
+h2.en: Distance montage
+t2.tr: Eisenstein iki planı çarpıştırmak için yan yana koyuyordu. Artavazd Peleşyan tersini önerdi: akraba planları birbirinden uzaklaştır, aynı görüntü filmin başında ve sonunda farklı müzikle dönsün. Anlam, aradaki mesafede birikir.
+t2.fr: Eisenstein collait deux plans pour les heurter. Artavazd Pelechian propose l'inverse : éloigner les plans parents, faire revenir la même image au début et à la fin sur une autre musique. Le sens s'accumule dans la distance.
+t2.en: Eisenstein put two shots side by side to make them collide. Artavazd Peleshyan proposed the opposite: move related shots apart and let the same image return at the start and the end with different music. Meaning builds up in the distance between them.
+w2: seasons-of-the-year
+s.tr: Bu filmler, merkezin dilini konuşmak istemeyen kültürlerin kendi resim, şarkı ve masallarıyla kurduğu bir sinemadır.
+s.fr: Ces films forment le cinéma de cultures qui refusent de parler la langue du centre et s'appuient sur leurs images, leurs chants et leurs contes.
+s.en: These films are the cinema of cultures that refused to speak the language of the centre and built on their own pictures, songs and tales.
+@ck-ngc|ngc|1962–1982|the-tin-drum|europe|the-tin-drum,alice-in-the-cities,the-enigma-of-kaspar-hauser,marianne-and-juliane,germany-pale-mother
+i.tr: 28 Şubat 1962'de Oberhausen kısa film festivalinde 26 sinemacı bir bildiri imzaladı: "Eski film öldü. Yenisine inanıyoruz." Kamu kredileri ve televizyon ortaklıkları bu sözü filme dönüştürdü. Yirmi yıl içinde Batı Almanya sineması yeniden dünyada izlenir oldu.
+i.fr: Le 28 février 1962, au festival du court métrage d'Oberhausen, 26 cinéastes signent un manifeste : l'ancien cinéma est mort, ils croient au nouveau. Crédits publics et chaînes de télévision donnent corps à ces mots. En vingt ans, le cinéma ouest-allemand retrouve une place dans le monde.
+i.en: On 28 February 1962, at the Oberhausen short film festival, 26 filmmakers signed a manifesto: the old film was dead, they believed in the new one. Public loans and television partners turned the words into films. Within twenty years West German cinema was seen worldwide again.
+d.tr: Ortak bir üslup yoktur. Fassbinder melodramı, Herzog serüveni ve düşü, Wenders yolu ve Amerikan rüyasını seçti. Kluge denemeye yaklaştı. Ortak olan, susan bir kuşağa sorulan sorudur: savaşta ne yaptınız? 1982'de Fassbinder'in ölümü ve devlet desteğinin değişmesi dönemi kapattı.
+d.fr: Pas de style commun. Fassbinder choisit le mélodrame, Herzog l'aventure et le rêve, Wenders la route et le mythe américain ; Kluge s'approche de l'essai. Ce qui les réunit est une question posée à une génération muette : qu'avez-vous fait pendant la guerre ? En 1982, la mort de Fassbinder et la réforme des aides ferment la période.
+d.en: There was no shared style. Fassbinder chose melodrama, Herzog adventure and dream, Wenders the road and the American myth; Kluge moved towards the essay. What they share is a question to a silent generation: what did you do in the war? Fassbinder's death in 1982 and changes in public funding closed the period.
+h1.tr: Baba yok, tarih var
+h1.fr: Le père absent, l'histoire présente
+h1.en: Absent fathers, present history
+t1.tr: Babalar cephede, hapiste ya da suskundur. Çocuklar tarihi evdeki eşyalardan ve yarım cümlelerden öğrenir. Büyümeyi reddeden Oskar, yetişkinlerin dünyasına katılmamanın en sert simgesidir.
+t1.fr: Les pères sont au front, en prison ou muets. Les enfants apprennent l'histoire par les objets et les phrases inachevées. Oskar, qui refuse de grandir, est le symbole le plus dur du refus d'entrer dans le monde adulte.
+t1.en: Fathers are at the front, in prison or silent. Children learn history from objects and half-finished sentences. Oskar, who refuses to grow, is the harshest symbol of refusing the adult world.
+w1: the-tin-drum
+h2.tr: Kadın yönetmenler ve özel hayat
+h2.fr: Les réalisatrices et la vie privée
+h2.en: Women directors and private life
+t2.tr: 1970'lerde Batı Almanya'da birçok kadın yönetmen film çekti; Frauen und Film dergisi 1974'te kuruldu. Von Trotta, Sanders-Brahms ve Ottinger büyük tarihi kız kardeşler, anneler ve kentte yalnız yürüyen kadınlar üzerinden anlattı.
+t2.fr: Dans les années 1970, de nombreuses femmes réalisent en RFA ; la revue Frauen und Film naît en 1974. Von Trotta, Sanders-Brahms et Ottinger abordent la grande histoire par des sœurs, des mères et des femmes seules dans la ville.
+t2.en: In the 1970s many women directed films in West Germany; the journal Frauen und Film was founded in 1974. Von Trotta, Sanders-Brahms and Ottinger approached history through sisters, mothers and women walking alone in the city.
+w2: marianne-and-juliane
+s.tr: Yeni Alman Sineması bir üslup değil, bir yüzleşmedir: geçmişi bilmeden bugünün görüntüsü de kurulamaz.
+s.fr: Le Nouveau cinéma allemand est moins un style qu'une confrontation : sans connaître le passé, on ne peut filmer le présent.
+s.en: New German Cinema is less a style than a reckoning: without knowing the past you cannot film the present.
+@ck-aus|auscin|1955–2009|picnic-at-hanging-rock|oceania|picnic-at-hanging-rock,walkabout,the-piano,samson-and-delilah,whale-rider
+i.tr: Avustralya, 1906'da uzun metrajın ilk örneklerinden birini çekti ama sonra perdelerini Hollywood'a bıraktı. 1970'lerde devlet desteğiyle Avustralya Yeni Dalgası doğdu. Yeni Zelanda'da film komisyonu 1978'de kuruldu ve küçük bir ülkenin sineması büyümeye başladı.
+i.fr: L'Australie tourne dès 1906 l'un des premiers longs métrages, puis laisse ses écrans à Hollywood. Dans les années 1970, l'aide publique fait naître une Nouvelle Vague australienne. En Nouvelle-Zélande, la commission du film créée en 1978 lance le cinéma d'un petit pays.
+i.en: Australia made one of the first feature-length films in 1906, then left its screens to Hollywood. In the 1970s public funding gave birth to an Australian New Wave. In New Zealand a film commission set up in 1978 launched the cinema of a small country.
+d.tr: İlk filmlerde Aborjinler ve Maoriler çoğunlukla beyazların gözünden anlatıldı. Barry Barclay bu dengeyi değiştirdi ve sonradan kendi yaklaşımına "Dördüncü Sinema", yani yerli halkların sineması adını verdi. Warwick Thornton gibi yönetmenlerle bugün öykü içeriden anlatılıyor.
+d.fr: Les premiers films montrent surtout Aborigènes et Maoris par les yeux des Blancs. Barry Barclay change cet équilibre et nommera plus tard sa démarche « Quatrième cinéma », celui des peuples autochtones. Avec Warwick Thornton et d'autres, le récit vient désormais de l'intérieur.
+d.en: Early films mostly showed Aboriginal and Māori people through white eyes. Barry Barclay changed the balance and later called his approach "Fourth Cinema", the cinema of indigenous peoples. With directors like Warwick Thornton the story now comes from within.
+h1.tr: Manzara neden ürkütücü?
+h1.fr: Pourquoi le paysage inquiète-t-il ?
+h1.en: Why is the landscape unsettling?
+t1.tr: Yerleşimciler bu toprağa Avrupa bahçesi gibi bakmak istedi, toprak ise onlara karşılık vermedi. Hanging Rock'ta Piknik'te tül, pan flüt ve ağır çekim, sıcak bir öğleni kâbusa yaklaştırır. Kayalar insanlardan çok daha eskidir ve onları umursamaz.
+t1.fr: Les colons voulaient voir un jardin européen ; la terre ne leur a pas répondu. Dans Pique-nique à Hanging Rock, voile, flûte de Pan et ralenti rapprochent un midi chaud du cauchemar. Les roches, bien plus vieilles que les hommes, les ignorent.
+t1.en: Settlers wanted to see a European garden and the land did not answer. In Picnic at Hanging Rock gauze, pan pipes and slow motion bring a hot noon close to nightmare. The rocks are far older than people and take no notice of them.
+w1: picnic-at-hanging-rock
+h2.tr: Dördüncü Sinema
+h2.fr: Le Quatrième cinéma
+h2.en: Fourth Cinema
+t2.tr: Barclay'e göre kamera çoğu kez gemideydi: kıyıya gelenlerin bakışını taşıyordu. O, kamerayı kıyıya koymayı önerdi. Topluluk çekime katılır, yaşlılar dinlenir, mikrofon konuşanın yanına saygılı bir uzaklıkta durur.
+t2.fr: Selon Barclay, la caméra était trop souvent sur le bateau, avec ceux qui arrivaient. Il propose de la poser sur le rivage. La communauté participe, on écoute les anciens, et le micro garde une distance respectueuse.
+t2.en: Barclay said the camera had too often been on the ship, with those arriving. He proposed putting it on the shore. The community takes part, elders are listened to, and the microphone keeps a respectful distance.
+w2: ngati
+s.tr: Bu sinemada manzara asla boş değildir: orada zaten birileri yaşıyordu ve filmlerin asıl sorusu, onların sesinin ne zaman duyulacağıdır.
+s.fr: Dans ce cinéma, le paysage n'est jamais vide : des gens y vivaient déjà, et la vraie question est de savoir quand on entendra leur voix.
+s.en: In this cinema the landscape is never empty: people already lived there, and the real question is when their voices will be heard.
+@ck-nord|nordcin|1955–2013|babette-s-feast|europe|ordet,babette-s-feast,breaking-the-waves,the-man-without-a-past,let-the-right-one-in
+i.tr: Kuzey ülkeleri küçük nüfuslarına karşın sinemada erken söz aldı; Danimarka ve İsveç sessiz dönemin öncülerindendi. Film enstitüleri ve kamu desteği sonraki kuşakları ayakta tuttu. 1995'te Dogma 95 bildirisi bu geleneğin en gürültülü çıkışı oldu.
+i.fr: Malgré leur petite population, les pays nordiques comptent tôt dans le cinéma ; le Danemark et la Suède brillent dès le muet. Instituts du film et aides publiques soutiennent les générations suivantes. En 1995, le manifeste Dogme 95 en est le coup d'éclat le plus bruyant.
+i.en: Despite their small populations the Nordic countries mattered early in film; Denmark and Sweden shone in the silent era. Film institutes and public funds kept later generations going. In 1995 the Dogme 95 manifesto was its loudest outburst.
+d.tr: Dogma 95'in "Saflık Yemini" on kural koydu: yerinde çekim, elde kamera, doğal ışık, eklenmiş müzik yok, yönetmenin adı yazılmaz. Amaç pahalı efektlere karşı oyuncuyu ve anı öne çıkarmaktı. Aynı yıllarda Roy Andersson tam tersini yaptı: her şeyi stüdyoda kurdu ve kamerayı kıpırdatmadı.
+d.fr: Le « vœu de chasteté » de Dogme 95 fixe dix règles : lieux réels, caméra à l'épaule, lumière naturelle, pas de musique ajoutée, réalisateur non crédité. Il s'agit de remettre l'acteur et l'instant avant les effets coûteux. Au même moment, Roy Andersson fait l'inverse : tout en studio, caméra immobile.
+d.en: Dogme 95's "Vow of Chastity" set ten rules: real locations, hand-held camera, natural light, no added music, no director's credit. The aim was to put actor and moment before costly effects. In the same years Roy Andersson did the opposite: everything in a studio and a camera that does not move.
+h1.tr: İnanç ve sofra
+h1.fr: La foi et la table
+h1.en: Faith and the table
+t1.tr: Söz ve Babette'in Şöleni aynı Jutland dünyasından gelir: sade odalar, koyu giysiler, susarak anlaşan insanlar. Mucize birinde ölüm döşeğinde, ötekinde bir sofrada gerçekleşir. Işık duvarlara eşit yayılır, renk yemekle birlikte gelir.
+t1.fr: Ordet et Le Festin de Babette viennent du même Jutland : chambres nues, habits sombres, gens qui se comprennent en silence. Le miracle a lieu près d'un lit de mort dans l'un, à table dans l'autre. La lumière est égale ; la couleur arrive avec les plats.
+t1.en: Ordet and Babette's Feast come from the same Jutland world: bare rooms, dark clothes, people who understand each other in silence. In one the miracle happens at a deathbed, in the other at a table. Light falls evenly and colour arrives with the food.
+w1: babette-s-feast
+h2.tr: Donuk yüzlü mizah
+h2.fr: L'humour pince-sans-rire
+h2.en: Deadpan humour
+t2.tr: Kaurismäki'nin oyuncuları neredeyse hiç mimik yapmaz; şaka, söylenenle yüz arasındaki farktan doğar. Andersson'da solgun makyajlı insanlar derin ve boş mekânlarda durur. Seyirci ne zaman güleceğine kendi karar verir.
+t2.fr: Les acteurs de Kaurismäki ne jouent presque pas du visage ; le comique naît de l'écart entre les mots et la mine. Chez Andersson, des êtres blafards se tiennent dans des espaces profonds et vides. Au spectateur de décider quand rire.
+t2.en: Kaurismäki's actors hardly move their faces; the joke lies in the gap between words and expression. In Andersson pale people stand in deep, empty spaces. The viewer decides when to laugh.
+w2: the-man-without-a-past
+s.tr: Kuzey sineması az şeyle yetinir: az söz, az müzik, az hareket. Dogma 95 bu azlığı kurala çevirdi, diğerleri ondan bir üslup yaptı.
+s.fr: Le cinéma nordique se contente de peu : peu de mots, peu de musique, peu de mouvement. Dogme 95 en fit une règle, les autres un style.
+s.en: Nordic cinema makes do with little: few words, little music, little movement. Dogme 95 made this a rule, the others a style.
+@ck-exp|expfilm|1924–1999|meshes-of-the-afternoon|world|ballet-mecanique,meshes-of-the-afternoon,la-jetee,scorpio-rising,wavelength
+i.tr: 1920'lerde ressamlar kamerayı eline aldı: Léger, Man Ray ve Hans Richter için film, hareket eden bir tuvaldi. 1943'te Maya Deren küçük bir 16 mm kamerayla kendi evinde film çekerek bağımsız sinemanın yolunu açtı. 1960'larda New York, San Francisco, Viyana ve Tokyo bu sinemanın merkezleri oldu.
+i.fr: Dans les années 1920, des peintres prennent la caméra : pour Léger, Man Ray ou Hans Richter, le film est une toile qui bouge. En 1943, Maya Deren tourne chez elle en 16 mm et ouvre la voie au cinéma indépendant. Dans les années 1960, New York, San Francisco, Vienne et Tokyo en sont les centres.
+i.en: In the 1920s painters picked up the camera: for Léger, Man Ray and Hans Richter film was a canvas that moves. In 1943 Maya Deren shot at home on 16 mm and opened the way for independent film. In the 1960s New York, San Francisco, Vienna and Tokyo were its centres.
+d.tr: Deneysel filmin tek bir tarifi yoktur. Kimi düş mantığını izler, kimi film şeridine doğrudan dokunur, kimi tek bir kameranın hareketini konu alır. Yapısal filmde, örneğin Wavelength'te, asıl olay zumun kendisidir. Found footage ise başkasının filminden yeni bir film yapar.
+d.fr: Le film expérimental n'a pas une seule recette. Certains suivent la logique du rêve, d'autres travaillent la pellicule à la main, d'autres prennent pour sujet un seul mouvement de caméra. Dans le film structurel, comme Wavelength, l'événement est le zoom même. Le found footage fait un film neuf avec celui d'un autre.
+d.en: There is no single recipe for experimental film. Some follow dream logic, some work the film strip by hand, some take one camera movement as their subject. In structural film, such as Wavelength, the event is the zoom itself. Found footage makes a new film out of someone else's.
+h1.tr: Film şeridi de bir malzemedir
+h1.fr: La pellicule est une matière
+h1.en: The film strip is a material
+t1.tr: Brakhage güve kanatlarını banda yapıştırdı, Tscherkassky eski kareleri lazer işaretçiyle yeniden pozladı. Görüntü artık bir şeyi göstermez, kendisi bir nesnedir: çizik, toz ve perfore delikleri perdeye gelir.
+t1.fr: Brakhage colla des ailes de papillons de nuit sur du ruban, Tscherkassky réexposa de vieux photogrammes au pointeur laser. L'image ne montre plus une chose, elle en est une : rayures, poussières et perforations viennent à l'écran.
+t1.en: Brakhage stuck moth wings to tape; Tscherkassky re-exposed old frames with a laser pointer. The image no longer shows a thing, it is one: scratches, dust and sprocket holes come to the screen.
+w1: mothlight
+h2.tr: Hareketsiz fotoğraftan film
+h2.fr: Un film d'images fixes
+h2.en: A film of still images
+t2.tr: La Jetée kendine film değil "foto-roman" der. Donmuş kareler ses ve müzikle zamana kavuşur. Yalnızca bir anda, uyuyan kadın gözlerini açar: birkaç saniyelik gerçek hareket bütün filmi değiştirir.
+t2.fr: La Jetée se dit « photo-roman ». Les images figées prennent vie par la voix et la musique. Une seule fois, la femme endormie ouvre les yeux : quelques secondes de vrai mouvement bouleversent tout le film.
+t2.en: La Jetée calls itself a "photo-novel". Frozen images gain time through voice and music. Only once does the sleeping woman open her eyes: a few seconds of real movement change the whole film.
+w2: la-jetee
+s.tr: Deneysel film, sinemanın laboratuvarıdır. Bugün reklamda, klipte ve hareketli grafikte gördüğün birçok buluş önce burada denendi.
+s.fr: Le film expérimental est le laboratoire du cinéma. Bien des trouvailles de la publicité, du clip et du motion design y furent d'abord essayées.
+s.en: Experimental film is cinema's laboratory. Many ideas you now see in adverts, music videos and motion graphics were first tried here.
+@ck-doc|docfilm|1922–2012|sans-soleil|world|night-mail,chronicle-of-a-summer,the-house-is-black,shoah,the-gleaners-and-i
+i.tr: "Belgesel" sözcüğünü bugünkü anlamıyla 1926'da John Grierson yaydı ve onu "gerçekliğin yaratıcı işlenişi" diye tanımladı. 1960'ta hafif kameralar ve eş zamanlı ses kaydı sokağı açtı. O günden beri belgesel, gerçeği göstermek kadar onu nasıl gösterdiğini de tartışıyor.
+i.fr: John Grierson répand en 1926 le mot « documentaire » et le définit comme un traitement créatif de la réalité. Vers 1960, caméras légères et son synchrone ouvrent la rue. Depuis, le documentaire discute autant sa manière de montrer que ce qu'il montre.
+i.en: In 1926 John Grierson spread the word "documentary" and called it the creative treatment of reality. Around 1960 light cameras and synchronous sound opened up the street. Since then documentary has argued about how it shows as much as what it shows.
+d.tr: Cinéma vérité kamerayı gizlemez, onu bir kışkırtıcı gibi kullanır: soru sorar ve tepkiyi çeker. Aynı yıllarda Amerika'daki Direct Cinema ise görünmez olmaya çalıştı. Deneme film kişisel bir sesle düşünür. Yeniden canlandırma uzun süre yasak sayıldı; Errol Morris onu kuşku yaratmak için geri getirdi.
+d.fr: Le cinéma vérité ne cache pas la caméra : il s'en sert pour provoquer, interroger et filmer la réaction. Au même moment, le Direct Cinema américain voulait se faire oublier. Le film-essai pense d'une voix personnelle. La reconstitution, longtemps mal vue, revient chez Errol Morris pour semer le doute.
+d.en: Cinéma vérité does not hide the camera but uses it to provoke, ask and film the reaction. In the same years American Direct Cinema tried to become invisible. The essay film thinks in a personal voice. Re-enactment was long frowned upon; Errol Morris brought it back to create doubt.
+h1.tr: Tanıklık: göstermeden anlatmak
+h1.fr: Le témoignage : dire sans montrer
+h1.en: Testimony: telling without showing
+t1.tr: Claude Lanzmann arşiv görüntüsü kullanmadı, çünkü görüntünün olayı açıklamış gibi yapmasını istemedi. Tren makinisti, köylü, sağ kalan berber konuşur; kamera bugünkü ormanda dolaşır. Seyirci görmediğini düşünmek zorunda kalır.
+t1.fr: Claude Lanzmann refuse les archives : une image ne doit pas faire semblant d'expliquer. Un conducteur de train, un paysan, un coiffeur survivant parlent ; la caméra parcourt la forêt d'aujourd'hui. Le spectateur doit penser ce qu'il ne voit pas.
+t1.en: Claude Lanzmann used no archive film because he did not want an image to pretend to explain. A train driver, a farmer, a barber who survived all speak; the camera moves through today's forest. Viewers must think about what they do not see.
+w1: shoah
+h2.tr: Deneme film: düşünen ses
+h2.fr: Le film-essai : une voix qui pense
+h2.en: The essay film: a thinking voice
+t2.tr: Marker ve Varda'da görüntü, kanıt değil bir düşüncenin başlangıcıdır. Kalp biçimli bir patates, bir tapınak kedisi, yönetmenin yaşlanan eli: küçük bir ayrıntı başka bir konuya sıçratır. Kurgu, konuşan birinin zihni gibi çalışır.
+t2.fr: Chez Marker et Varda, l'image n'est pas une preuve mais le début d'une pensée. Une patate en forme de cœur, un chat de temple, la main vieillissante de la cinéaste : un détail fait bondir vers autre chose. Le montage marche comme un esprit qui parle.
+t2.en: In Marker and Varda an image is not proof but the start of a thought. A heart-shaped potato, a temple cat, the director's ageing hand: one detail leaps to another subject. The editing works like a mind talking.
+w2: the-gleaners-and-i
+s.tr: Belgesel, gerçeğin kopyası değildir. Kameranın nereye konduğu, kimin konuştuğu ve neyin gösterilmediği, filmin söylediklerinin yarısıdır.
+s.fr: Le documentaire n'est pas une copie du réel. Où est la caméra, qui parle, ce qu'on ne montre pas : voilà la moitié de ce que dit le film.
+s.en: Documentary is not a copy of reality. Where the camera stands, who speaks and what is not shown make up half of what the film says.
