@@ -1,0 +1,191 @@
+# no|ad|ne anlatıyor  ;  satır: iş|yıl|sanatçı, ülke|neden|ölçüt
+#1|Sanatçılar televizyonda: Avrupa ve Kuzey Amerika, 1968–1991|Galeri yerine yayın akışına giren işler
+Black Gate Cologne|1968|Otto Piene, Aldo Tambellini, Almanya|Stüdyoda ışık, film ve izleyiciyle kurulan canlı olay, WDR’de yayınlandı|T, S
+Land Art (Fernsehgalerie)|1969|Gerry Schum, Almanya|Duvarı ve satışı olmayan sergi: sekiz arazi sanatçısı televizyonda|K, S
+Identifications|1970|Gerry Schum, Almanya|Beuys, Buren, Merz ve Gilbert & George kamera için kısa jestler yaptı|K, S
+The Medium Is the Medium|1969|Kaprow, Paik, Piene ve üç sanatçı, ABD|WGBH’nin altı sanatçıya açtığı yayın stüdyosu|K, T
+TV as a Fireplace|1969|Jan Dibbets, Hollanda|Ekran yayın sonunda şömineye dönüşür|S, E
+Self-Burial (Television Interference Project)|1969|Keith Arnatt, Birleşik Krallık|Sanatçının toprağa gömülüşü, açıklamasız birkaç saniyelik karelerle yayına girdi|K, S
+Facing a Family|1971|VALIE EXPORT, Avusturya|Televizyon izleyen aile, televizyon izleyen aileye bakar|K, S
+TV Interruptions|1971|David Hall, Birleşik Krallık|İskoç televizyonunda duyurulmadan yayınlanan on kesinti|K, S, E
+TV Commercials|1973–1977|Chris Burden, ABD|Reklam süresi satın alıp sanatı reklamın yerine koymak|K, S
+This Is a Television Receiver|1976|David Hall, Birleşik Krallık|Haber spikerinin yüzü, ekran ekrandan çekildikçe bozulur|T, S
+Reverse Television|1983|Bill Viola, ABD|Evinde sessizce kameraya bakan 44 izleyici|K, S
+Good Morning, Mr. Orwell|1984|Nam June Paik, ABD ve Fransa|New York ile Paris’i uyduyla birleştiren canlı yılbaşı yayını|K, T
+Monodramas|1991|Stan Douglas, Kanada|Reklam arasına giren, sonuçsuz 30–60 saniyelik dramalar|K, S
+#2|İlk video sanatı: Avrupa ve ABD, 1963–1976|Beden, ayna ve monitör
+Sun in Your Head|1963|Wolf Vostell, Almanya|Televizyondan filme alınan bozuk görüntüler; bir dé-coll/age|K, S
+Outer and Inner Space|1965|Andy Warhol, ABD|Edie Sedgwick kendi video görüntüsüyle yan yana|K, T
+Wall-Floor Positions|1968|Bruce Nauman, ABD|Bedenin duvar ve zeminle denediği duruşlar; süre malzeme olur|K, S
+Live-Taped Video Corridor|1970|Bruce Nauman, ABD|Dar koridorda insan kendi sırtını izler|K, T
+Centers|1971|Vito Acconci, ABD|Sanatçı yaklaşık yirmi dakika parmağıyla ekranın ortasını gösterir|K, E
+I Am Making Art|1971|John Baldessari, ABD|Her küçük hareketinde aynı cümleyi söyleyen kavramsal alay|K, S
+Vertical Roll|1972|Joan Jonas, ABD|Dikey kayma arızası, dansın ritmi olur|K, T, E
+Now|1973|Lynda Benglis, ABD|Sanatçı kendi kaydıyla konuşur; “şimdi” belirsizleşir|K, S
+Three Transitions|1973|Peter Campus, ABD|İki kamera ve renk silmeyle kendi yüzünü açan üç kısa sahne|K, T
+Boomerang|1974|Richard Serra, Nancy Holt, ABD|Holt, sesini gecikmeyle duyarken konuşmaya çalışır|K, S
+Present Continuous Past(s)|1974|Dan Graham, ABD|Ayna ve sekiz saniye gecikmeli görüntüden bir oda|K, T
+Spelling Lesson|1974|William Wegman, ABD|Köpeği Man Ray’e imla dersi; videonun mizahı|K, İ
+#3|Görüntüyü işleyenler: ABD, Fransa ve Japonya, 1966–1987|Sentezleyici, geri besleme ve elektronik renk
+Beatles Electroniques|1966–1969|Jud Yalkut, Nam June Paik, ABD|Yayındaki Beatles görüntüsünün mıknatısla bükülmesi|K, T
+Einstine|1968|Eric Siegel, ABD|Einstein’ın yüzü renkli geri beslemeye dönüşür|K, T
+Illuminated Music|1972–1973|Stephen Beck, ABD|Kendi yaptığı sentezleyiciyi canlı yayında çalgı gibi kullandı|T, S
+Scape-mates|1972|Ed Emshwiller, ABD|Dansçılar ve bilgisayar grafiği aynı uzayda|K, T
+Global Groove|1973|Nam June Paik, John Godfrey, ABD|Dünya kanallarını tek kolajda karıştıran, müzik videosunu önceleyen iş|K, T, E
+Mona Lisa|1973|Toshio Matsumoto, Japonya|Tablonun Scanimate ile sürekli dönüşen renkli hâli|T, S
+Noisefields|1974|Steina ve Woody Vasulka, ABD|Görüntünün yapıtaşı olarak elektronik gürültü|K, T
+Violin Power|1970–1978|Steina, ABD|Keman sesi görüntünün çizgilerini büker|K, T
+Sunstone|1979|Ed Emshwiller, ABD|Bir güneş yüzüyle erken üç boyutlu bilgisayar canlandırması|K, T
+Juste le temps|1983|Robert Cahen, Fransa|Tren penceresinden eriyen manzara|K, T
+Art of Memory|1987|Woody Vasulka, ABD|Savaş filmleri Amerikan çölünde heykele dönüşür|K, T
+#4|Video heykel: Avrupa, ABD ve Güney Kore, 1963–1992|Monitörün kütle, nesne ve figür olduğu işler
+Exposition of Music – Electronic Television|1963|Nam June Paik, Almanya|Wuppertal’da on iki hazırlanmış televizyon; video sanatının doğum yeri sayılır|K, S
+Wipe Cycle|1969|Frank Gillette, Ira Schneider, ABD|Dokuz monitör izleyiciyi gecikmeyle yayına katar|T, E
+TV Garden|1974|Nam June Paik, ABD|Bitkilerin arasında çiçek gibi açan ekranlar|K, S
+Duchampiana: Nude Descending a Staircase|1976|Shigeko Kubota, ABD|Duchamp’ın tablosu basamaklara yerleşir; MoMA’nın ilk video enstalasyonu|K, S
+Untitled (TV Stone Tower)|1979|Park Hyunki, Güney Kore|Gerçek taşların arasına ekrandaki taş konur|K, S
+Roma|1987|Fabrizio Plessi, İtalya|Taş ve monitörlerden akan elektronik bir nehir|K, S
+Les larmes d’acier|1987|Marie-Jo Lafontaine, Belçika|Spor yapan bedenler, sunak gibi dizilmiş ekranlarda|K, S
+The More, The Better|1988|Nam June Paik, Güney Kore|1003 monitörlük kule; Seul Olimpiyatları için|K, T
+Rio VideoWall|1989|Dara Birnbaum, ABD|Alışveriş merkezinde 25 ekranlık kamusal video duvarı|T, S
+Inasmuch As It Is Always Already Taking Place|1990|Gary Hill, ABD|Kabuğu sökülmüş 16 monitörde parçalanmış beden|K, T
+The Watching|1992|Tony Oursler, ABD|Kumaş kuklaya yansıtılan konuşan yüzler; documenta 9|K, T
+#5|Feminist video: Avrupa ve ABD, 1973–1988|Kameranın sahibi değişince görünenler
+What a Woman Made|1973|Mako Idemitsu, Japonya ve ABD|Klozetteki tampon ve kadın eğitimi üzerine soğuk bir erkek sesi|K, S
+Take Off|1974|Susan Mogul, ABD|Acconci’ye esprili bir yanıt|K, S
+Art Herstory|1974|Hermine Freed, ABD|Sanatçı ünlü tabloların içine girip modelin yerine geçer|K, S
+Don’t Believe I’m an Amazon|1975|Ulrike Rosenbach, Almanya|Ok atılan Meryem tablosu ile sanatçının yüzü üst üste|K, S
+Maso et Miso vont en bateau|1976|Carole Roussopoulos, Delphine Seyrig ve ekibi, Fransa|Bir televizyon programı araya giren yazı ve kahkahalarla çürütülür|K, E
+Scum Manifesto 1967|1976|Carole Roussopoulos, Delphine Seyrig, Fransa|Biri okur, biri yazar; arkada televizyon haberleri|K, S
+Learn Where the Meat Comes From|1976|Suzanne Lacy, ABD|Yemek programı giderek yamyamlığa döner|K, S
+Vital Statistics of a Citizen, Simply Obtained|1977|Martha Rosler, ABD|Bedenin ölçülmesi bir denetim ritüeline dönüşür|K, S
+Technology/Transformation: Wonder Woman|1978–1979|Dara Birnbaum, ABD|Televizyondan alınan patlama ve dönüşlerle temellük|K, T, E
+Make Up – Make Down|1978|Sanja Iveković, Hırvatistan|Yüz görünmez, yalnız makyaj malzemesine dokunan eller|K, S
+Free, White and 21|1980|Howardena Pindell, ABD|Sanatçı hem kendini hem beyaz bir kadını oynar|K, S, E
+Measures of Distance|1988|Mona Hatoum, Birleşik Krallık|Annesinin Arapça mektupları görüntünün üstünde perde olur|K, S
+#6|Gerilla televizyonu: ABD, Fransa ve Birleşik Krallık, 1971–1991|Taşınabilir kamerayla yayına karşı yayın
+Y’a qu’à pas baiser|1971|Carole Roussopoulos, Fransa|Kürtaj hakkı yürüyüşü ve televizyonun söylemediği|K, S
+Four More Years|1972|TVTV, ABD|Cumhuriyetçi kurultayı, basına ve kulislere dönen hafif kameralarla|K, E
+Lord of the Universe|1974|TVTV, ABD|Bir guru buluşmasını izleyen belgesel; kamu televizyonunda yayınlandı|T, E
+Media Burn|1975|Ant Farm, ABD|Cadillac, yanan televizyon duvarına dalar|K, S, E
+The Eternal Frame|1975|Ant Farm, T. R. Uthco, ABD|Kennedy suikastının sokakta yeniden oynanması|K, S
+Healthcare: Your Money or Your Life|1977|Downtown Community Television Center, ABD|İki hastane üzerinden sağlık eşitsizliği|T, E
+Herb Schiller Reads The New York Times|1981|Paper Tiger Television, ABD|Karton dekor önünde gazeteyi satır satır okumak|K, E
+Handsworth Songs|1986|Black Audio Film Collective, Birleşik Krallık|1985 olaylarını arşiv, ses ve şiirle okuyan film; Channel 4|K, S, E
+Born to Be Sold|1988|Martha Rosler, Paper Tiger Television, ABD|“Bebek M” davasını ucuz peruk ve dekorla canlandırma|K, S
+Tongues Untied|1989|Marlon Riggs, ABD|Siyah eşcinsel erkeklerin şiiri; kamu televizyonunda tartışma yarattı|K, S, E
+The Gulf Crisis TV Project|1990–1991|Deep Dish TV ve Paper Tiger, ABD|Yurttaş kayıtlarını uyduyla dağıtan savaş karşıtı dizi|K, E
+#7|Karanlık odada video: Avrupa ve Kuzey Amerika, 1992–2012|Projeksiyon, yavaşlatma ve çok ekran
+Tall Ships|1992|Gary Hill, ABD|Koridorda yaklaşan hayalet figürler izleyiciye tepki verir|K, T
+Nantes Triptych|1992|Bill Viola, ABD|Doğum, su ve ölüm üç kanatlı bir sunakta|K, S
+24 Hour Psycho|1993|Douglas Gordon, Birleşik Krallık|Hitchcock’un filmi 24 saate yayılır|K, S, E
+The Greeting|1995|Bill Viola, ABD|Pontormo’nun Ziyaret’i aşırı yavaş canlanır|K, S
+Deadpan|1997|Steve McQueen, Birleşik Krallık|Buster Keaton’ın yıkılan ev numarası, sessiz ve tekrar tekrar|K, S
+Electric Earth|1999|Doug Aitken, ABD|Gece şehrinde yürüyen beden sekiz ekranda; Venedik Altın Aslanı|K, T
+The Third Memory|2000|Pierre Huyghe, Fransa|Banka soyguncusu, Köpeklerin Günü’nde anlatılan olayı kendisi düzeltir|K, S
+The House|2002|Eija-Liisa Ahtila, Finlandiya|Üç ekranda sesle mekânın ayrıldığı bir ruh hâli|K, T
+Pour Your Body Out|2008|Pipilotti Rist, İsviçre ve ABD|MoMA’nın avlusunu kaplayan, yatarak izlenen renkler|K, T
+The Clock|2010|Christian Marclay, İsviçre ve ABD|Film saatlerinden gerçek zamanlı 24 saat; Venedik Altın Aslanı|K, T, E
+The Visitors|2012|Ragnar Kjartansson, İzlanda|Dokuz ekran, dokuz oda, bir şarkı|K, S, E
+#8|Yazar radyo oyunu: Avrupa ve ABD, 1924–1978|Yalnız sesle kurulan sahne
+A Comedy of Danger|1924|Richard Hughes, Birleşik Krallık|Karanlık bir madende geçer; BBC için yazılan ilk oyunlardan|T, E
+Marémoto|1924|Gabriel Germinet, Pierre Cusy, Fransa|Batan bir geminin sahte canlı yayını|T, E
+Der Lindberghflug|1929|Bertolt Brecht, Kurt Weill, Paul Hindemith, Almanya|Dinleyiciyi söyleyene çeviren öğrenme oyunu|S, E
+The Fall of the City|1937|Archibald MacLeish, ABD|Radyo spikerini tragedya korosu yapan manzum oyun; genç Orson Welles|S, E
+The War of the Worlds|1938|Orson Welles, Howard Koch, ABD|Haber bülteni biçimini kurmacaya çeviren yayın|T, E, İ
+Pour en finir avec le jugement de dieu|1947|Antonin Artaud, Fransa|Çığlık ve vurmalılar; yayından bir gün önce yasaklandı|K, S, E
+Träume|1951|Günter Eich, Almanya|Beş kâbus; dinleyicilerin öfkeli telefonlarıyla tarihe geçti|S, E
+Under Milk Wood|1954|Dylan Thomas, Birleşik Krallık|Bir Galler kasabasının bir günü; Prix Italia|K, S
+All That Fall|1957|Samuel Beckett, Birleşik Krallık|Ses efektleri BBC Radiophonic Workshop’a giden yolu açtı|T, S, E
+Der gute Gott von Manhattan|1958|Ingeborg Bachmann, Almanya|Mahkeme biçiminde bir aşk oyunu|S, E
+Embers|1959|Samuel Beckett, Birleşik Krallık|Deniz sesi bir karakter olur; Prix Italia|K, S
+Die Maschine|1968|Georges Perec, Almanya|Bir bilgisayar Goethe’nin şiirini çözümler|S, T
+The Hitchhiker’s Guide to the Galaxy|1978|Douglas Adams, Birleşik Krallık|Rock albümü gibi katmanlanan ses tasarımı|T, İ
+#9|Yazar televizyonu: Avrupa ve ABD, 1964–1994|Yönetmen ve yazarların dizi ve televizyon filmi
+Culloden|1964|Peter Watkins, Birleşik Krallık|1746 savaşı, haber ekibi oradaymış gibi|T, E
+Cathy Come Home|1966|Ken Loach, Birleşik Krallık|Evsizliği ulusal tartışmaya çeviren oyun-belgesel|T, E
+La Prise de pouvoir par Louis XIV|1966|Roberto Rossellini, Fransa|İktidar, giysi ve sofra töreniyle anlatılır|S, E
+Scenes from a Marriage|1973|Ingmar Bergman, İsveç|Yakın yüz çekimleriyle altı bölümlük evlilik|T, E
+World on a Wire|1973|Rainer Werner Fassbinder, Almanya|Aynalarla kurulan simülasyon dünyası|T, S
+Six fois deux|1976|Jean-Luc Godard, Anne-Marie Miéville, Fransa|Televizyonun söyleşi biçimini söken altı program|S, E
+Berlin Alexanderplatz|1980|Rainer Werner Fassbinder, Almanya|Döblin’in romanı on üç bölüm ve bir son söz|K, S, E
+Quad|1981|Samuel Beckett, Almanya|Sözsüz, geometrik yürüyüş; televizyon için soyut dans|K, S
+Heimat|1984|Edgar Reitz, Almanya|Bir köyün 1919’dan 1982’ye belleği|K, E
+The Singing Detective|1986|Dennis Potter, Jon Amiel, Birleşik Krallık|Hastalık, polisiye ve şarkı iç içe|T, E
+Dekalog|1988|Krzysztof Kieślowski, Polonya|Bir sitede on emir üzerine on film|K, E
+Elephant|1989|Alan Clarke, Birleşik Krallık|Neredeyse sözsüz 18 cinayet; yürüyen kamera|T, E
+Twin Peaks|1990|David Lynch, Mark Frost, ABD|Sürrealist düş mantığını dizi polisiyesine taşır|S, E, İ
+Riget|1994|Lars von Trier, Danimarka|Sepya görüntü ve elde kamerayla hastane hayaletleri|T, E
+#10|Sanatı anlatan televizyon: Avrupa ve ABD, 1962–1988|Tabloya bakmanın ekran biçimleri
+Pop Goes the Easel|1962|Ken Russell, Birleşik Krallık|Peter Blake ve Pauline Boty’yle pop kurgusu|S, T
+Elgar|1962|Ken Russell, Birleşik Krallık|Besteci portresinde canlandırma ve manzara|T, E
+Civilisation|1969|Kenneth Clark, Birleşik Krallık|Renkli yayın için çekilen Batı sanatı tarihi; Avrupa merkezciliği de tartışılır|T, E
+Ways of Seeing|1972|John Berger, Mike Dibb, Birleşik Krallık|Çıplak, reklam ve kopya üzerine karşı ders|T, S, E
+The Shock of the New|1980|Robert Hughes, Birleşik Krallık|Modern sanatın sekiz bölümlük eleştirel öyküsü|S, E
+The Joy of Painting|1983|Bob Ross, ABD|Yarım saatte ıslak üstüne ıslak boya; televizyonun resim dersi|T, İ
+State of the Art|1987|Sandy Nairne, John Wyver, Geoff Dunlop, Birleşik Krallık|1980’lerin sanatını sunucusuz, konulara göre anlatır|S, E
+Palettes|1988|Alain Jaubert, Fransa|Tek tabloyu röntgen ve canlandırmayla açan seri|T, S
+#11|Japonya’da video sanatı, 1968–2007|Mıknatıs, iletişim ve aile dramı
+Magnetic Scramble|1968|Toshio Matsumoto|Mıknatısla bozulan protesto haberleri|T, E
+Oh! My Mother|1969|Kohei Ando|Televizyon stüdyosunun geri beslemesiyle yapılmış kısa iş|K, T
+Friends of Minamata Victims – Video Diary|1972|Fujiko Nakaya|Cıva kirliliğine karşı oturma eylemi; kayıt eylemcilere gösterildi|K, S
+Lapse Communication|1972|Hakudo Kobayashi|Bir hareket kişiden kişiye kopyalandıkça değişir|K, S
+Las Meninas|1974|Katsuhiro Yamaguchi|İzleyici Velázquez’in tablosuna canlı görüntüyle girer|S, T
+Hand No. 2|1976|Keigo Yamamoto|Gerçek el ile ekrandaki el buluşur|K, T
+Camera, Monitor, Frame|1976|Takahiko Iimura|“Bu bir kameradır”: videonun dilbilgisi|K, S
+HIDEO, It’s Me, Mama|1983|Mako Idemitsu|Oğul yalnız televizyonun içinde yaşar|K, S
+Video Letter|1983|Shuji Terayama, Shuntaro Tanikawa|İki şairin birbirine yolladığı videolar|K, S
+S/N|1994|Dumb Type|AIDS, kimlik ve yansıyan metinle sahne ve video|K, S, E
+Miko no Inori|1996|Mariko Mori|Havaalanında kristal küreyle fütürist rahibe|K, S
+Human Opera XXX|2007|Meiro Koizumi|Gerçek acı anlatısı, yönetmenin müdahalesiyle çöker|K, E
+#12|Çin, Tayvan ve Güney Kore’de video sanatı, 1988–2016|Tekrar, kentleşme ve bellek
+30 x 30|1988|Zhang Peili, Çin|Aynayı kırıp yapıştırmak; Çin’in ilk video sanatı işi sayılır|K, S, E
+Document on Hygiene No. 3|1991|Zhang Peili, Çin|Sabunla bir tavuğu yıkamanın sıkıcı düzeni|K, S
+Fish on Dish|1992|Yuan Goang-ming, Tayvan|Gerçek tabakta yüzen yansıtılmış balık|K, T
+Touching My Father|1997|Song Dong, Çin|Oğlunun yansıtılmış eli babasına dokunur|K, S
+A Needle Woman|1999–2001|Kimsooja, Güney Kore|Dünya kalabalıklarında kıpırdamadan duran sırt|K, S
+Lingchi: Echoes of a Historical Photograph|2002|Chen Chieh-jen, Tayvan|Bir işkence fotoğrafının bakışı geri çevrilir|K, S, E
+Seven Intellectuals in a Bamboo Forest|2003–2007|Yang Fudong, Çin|Eski bir bilge öyküsü, siyah beyaz ve yönsüz gençlerle|K, S
+Whose Utopia|2006|Cao Fei, Çin|Ampul fabrikasında işçilerin düşleri|K, S
+RMB City|2007|Cao Fei, Çin|Second Life’ta kurulan Çin kenti|K, T, S
+Citizen’s Forest|2016|Park Chan-kyong, Güney Kore|Modern Kore’nin yası, parşömen resim biçiminde üç ekranda|K, S
+#13|Latin Amerika’da video sanatı, 1966–2016|Diktatörlük, beden ve harita
+Simultaneidad en simultaneidad|1966|Marta Minujín, Arjantin|İzleyiciler kendilerini televizyonda ve radyoda buldu|T, S
+Passagens I|1974|Anna Bella Geiger, Brezilya|Hep aynı merdiveni çıkan sanatçı|K, S
+Marca registrada|1975|Letícia Parente, Brezilya|Ayağının altına “Made in Brasil” diker|K, S, E
+Video Trans Americas|1973–1976|Juan Downey, Şili ve ABD|Kameralı yolculukla kıtanın topluluklarını birbirine göstermek|K, S
+İsimsiz (A morte do horror dizisi)|1981|Sonia Andrade, Brezilya|Televizyonun şiddetine sessiz bedensel karşılıklar|K, S
+Flor cósmica|1977|Pola Weiss, Meksika|Meksika’nın ilk video sanatçısından dans ve renk|T, S
+The Laughing Alligator|1979|Juan Downey, Şili ve ABD|Yanomamilerle yaşam; antropolojiyi tersine çeviren bakış|K, S
+Parabolic People|1991|Sandra Kogut, Brezilya|Altı kentte sokağa konan video kabinleri, katman katman|K, T
+Musa paradisiaca|1996|José Alejandro Restrepo, Kolombiya|Muz salkımlarının altında katliam haberleri|K, S
+Re/trato|2004|Oscar Muñoz, Kolombiya|Suyla çizilen otoportre kurudukça silinir|K, S
+Dormimundo|1998|Ximena Cuevas, Meksika|Meksika’da gündelik yalanlar üzerine kısa videolar|K, S
+O peixe|2016|Jonathas de Andrade, Brezilya|Balıkçılar balığı kucaklar; etnografik filme kuşkulu bir bakış|K, S
+#14|Türkiye, İran ve Arap dünyasından video, 1974–2015|Kimlik, tanıklık ve uydurma arşiv
+Başsız Kadın ya da Göbek Dansı|1974|Nil Yalter, Türkiye ve Fransa|Karnına yazdığı metin dansla hareket eder; ilk feminist videolardan|K, S
+semiha b. unplugged|1997|Kutluğ Ataman, Türkiye|Semiha Berksoy’un yaklaşık sekiz saatlik portresi|K, S
+Turbulent|1998|Shirin Neshat, İran ve ABD|Karşılıklı iki ekran: şarkı söyleyebilen ve söyleyemeyen|K, S, E
+Road to Tate Modern|2003|Erkan Özgen, Şener Özmen, Türkiye|Takım elbiseyle, at ve eşekle dağlarda Tate’i arayan iki Don Kişot|K, S
+Hostage: The Bachar Tapes|2001|Walid Raad, Atlas Group, Lübnan|Uydurma bir rehinenin inandırıcı kaseti|K, S
+Tornistan|2002|Fikret Atay, Türkiye|Batman’da küçük bir odada yerel gündelik hayat|K, S
+Küba|2004|Kutluğ Ataman, Türkiye|Kırk eski televizyonda İstanbul’un bir mahallesi; Carnegie Ödülü|K, T, S
+Ben Askerim (I, Soldier)|2005|Köken Ergun, Türkiye|19 Mayıs törenini iki ekranda okur|K, S
+Harem|2009|İnci Eviner, Türkiye|Melling’in gravürü tekrar eden küçük hareketlerle canlanır|K, S
+Jewel|2010|Hassan Khan, Mısır|İki adamın şaabi müzikle dansı|K, S
+Cabaret Crusades|2010–2015|Wael Shawky, Mısır|Haçlı Seferleri kuklalarla ve Arap kaynaklarıyla|K, S, E
+Wonderland|2013|Halil Altındere, Türkiye|Sulukule’de kentsel dönüşüme karşı rap; MoMA|K, S, E
+Resistance|2013|Ali Kazma, Türkiye|Beden üzerindeki denetim; Venedik Türkiye Pavyonu|K, S
+#15|Afrika’dan ve diasporasından video, 1989–2016|Arşiv, deniz ve beden
+Looking for Langston|1989|Isaac Julien, Birleşik Krallık|Harlem Rönesansı üzerine siyah beyaz bir düş|K, S, E
+Alien|1998|Minnette Vári, Güney Afrika|Haber görüntülerindeki bedenlerin yerine sanatçınınki|K, T
+Brave New World II|1999|Theo Eshetu, Etiyopya ve Birleşik Krallık|Bir televizyonun aynalarla küreye dönüşmesi|K, T
+Snow White|2001|Berni Searle, Güney Afrika|Üstüne dökülen un ve suyla hamur yoğuran sanatçı|K, S
+The Water|2002|Moataz Nasr, Mısır|Suya yansıyan yüzler bir ayakla dağılır|K, S
+Un Ballo in Maschera|2004|Yinka Shonibare, Birleşik Krallık ve Nijerya|Kral III. Gustav suikastı Afrika kumaşlı baloda döner|K, S
+Mémoire|2006|Sammy Baloji, Kongo DC|Lubumbaşi maden harabesinde dans ve sömürge sesleri|K, S
+Obscure White Messenger|2010|Penny Siopis, Güney Afrika|Bulunmuş ev filmlerinden bir suikastçının öyküsü|K, S
+Ten Thousand Waves|2010|Isaac Julien, Birleşik Krallık|Dokuz ekranda göç ve Mazu söylencesi|K, T, S
+Iyeza|2011|Kudzanai Chiurai, Zimbabve|Son Akşam Yemeği düzeninde şiddet tablosu|K, S
+Vertigo Sea|2015|John Akomfrah, Birleşik Krallık ve Gana|Üç ekranda denizin göç ve av tarihi; Venedik Bienali|K, S, E
+Love Is the Message, the Message Is Death|2016|Arthur Jafa, ABD|Siyah Amerika üzerine yedi buçuk dakikalık buluntu kurgu|K, T, E
