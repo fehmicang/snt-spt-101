@@ -1,0 +1,168 @@
+@tk-author|tvauthor|1964–1994|twin-peaks|world|berlin-alexanderplatz,dekalog,twin-peaks,scenes-from-a-marriage,cathy-come-home
+i.tr: Televizyon uzun süre "küçük" sayıldı. Oysa bir romanı on beş saate yaymak, bir yüzü dakikalarca göstermek ya da milyonlarla aynı akşam konuşmak sinemada mümkün değildi. Bazı yönetmenler ve yazarlar tam bunun için ona geldi.
+i.fr: La télévision est longtemps jugée « mineure ». Mais étaler un roman sur quinze heures, tenir un visage plusieurs minutes, parler le même soir à des millions de gens : le cinéma ne le pouvait pas. Des cinéastes et des écrivains viennent à elle pour cela.
+i.en: Television was long thought of as "minor". Yet cinema could not stretch a novel over fifteen hours, hold a face for minutes or speak to millions on one evening. Some directors and writers came to it for exactly that.
+d.tr: Britanya'da BBC, Ken Loach ve Peter Watkins gibi gençlere sokakta çekim yaptırdı. Almanya'da WDR, Fassbinder ve Reitz'in uzun anlatılarına para verdi. Bergman, Kieślowski, von Trier ve Lynch diziyi kendi dünyalarının bir uzantısı yaptı.
+d.fr: En Grande-Bretagne, la BBC laisse de jeunes auteurs comme Ken Loach et Peter Watkins tourner dans la rue. En Allemagne, la WDR finance les longs récits de Fassbinder et de Reitz. Bergman, Kieślowski, von Trier et Lynch font de la série un prolongement de leur monde.
+d.en: In Britain the BBC let young directors such as Ken Loach and Peter Watkins shoot in the street. In Germany WDR paid for the long stories of Fassbinder and Reitz. Bergman, Kieślowski, von Trier and Lynch made the series an extension of their own worlds.
+h1.tr: Haber gibi çekilmiş geçmiş
+h1.fr: Le passé filmé comme l'actualité
+h1.en: The past filmed like the news
+t1.tr: Culloden'da muhabir, 1746'daki askere mikrofon uzatır. Bu imkânsız söyleşi, resmî tarihin kimin ağzından yazıldığını sordurur.
+t1.fr: Dans Culloden, un reporter tend son micro à un soldat de 1746. Cet entretien impossible fait demander par qui l'histoire officielle est écrite.
+t1.en: In Culloden a reporter holds a microphone out to a soldier of 1746. This impossible interview makes us ask who gets to write official history.
+w1: culloden
+h2.tr: Dizide düş mantığı
+h2.fr: La logique du rêve dans la série
+h2.en: Dream logic in a series
+t2.tr: Twin Peaks'te ipucu laboratuvardan değil, bir rüyadan gelir. Ana kanalda yayınlanan bir polisiye, böylece sürrealizmin kapısını milyonlara açtı.
+t2.fr: Dans Twin Peaks, l'indice vient d'un rêve, pas d'un laboratoire. Un feuilleton policier de grande chaîne ouvre ainsi à des millions de gens la porte du surréalisme.
+t2.en: In Twin Peaks the clue comes from a dream, not a laboratory. A crime series on a main channel thus opened the door of surrealism to millions.
+w2: twin-peaks
+s.tr: Küçük ekranın gücü uzunluk ve yakınlıktır. Bugün "sinema gibi" denen diziler, bu kırk yıllık deneyin üstünde durur.
+s.fr: La force du petit écran, c'est la durée et la proximité. Les séries dites « comme au cinéma » reposent sur ces décennies d'essais.
+s.en: The strength of the small screen is length and closeness. Series now called "cinematic" stand on these decades of experiment.
+@tk-lesson|tvlesson|1962–1988|ways-of-seeing|world|ways-of-seeing,joy-of-painting,civilisation,shock-of-the-new
+i.tr: Televizyon milyonlarca insanı ilk kez bir tablonun karşısına oturttu. Ama ekran tabloyu küçültür, keser, yakınlaştırır ve yanına müzik koyar. Sanatı anlatan programlar bu yüzden hem ders hem de bir bakış biçimidir.
+i.fr: La télévision a mis des millions de gens devant un tableau pour la première fois. Mais l'écran rapetisse l'œuvre, la coupe, l'agrandit, lui ajoute de la musique. Une émission d'art est donc une leçon, et aussi une manière de regarder.
+i.en: Television sat millions of people in front of a painting for the first time. But the screen shrinks the picture, crops it, moves in close and adds music. Programmes about art are therefore both a lesson and a way of looking.
+d.tr: BBC'nin Monitor programı 1958'de başladı; Ken Russell portreyi küçük bir filme çevirdi. Kenneth Clark 1969'da ustaları övdü, John Berger üç yıl sonra aynı tablolara sınıf ve cinsiyet sorularıyla baktı. Fransa'da Alain Jaubert tabloyu laboratuvara götürdü.
+d.fr: Le magazine Monitor de la BBC commence en 1958, et Ken Russell fait du portrait un petit film. En 1969, Kenneth Clark célèbre les maîtres ; trois ans plus tard, John Berger regarde les mêmes tableaux en parlant de classe et de genre. En France, Alain Jaubert mène le tableau au laboratoire.
+d.en: The BBC's arts programme Monitor began in 1958, and Ken Russell turned the portrait into a small film. In 1969 Kenneth Clark praised the masters; three years later John Berger looked at the same pictures with questions about class and gender. In France Alain Jaubert took the painting to the laboratory.
+h1.tr: Aynı tablo, iki ses
+h1.fr: Un même tableau, deux voix
+h1.en: One painting, two voices
+t1.tr: Gainsborough'nun Bay ve Bayan Andrews tablosunda Clark doğa sevgisini, Berger toprak mülkiyetini görür. Ways of Seeing, bakanın nereden baktığını sorar.
+t1.fr: Devant Monsieur et Madame Andrews de Gainsborough, Clark voit l'amour de la nature, Berger la propriété de la terre. Ways of Seeing demande d'où l'on regarde.
+t1.en: In Gainsborough's Mr and Mrs Andrews, Clark sees a love of nature and Berger sees ownership of land. Ways of Seeing asks where the viewer is standing.
+w1: ways-of-seeing
+h2.tr: Boyamayı seyretmek
+h2.fr: Regarder peindre
+h2.en: Watching someone paint
+t2.tr: The Joy of Painting'de sonuç kadar süreç de seyirliktir. Islak üstüne ıslak tekniği hızlıdır; yumuşak ses ve kesintisiz çekim izleyeni sakinleştirir.
+t2.fr: Dans The Joy of Painting, le processus se regarde autant que le résultat. La technique humide sur humide va vite ; la voix douce et les longs plans apaisent.
+t2.en: In The Joy of Painting the process is as watchable as the result. Wet-on-wet is fast, and the soft voice and long takes are calming.
+w2: joy-of-painting
+s.tr: Kamera tabloya asla tarafsız bakmaz: kadraj, ses ve sıra bir yorumdur. Bu programları sanat eserine bakar gibi izlemek gerekir.
+s.fr: La caméra ne regarde jamais un tableau de façon neutre : cadrage, voix et ordre sont une interprétation. Ces émissions se regardent comme des œuvres.
+s.en: A camera never looks at a painting neutrally: framing, voice and order are an interpretation. These programmes deserve to be watched as closely as the works.
+@tk-jp|tvjapan|1968–2007|hideo-its-me-mama|asia|hideo-its-me-mama,magnetic-scramble,minamata-video-diary,miko-no-inori
+i.tr: Dünyanın video kameralarını Japonya üretiyordu, ama Japon sanatçılar bu aygıtı hemen müzede bulmadı. 1972'de Tokyo'daki Sony binasında açılan "Video İletişim: Kendin Yap Seti" sergisinden sonra Video Hiroba topluluğu doğdu.
+i.fr: Le Japon fabrique les caméras du monde entier, mais les artistes japonais ne trouvent pas aussitôt la vidéo au musée. Le collectif Video Hiroba naît en 1972, après l'exposition « Video Communication: Do-It-Yourself Kit » dans l'immeuble Sony de Tokyo.
+i.en: Japan made the world's video cameras, yet Japanese artists did not find video in museums straight away. The group Video Hiroba was born in 1972 after the exhibition "Video Communication: Do-It-Yourself Kit" in the Sony Building in Tokyo.
+d.tr: Topluluğun üyeleri bir kamerayı ortak satın aldı. Kimi, Fujiko Nakaya gibi toplumsal olaylara gitti; kimi, Hakudo Kobayashi gibi iletişimin nasıl bozulduğunu oyunla inceledi. Mako Idemitsu 1980'lerde aile dramını, Dumb Type 1990'larda bedeni ve AIDS'i öne çıkardı.
+d.fr: Les membres achètent une caméra en commun. Certains, comme Fujiko Nakaya, vont vers les luttes sociales ; d'autres, comme Hakudo Kobayashi, étudient par le jeu les ratés de la communication. Mako Idemitsu traite du drame familial dans les années 1980, Dumb Type du corps et du sida dans les années 1990.
+d.en: Its members bought one camera together. Some, like Fujiko Nakaya, went to social struggles; others, like Hakudo Kobayashi, used games to study how communication goes wrong. Mako Idemitsu took up family drama in the 1980s and Dumb Type the body and AIDS in the 1990s.
+h1.tr: Kaydı hemen geri vermek
+h1.fr: Rendre l'image aussitôt
+h1.en: Giving the picture back at once
+t1.tr: Nakaya eylemi çekti ve görüntüyü orada, eylemcilere gösterdi. Video burada bir eser olmadan önce insanların kendini görmesini sağlayan bir araçtır.
+t1.fr: Nakaya filme la protestation et montre les images sur place aux manifestants. Avant d'être une œuvre, la vidéo permet ici aux gens de se voir.
+t1.en: Nakaya filmed the protest and showed the pictures to the protesters on the spot. Before it is a work, video here is a way for people to see themselves.
+w1: minamata-video-diary
+h2.tr: Evin içindeki ekran
+h2.fr: L'écran dans la maison
+h2.en: The screen inside the home
+t2.tr: Idemitsu'nun videolarında odada hep açık bir televizyon vardır ve içinde ailenin söylenmeyen düşünceleri oynar. Ekran, annenin zihnine açılan bir penceredir.
+t2.fr: Dans les vidéos d'Idemitsu, un téléviseur est toujours allumé dans la pièce : il joue les pensées tues de la famille. L'écran est une fenêtre sur l'esprit de la mère.
+t2.en: In Idemitsu's videos a television is always on in the room, playing the family's unspoken thoughts. The screen is a window into the mother's mind.
+w2: hideo-its-me-mama
+s.tr: Japon video sanatı teknolojiyi övmek yerine ona sakin sorular sorar: kim kiminle konuşuyor, kim kimi görüyor?
+s.fr: L'art vidéo japonais ne célèbre pas la technique : il lui pose des questions calmes. Qui parle à qui, qui voit qui ?
+s.en: Japanese video art does not celebrate technology but asks it quiet questions: who is talking to whom, and who sees whom?
+@tk-cn|tvchina|1988–2016|whose-utopia|asia|a-needle-woman,whose-utopia,30-x-30,rmb-city,seven-intellectuals
+i.tr: Çin'de video sanatı 1988'de, Zhang Peili'nin bir aynayı kırıp yapıştırdığı uzun bir kayıtla başladı sayılır. Otuz yıl içinde sanatçılar, dünyanın en hızlı değişen kentlerini, fabrikalarını ve anlatılmayan geçmişlerini ekrana taşıdı.
+i.fr: On fait débuter l'art vidéo en Chine en 1988, avec un long enregistrement où Zhang Peili brise et recolle un miroir. En trente ans, les artistes portent à l'écran les villes qui changent le plus vite, leurs usines et des passés que l'on tait.
+i.en: Video art in China is usually said to begin in 1988, with a long tape in which Zhang Peili breaks and mends a mirror. In thirty years artists brought to the screen the fastest-changing cities on earth, their factories and pasts left untold.
+d.tr: Tayvan'da 1987'de sıkıyönetimin, Güney Kore'de aynı yıllarda askerî yönetimin bitmesi yeni bir bellek alanı açtı. Chen Chieh-jen sömürge şiddetine, Park Chan-kyong bastırılmış yasa döndü. Cao Fei ise genç işçilerin ve çevrim içi kuşağın düşlerini çekti.
+d.fr: À Taïwan, la levée de la loi martiale en 1987 et, en Corée du Sud, la fin du régime militaire ouvrent un champ de mémoire. Chen Chieh-jen revient sur la violence coloniale, Park Chan-kyong sur un deuil refoulé. Cao Fei filme les rêves des jeunes ouvriers et de la génération en ligne.
+d.en: The lifting of martial law in Taiwan in 1987 and the end of military rule in South Korea in the same years opened a space for memory. Chen Chieh-jen returned to colonial violence and Park Chan-kyong to suppressed mourning. Cao Fei filmed the dreams of young workers and the online generation.
+h1.tr: Hareketsiz duran beden
+h1.fr: Le corps immobile
+h1.en: The body that stands still
+t1.tr: Kimsooja, kalabalığın ortasında yalnızca durur. Kimi bakar, kimi çarpar, kimi görmez; asıl görüntü, kentin bir yabancıya nasıl davrandığıdır.
+t1.fr: Au milieu de la foule, Kimsooja se contente d'être là. Les uns regardent, les autres la bousculent ou l'ignorent : on voit comment une ville traite une inconnue.
+t1.en: Amid the crowd Kimsooja simply stands. Some look, some bump into her and some do not notice; what we see is how a city treats a stranger.
+w1: a-needle-woman
+h2.tr: Eski resim, yeni gençler
+h2.fr: Peinture ancienne, jeunesse nouvelle
+h2.en: Old painting, new youth
+t2.tr: Yang Fudong siyah beyaz film kullanır ve sis, dağ, boşluk gibi mürekkep resmi öğelerini kurar. İçindeki gençler ise ne yapacağını bilmez: güzellik ile kararsızlık yan yanadır.
+t2.fr: Yang Fudong filme en noir et blanc et compose brume, montagne et vide comme dans la peinture à l'encre. Ses jeunes gens ne savent que faire : la beauté côtoie l'indécision.
+t2.en: Yang Fudong uses black-and-white film and composes mist, mountain and empty space as in ink painting. The young people inside do not know what to do, so beauty stands next to doubt.
+w2: seven-intellectuals
+s.tr: Bu işler gürültülü bir değişimi sessizlik, tekrar ve yavaşlıkla anlatır. Küçük bir jest, koca bir kentin karşısında ağırlık kazanır.
+s.fr: Ces œuvres disent un changement bruyant par le silence, la répétition et la lenteur. Un petit geste y pèse face à une ville entière.
+s.en: These works speak of noisy change through silence, repetition and slowness. A small gesture gains weight against an entire city.
+@tk-lat|tvlatin|1966–2016|marca-registrada|americas|marca-registrada,video-trans-americas,o-peixe,laughing-alligator
+i.tr: Brezilya'da ilk video kuşağı 1974'te, ülkeye getirilen tek bir taşınabilir kamerayla çalıştı. Askerî yönetim altında büyük sözler tehlikeliydi; sanatçılar evde, kısa ve sessiz kasetler çekti. Bir iğne ya da bir merdiven yetiyordu.
+i.fr: Au Brésil, la première génération vidéo travaille en 1974 avec une seule caméra portable rapportée de l'étranger. Sous le régime militaire, les grands discours sont dangereux : on tourne chez soi des bandes brèves et muettes. Une aiguille ou un escalier suffit.
+i.en: In Brazil the first video generation worked in 1974 with a single portable camera brought into the country. Under military rule big statements were dangerous, so artists made short, silent tapes at home. A needle or a staircase was enough.
+d.tr: Arjantin'de Marta Minujín daha 1966'da kitle iletişimini sahneye çevirdi. Şilili Juan Downey kamerayla kıtayı dolaştı, Meksika'da Pola Weiss dansı ve kenti birleştirdi. Kolombiya'da José Alejandro Restrepo ile Oscar Muñoz şiddeti göstermek yerine izini sürdü.
+d.fr: En Argentine, Marta Minujín met en scène les médias dès 1966. Le Chilien Juan Downey parcourt le continent caméra à l'épaule, et Pola Weiss unit danse et ville au Mexique. En Colombie, José Alejandro Restrepo et Oscar Muñoz suivent les traces de la violence au lieu de la montrer.
+d.en: In Argentina Marta Minujín turned the mass media into a stage as early as 1966. The Chilean Juan Downey crossed the continent with a camera, and in Mexico Pola Weiss joined dance and city. In Colombia José Alejandro Restrepo and Oscar Muñoz followed the traces of violence instead of showing it.
+h1.tr: Damgalanan beden
+h1.fr: Le corps estampillé
+h1.en: The stamped body
+t1.tr: Parente, çocukların topuk derisine iplik geçirme oyununu siyasi bir işarete çevirir. "Made in Brasil" yanlış yazılmış gibidir: yarısı İngilizce, yarısı Portekizce.
+t1.fr: Parente transforme en signe politique le jeu d'enfant qui consiste à passer un fil dans la peau du talon. « Made in Brasil » est écrit moitié en anglais, moitié en portugais.
+t1.en: Parente turns the children's game of threading the skin of the heel into a political sign. "Made in Brasil" is written half in English and half in Portuguese.
+w1: marca-registrada
+h2.tr: Kamerayı geri çevirmek
+h2.fr: Retourner la caméra
+h2.en: Turning the camera round
+t2.tr: Downey Yanomamilerle yaşarken belgesel dilinin kendisiyle oynar. Kimi zaman çekilen o olur; "biz" ile "onlar" arasındaki çizgi bulanıklaşır.
+t2.fr: En vivant avec les Yanomami, Downey joue avec le langage même du documentaire. Parfois c'est lui que l'on filme, et la ligne entre « nous » et « eux » se brouille.
+t2.en: Living with the Yanomami, Downey plays with the language of documentary itself. Sometimes he is the one being filmed, and the line between "us" and "them" blurs.
+w2: laughing-alligator
+s.tr: Bu işlerde ironi, sansüre karşı bir kalkandır. Küçük ve gündelik olan, kıtanın siyasetini taşır.
+s.fr: Dans ces œuvres, l'ironie protège de la censure. Le petit et le quotidien portent la politique du continent.
+s.en: In these works irony is a shield against censorship. The small and the everyday carry the politics of a continent.
+@tk-mena|tvmena|1974–2013|turbulent|middleeast|basiz-kadin,turbulent,wonderland-altindere,cabaret-crusades,kuba-ataman
+i.tr: Nil Yalter 1974'te Paris'te, göbeğine yazdığı yazıyla hem Fransa'nın hem Türkiye'nin ilk video sanatı örneklerinden birini yaptı. Video Türkiye'de 1990'larda, İstanbul Bienali çevresinde yaygınlaştı; Beyrut ve Kahire'de de savaş ve kent belleğinin aracı oldu.
+i.fr: En 1974, à Paris, Nil Yalter écrit sur son ventre et signe l'une des premières œuvres vidéo de France et de Turquie. En Turquie, la vidéo se répand dans les années 1990 autour de la Biennale d'Istanbul ; à Beyrouth et au Caire, elle sert la mémoire de la guerre et de la ville.
+i.en: In Paris in 1974 Nil Yalter wrote on her belly and made one of the first works of video art for both France and Turkey. In Turkey video spread in the 1990s around the Istanbul Biennial; in Beirut and Cairo it became a tool for the memory of war and the city.
+d.tr: Kutluğ Ataman insanları saatlerce konuşturur, Köken Ergun törenleri açıklamasız gösterir. Walid Raad, Lübnan savaşı için uydurma bir arşiv kurdu. Shirin Neshat ve Wael Shawky tarihi, ses ve kuklayla sahneye taşıdı. Erkan Özgen, Şener Özmen ve Fikret Atay Diyarbakır ile Batman'dan sanat merkezlerine baktı.
+d.fr: Kutluğ Ataman laisse parler les gens pendant des heures, Köken Ergun montre les cérémonies sans commentaire. Walid Raad invente une archive de la guerre du Liban. Shirin Neshat et Wael Shawky mettent l'histoire en scène par la voix et la marionnette. Erkan Özgen, Şener Özmen et Fikret Atay regardent les centres de l'art depuis Diyarbakır et Batman.
+d.en: Kutluğ Ataman lets people talk for hours, and Köken Ergun shows ceremonies without comment. Walid Raad built an invented archive of the Lebanese war. Shirin Neshat and Wael Shawky staged history through voice and puppets. Erkan Özgen, Şener Özmen and Fikret Atay looked at the centres of art from Diyarbakır and Batman.
+h1.tr: Karşılıklı iki ekran
+h1.fr: Deux écrans face à face
+h1.en: Two screens facing each other
+t1.tr: Turbulent'ta izleyici iki görüntünün arasında kalır ve ikisini birden göremez. İran'da kadınların topluluk önünde tek başına şarkı söylemesinin yasak olması, böylece bedenle hissedilir.
+t1.fr: Dans Turbulent, le spectateur se tient entre deux images et ne peut les voir ensemble. L'interdiction faite aux Iraniennes de chanter seules en public se ressent ainsi dans le corps.
+t1.en: In Turbulent the viewer stands between two images and cannot see both at once. The ban on women singing solo in public in Iran is felt in this way in the body.
+w1: turbulent
+h2.tr: Uydurma bir tanık
+h2.fr: Un témoin inventé
+h2.en: An invented witness
+t2.tr: Raad'ın rehinesi inandırıcıdır, çünkü belgesel dilinin bütün işaretlerini taşır. Soru yalan söyleyip söylemediği değil, hangi öykülerin hiç anlatılmadığıdır.
+t2.fr: L'otage de Raad est crédible, car il porte tous les signes du documentaire. La question n'est pas de savoir s'il ment, mais quelles histoires n'ont jamais été racontées.
+t2.en: Raad's hostage is believable because he carries every sign of documentary. The question is not whether he lies but which stories were never told.
+w2: hostage-bachar-tapes
+s.tr: Bu videolarda törenler, şarkılar ve tanıklıklar yeniden oynanır. Kimin sesi duyuluyor, tarihi kim anlatıyor sorusu hepsini birleştirir.
+s.fr: Dans ces vidéos, cérémonies, chants et témoignages sont rejoués. Une question les unit : quelle voix entend-on, et qui raconte l'histoire ?
+s.en: In these videos ceremonies, songs and testimonies are played again. One question joins them: whose voice is heard, and who tells history?
+@tk-afr|tvafrica|1989–2016|vertigo-sea|africa|vertigo-sea,looking-for-langston,ten-thousand-waves,un-ballo-in-maschera,love-is-the-message
+i.tr: Güney Afrika'da video, 1990'larda apartheid'ın sonuyla aynı anda sanatın dili oldu. Londra'da ise Karayip ve Afrika kökenli sanatçılar daha 1980'lerde kendi atölyelerini kurmuştu. İkisi de aynı soruyu sordu: arşivde bizi kim çekti?
+i.fr: En Afrique du Sud, la vidéo devient une langue de l'art au moment où finit l'apartheid, dans les années 1990. À Londres, des artistes d'origine caribéenne et africaine ont fondé leurs ateliers dès les années 1980. Tous posent la même question : dans l'archive, qui nous a filmés ?
+i.en: In South Africa video became a language of art in the 1990s, just as apartheid ended. In London, artists of Caribbean and African descent had set up their own workshops in the 1980s. Both asked the same question: who filmed us in the archive?
+d.tr: Isaac Julien Sankofa'nın, John Akomfrah ise Black Audio Film Collective'in kurucularındandır. Berni Searle ve Minnette Vári kendi bedenleriyle çalıştı, Penny Siopis bulunmuş ev filmlerini kesti. Sammy Baloji Katanga madenlerinde, Moataz Nasr Kahire sokaklarında bugünün izini sürdü.
+d.fr: Isaac Julien est l'un des fondateurs de Sankofa, John Akomfrah du Black Audio Film Collective. Berni Searle et Minnette Vári travaillent avec leur propre corps, Penny Siopis remonte des films de famille trouvés. Sammy Baloji suit les traces du présent dans les mines du Katanga, Moataz Nasr dans les rues du Caire.
+d.en: Isaac Julien was a founder of Sankofa and John Akomfrah of the Black Audio Film Collective. Berni Searle and Minnette Vári worked with their own bodies, and Penny Siopis cut up found home movies. Sammy Baloji followed traces of the present in the mines of Katanga and Moataz Nasr in the streets of Cairo.
+h1.tr: Üç ekran, tek deniz
+h1.fr: Trois écrans, une mer
+h1.en: Three screens, one sea
+t1.tr: Vertigo Sea'de bir balina avı, köle ticareti ve bugünün tekneleri aynı anda görünür. Görüntüler birbirini açıklamaz; bağlantıyı izleyen kurar.
+t1.fr: Dans Vertigo Sea, chasse à la baleine, traite et bateaux d'aujourd'hui apparaissent ensemble. Les images ne s'expliquent pas l'une l'autre : au spectateur de faire le lien.
+t1.en: In Vertigo Sea a whale hunt, the slave trade and today's boats appear together. The images do not explain one another, and the viewer makes the link.
+w1: vertigo-sea
+h2.tr: Kumaşın yalanı
+h2.fr: Le mensonge du tissu
+h2.en: The lie of the cloth
+t2.tr: Shonibare'nin balosunda herkes "Afrika" kumaşı giyer. Oysa bu desenler Endonezya batiğinden esinle Hollanda'da basıldı, Batı Afrika'da satıldı: kimlik, ticaretin dokuduğu bir şeydir.
+t2.fr: Au bal de Shonibare, tous portent du tissu « africain ». Or ces motifs, inspirés du batik indonésien, furent imprimés aux Pays-Bas et vendus en Afrique de l'Ouest : l'identité est tissée par le commerce.
+t2.en: At Shonibare's ball everyone wears "African" cloth. Yet the patterns, inspired by Indonesian batik, were printed in the Netherlands and sold in West Africa: identity is woven by trade.
+w2: un-ballo-in-maschera
+s.tr: Arşiv burada bir kanıt deposu değil, yeniden kurgulanacak bir malzemedir. Müzik, su ve beden, kayıp öyküleri geri çağırır.
+s.fr: L'archive n'est pas ici un dépôt de preuves, mais une matière à remonter. Musique, eau et corps rappellent les histoires perdues.
+s.en: The archive here is not a store of proof but material to be edited again. Music, water and the body call back lost stories.

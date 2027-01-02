@@ -1,0 +1,192 @@
+@tk-art|tvart|1968–1991|good-morning-mr-orwell|world|good-morning-mr-orwell,reverse-television,tv-interruptions,facing-a-family,medium-is-the-medium
+i.tr: 1960'ların sonunda evlerin çoğunda tek bir kutu aynı anda milyonlara sesleniyordu. Bazı sanatçılar ona galeriden bakmak yerine içine girmeyi denedi: yayın süresi istediler, satın aldılar ya da programların arasına habersizce sızdılar.
+i.fr: À la fin des années 1960, une même boîte parle à des millions de foyers. Des artistes, au lieu de la regarder depuis la galerie, essaient d'y entrer : ils demandent du temps d'antenne, l'achètent ou se glissent entre les programmes.
+i.en: By the late 1960s one box spoke to millions of homes at once. Instead of watching it from the gallery, some artists tried to get inside: they asked for airtime, bought it, or slipped in between programmes.
+d.tr: Almanya'da Gerry Schum televizyonu sergi salonu yaptı, Boston'da WGBH kanalı stüdyosunu sanatçılara açtı. Britanya'da David Hall, ABD'de Chris Burden ve Bill Viola seyirciyi alıştığı akıştan birkaç saniyeliğine çıkardı. Kanallar çoğu zaman bu kapıyı kısa sürede yeniden kapattı.
+d.fr: En Allemagne, Gerry Schum fait de la télévision une salle d'exposition ; à Boston, WGBH ouvre son studio aux artistes. David Hall en Grande-Bretagne, Chris Burden et Bill Viola aux États-Unis tirent le public de ses habitudes pour quelques secondes. Les chaînes referment souvent vite cette porte.
+d.en: In Germany Gerry Schum turned television into an exhibition hall, and in Boston the station WGBH opened its studio to artists. David Hall in Britain and Chris Burden and Bill Viola in the USA pulled viewers out of the usual flow for a few seconds. Channels often closed this door again quite soon.
+h1.tr: Açıklama yapmadan kesmek
+h1.fr: Couper sans expliquer
+h1.en: Cutting in without explaining
+t1.tr: TV Interruptions ve Reverse Television duyurulmadan yayınlandı. Ad ve açıklama olmayınca seyirci bir an ne izlediğini bilemez; eser, tam o şaşkınlıkta başlar.
+t1.fr: TV Interruptions et Reverse Television passent sans annonce. Sans titre ni explication, le spectateur ne sait plus ce qu'il regarde : l'œuvre commence dans cet étonnement.
+t1.en: TV Interruptions and Reverse Television were shown unannounced. With no title or explanation, viewers do not know for a moment what they are seeing, and the work begins in that surprise.
+w1: tv-interruptions
+h2.tr: Sergi olarak yayın
+h2.fr: L'émission comme exposition
+h2.en: The broadcast as exhibition
+t2.tr: Gerry Schum'un televizyon galerisinde satılacak nesne yoktu. Arazide yapılan iş, ancak yayınlandığında var oluyordu ve milyonlarca kişi onu aynı anda görebiliyordu.
+t2.fr: Dans la galerie télévisée de Gerry Schum, rien n'était à vendre. L'œuvre faite en plein air n'existait qu'à la diffusion, et des millions de gens pouvaient la voir ensemble.
+t2.en: Gerry Schum's television gallery had nothing to sell. A work made in the landscape existed only when it was broadcast, and millions could see it at the same moment.
+w2: land-art-tv
+s.tr: Televizyon hem seyirci hem duvar hem de malzeme olabilir. Bu işler ekranın ne gösterdiğini değil, ekranın kendisini sorar.
+s.fr: La télévision peut être à la fois public, mur et matériau. Ces œuvres interrogent l'écran lui-même plus que ce qu'il montre.
+s.en: Television can be audience, wall and material at once. These works ask about the screen itself rather than what it shows.
+@tk-first|tvfirst|1963–1974|vertical-roll|world|vertical-roll,outer-and-inner-space,three-transitions,centers,i-am-making-art
+i.tr: 1960'ların ortasında tek kişinin taşıyabileceği kameralar çıktı. Film gibi yıkanmayı beklemiyor, görüntüyü anında monitörde gösteriyorlardı. Sanatçılar stüdyoda yalnız kalıp bu yeni aynaya baktı.
+i.fr: Au milieu des années 1960 apparaissent des caméras qu'une seule personne peut porter. Plus besoin de développer un film : l'image se voit aussitôt sur le moniteur. Seuls à l'atelier, des artistes se regardent dans ce nouveau miroir.
+i.en: In the mid-1960s cameras appeared that one person could carry. There was no film to develop: the picture showed at once on a monitor. Alone in the studio, artists looked into this new mirror.
+d.tr: Wolf Vostell ve Nam June Paik televizyonu bozarak işe başladı. New York'ta Vito Acconci, Joan Jonas ve Bruce Nauman uzun, kurgusuz kasetlerde bedenlerini denedi. Eleştirmen Rosalind Krauss 1976'da bu işleri bir "narsisizm estetiği" olarak tartışmaya açtı.
+d.fr: Wolf Vostell et Nam June Paik commencent par dérégler la télévision. À New York, Vito Acconci, Joan Jonas et Bruce Nauman mettent leur corps à l'épreuve dans de longues bandes sans montage. En 1976, la critique Rosalind Krauss y voit une « esthétique du narcissisme ».
+d.en: Wolf Vostell and Nam June Paik began by upsetting television. In New York Vito Acconci, Joan Jonas and Bruce Nauman tested their bodies in long unedited tapes. In 1976 the critic Rosalind Krauss discussed these works as an "aesthetics of narcissism".
+h1.tr: Monitör bir aynadır
+h1.fr: Le moniteur est un miroir
+h1.en: The monitor is a mirror
+t1.tr: Centers'ta sanatçı bize değil, monitördeki kendisine işaret eder. Canlı görüntü sayesinde kişi kendini dışarıdan görür ve hareketini buna göre düzeltir.
+t1.fr: Dans Centers, l'artiste ne nous montre pas du doigt : il vise sa propre image. Grâce au direct, on se voit du dehors et l'on corrige son geste.
+t1.en: In Centers the artist is not pointing at us but at himself on the monitor. Live pictures let people see themselves from outside and correct their movements.
+w1: centers
+h2.tr: Arıza da bir araçtır
+h2.fr: La panne aussi est un outil
+h2.en: A fault is a tool too
+t2.tr: Vertical Roll'da bozuk ayar bir vurmalı çalgıya dönüşür. Three Transitions ise renk silme tekniğini, kendi yüzünün içinden geçmek için kullanır.
+t2.fr: Dans Vertical Roll, le mauvais réglage devient une percussion. Three Transitions se sert de l'incrustation pour traverser son propre visage.
+t2.en: In Vertical Roll a bad setting becomes a percussion instrument. Three Transitions uses chroma key to pass through the artist's own face.
+w2: vertical-roll
+s.tr: İlk video sanatı hikâye anlatmaz; bakmanın ne kadar sürdüğünü, bedenin ne yaptığını ve ekranın nasıl çalıştığını gösterir.
+s.fr: Le premier art vidéo ne raconte pas d'histoire : il montre combien de temps dure un regard, ce que fait un corps et comment marche un écran.
+s.en: Early video art tells no story. It shows how long looking lasts, what a body does and how a screen works.
+@tk-synth|tvsynth|1966–1987|global-groove|world|global-groove,violin-power,beatles-electroniques,mona-lisa-matsumoto,scape-mates
+i.tr: Video görüntüsü bir fotoğraf değil, elektrik sinyalidir. 1960'ların sonundan itibaren bazı sanatçılar mühendis gibi çalıştı: sinyali mıknatısla büktü, renklendirdi, kendi sentezleyicilerini yaptı.
+i.fr: L'image vidéo n'est pas une photographie, mais un signal électrique. Dès la fin des années 1960, des artistes travaillent comme des ingénieurs : ils tordent le signal à l'aimant, le colorent, construisent leurs synthétiseurs.
+i.en: A video picture is not a photograph but an electrical signal. From the late 1960s some artists worked like engineers: they bent the signal with magnets, coloured it and built their own synthesizers.
+d.tr: Nam June Paik ile mühendis Shuya Abe 1969-70'te bir video sentezleyici yaptı. Steina ve Woody Vasulka 1971'de New York'ta The Kitchen'ı kurdu. Ses sentezleyicisiyle akrabalık açıktı: ikisi de dalgayla çalışır.
+d.fr: Nam June Paik et l'ingénieur Shuya Abe construisent un synthétiseur vidéo en 1969-1970. Steina et Woody Vasulka fondent The Kitchen à New York en 1971. La parenté avec le synthétiseur sonore est claire : tous deux travaillent des ondes.
+d.en: Nam June Paik and the engineer Shuya Abe built a video synthesizer in 1969–70. Steina and Woody Vasulka founded The Kitchen in New York in 1971. The kinship with the sound synthesizer was clear, since both work with waves.
+h1.tr: Ses görüntüyü büker
+h1.fr: Le son courbe l'image
+h1.en: Sound bends the picture
+t1.tr: Violin Power'da yayın titreşimi ekrandaki çizgileri oynatır. Aynı sinyal hem kulağa hem göze gider; müzik görülür, görüntü çalınır.
+t1.fr: Dans Violin Power, la vibration de l'archet fait bouger les lignes de l'écran. Un même signal va à l'oreille et à l'œil : on voit la musique, on joue l'image.
+t1.en: In Violin Power the vibration of the bow moves the lines on the screen. One signal goes to both ear and eye: music is seen and the picture is played.
+w1: violin-power
+h2.tr: Scanimate: canlandırma makinesi
+h2.fr: Scanimate, machine à animer
+h2.en: Scanimate, an animation machine
+t2.tr: Bu analog aygıt, düz bir resmi gerçek zamanda uzatır, büker ve boyar. Ed Emshwiller onu dansçılar için, Toshio Matsumoto ise ünlü bir portre için kullandı.
+t2.fr: Cet appareil analogique étire, courbe et colore une image fixe en temps réel. Ed Emshwiller l'emploie pour des danseurs, Toshio Matsumoto pour un portrait célèbre.
+t2.en: This analogue device stretches, bends and colours a flat picture in real time. Ed Emshwiller used it for dancers and Toshio Matsumoto for a famous portrait.
+w2: scape-mates
+s.tr: Burada görüntü dünyayı kaydetmez, aygıtın içinde doğar. Bugünün müzik videosu ve hareketli grafik dili bu deneylerden çok şey aldı.
+s.fr: Ici, l'image n'enregistre pas le monde : elle naît dans la machine. Le clip et l'animation graphique d'aujourd'hui doivent beaucoup à ces essais.
+s.en: Here the picture does not record the world; it is born in the machine. Today's music video and motion graphics owe a great deal to these experiments.
+@tk-sculp|tvsculp|1963–1992|the-more-the-better|world|tv-garden,the-more-the-better,duchampiana-nude,inasmuch
+i.tr: Televizyon bir görüntü olmadan önce ağır, sıcak ve ışıklı bir kutudur. Video heykel bu kutuyu üst üste koyar, toprağa gömer, kabuğundan çıkarır ya da başka malzemelerle birleştirir.
+i.fr: Avant d'être une image, la télévision est une boîte lourde, chaude et lumineuse. La sculpture vidéo l'empile, l'enterre, lui ôte sa coque ou la marie à d'autres matières.
+i.en: Before it is a picture, television is a heavy, warm, glowing box. Video sculpture stacks it, buries it, strips off its casing or joins it with other materials.
+d.tr: Nam June Paik 1963'te Wuppertal'da oynanmış televizyonlar sergiledi. Shigeko Kubota videoyu Duchamp'a bağladı; Kore'de Park Hyunki onu taşla eşitledi. 1987'deki documenta 8'de Fabrizio Plessi ve Marie-Jo Lafontaine anıt boyunda işler gösterdi.
+d.fr: En 1963, Nam June Paik expose à Wuppertal des téléviseurs trafiqués. Shigeko Kubota relie la vidéo à Duchamp ; en Corée, Park Hyunki la met à égalité avec la pierre. En 1987, à la documenta 8, Fabrizio Plessi et Marie-Jo Lafontaine montrent des œuvres monumentales.
+d.en: In 1963 Nam June Paik showed tampered television sets in Wuppertal. Shigeko Kubota tied video to Duchamp, and in Korea Park Hyunki put it on equal terms with stone. At documenta 8 in 1987 Fabrizio Plessi and Marie-Jo Lafontaine showed works on a monumental scale.
+h1.tr: Kasayı açmak
+h1.fr: Ouvrir la coque
+h1.en: Opening the case
+t1.tr: Gary Hill on altı ekranı kutusundan çıkarır. Cam tüpler bir insan kadar kırılgan görünür; her birinde bedenin gerçek boyda bir parçası vardır.
+t1.fr: Gary Hill sort seize écrans de leur boîtier. Les tubes de verre paraissent aussi fragiles qu'un être humain ; chacun porte un fragment de corps à taille réelle.
+t1.en: Gary Hill takes sixteen screens out of their boxes. The glass tubes look as fragile as a person, and each carries a life-size piece of a body.
+w1: inasmuch
+h2.tr: Ressamın tablosu, heykeltıraşın basamağı
+h2.fr: Du tableau à l'escalier
+h2.en: From painting to staircase
+t2.tr: Kubota, Duchamp'ın hareketi düz yüzeyde gösteren tablosunu gerçek basamaklara taşır. Resim zamanı ima ediyordu, video onu gerçekten geçirir.
+t2.fr: Kubota transporte sur de vraies marches le tableau où Duchamp montrait le mouvement à plat. La peinture suggérait le temps, la vidéo le fait passer.
+t2.en: Kubota moves onto real steps the painting in which Duchamp showed movement on a flat surface. The picture hinted at time; video makes it pass.
+w2: duchampiana-nude
+s.tr: Video heykelde ekranın arkası, ağırlığı ve sayısı da anlam taşır. İzleyici karşısında oturmaz, çevresinde dolaşır.
+s.fr: Dans la sculpture vidéo, l'arrière, le poids et le nombre des écrans ont un sens. Le spectateur ne s'assied pas en face : il en fait le tour.
+s.en: In video sculpture the back, the weight and the number of screens all mean something. Viewers do not sit in front of it but walk around it.
+@tk-fem|tvfem|1973–1988|wonder-woman-birnbaum|world|wonder-woman-birnbaum,vital-statistics,measures-of-distance,what-a-woman-made,free-white-and-21
+i.tr: Video yeni bir araçtı ve büyük ustaları yoktu. 1970'lerin kadın sanatçıları için bu bir fırsattı: kamera ucuzdu, tek başına kullanılabiliyordu ve kimse ona nasıl bakılacağını henüz söylememişti.
+i.fr: La vidéo est neuve et n'a pas encore de grands maîtres. Pour les artistes femmes des années 1970, c'est une chance : la caméra est abordable, s'utilise seule, et personne n'a encore dit comment regarder.
+i.en: Video was new and had no old masters. For women artists of the 1970s this was an opening: the camera was affordable, could be used alone, and nobody had yet said how to look.
+d.tr: Martha Rosler ölçmenin, Dara Birnbaum televizyon kahramanının, Sanja Iveković güzellik reklamının dilini çözdü. Fransa'da Les Insoumuses topluluğu bir televizyon programını kurguda yanıtladı. Mona Hatoum sürgünü, annesinin sesiyle anlattı.
+d.fr: Martha Rosler démonte le langage de la mesure, Dara Birnbaum celui de l'héroïne télévisée, Sanja Iveković celui de la publicité de beauté. En France, Les Insoumuses répondent à une émission par le montage. Mona Hatoum dit l'exil avec la voix de sa mère.
+d.en: Martha Rosler took apart the language of measurement, Dara Birnbaum that of the television heroine and Sanja Iveković that of beauty adverts. In France the group Les Insoumuses answered a television show in the edit. Mona Hatoum told of exile through her mother's voice.
+h1.tr: Görüntüyü çal ve yinele
+h1.fr: Prendre l'image et la répéter
+h1.en: Take the image and repeat it
+t1.tr: Birnbaum yeni sahne çekmez; televizyondakini keser ve durmadan döndürür. Büyü üçüncü tekrarda bozulur, geriye patlama efekti kalır.
+t1.fr: Birnbaum ne tourne rien : elle coupe une scène de télévision et la fait tourner en boucle. À la troisième fois, le charme est rompu et il ne reste que l'effet spécial.
+t1.en: Birnbaum shoots nothing new; she cuts a scene from television and keeps looping it. By the third time the spell is broken and only the special effect is left.
+w1: wonder-woman-birnbaum
+h2.tr: Ölçülen beden
+h2.fr: Le corps mesuré
+h2.en: The measured body
+t2.tr: Vital Statistics'te beyaz önlük ve mezura masum değildir. Rosler, "normal" denen ölçünün bedenleri nasıl sıraladığını sabırla gösterir.
+t2.fr: Dans Vital Statistics, la blouse blanche et le mètre ruban ne sont pas innocents. Rosler montre patiemment comment la mesure dite « normale » classe les corps.
+t2.en: In Vital Statistics the white coat and the tape measure are not innocent. Rosler patiently shows how the measure called "normal" ranks bodies.
+w2: vital-statistics
+s.tr: Bu videolarda bakılan kişi bakmaya başlar. Mizah, tekrar ve sakin bir ses, öfke kadar güçlü araçlardır.
+s.fr: Dans ces vidéos, celle qu'on regardait se met à regarder. Humour, répétition et voix calme y sont aussi forts que la colère.
+s.en: In these videos the person who was looked at begins to look. Humour, repetition and a calm voice are tools as strong as anger.
+@tk-guer|tvguer|1971–1990|media-burn|world|media-burn,handsworth-songs,tongues-untied,four-more-years
+i.tr: 1971'de Michael Shamberg "Gerilla Televizyonu" adlı kitabı yayımladı: herkes yapımcı olabilirdi. Taşınabilir kameralı küçük ekipler, büyük kanalların gitmediği yerlere gitti ve görmediğini gösterdi.
+i.fr: En 1971, Michael Shamberg publie Guerrilla Television : chacun peut devenir producteur. De petites équipes à caméra portable vont là où les grandes chaînes ne vont pas et montrent ce qu'elles ne voient pas.
+i.en: In 1971 Michael Shamberg published Guerrilla Television: anyone could be a producer. Small crews with portable cameras went where the big networks did not go and showed what they did not see.
+d.tr: ABD'de TVTV kurultayları içeriden çekti, Paper Tiger kamu kanalında gazeteleri çözümledi. Fransa'da Carole Roussopoulos kamerayı kadın hareketine verdi. Britanya'da Channel 4'ün 1982'de açılması, siyah atölye gruplarına yayın yolu açtı.
+d.fr: Aux États-Unis, TVTV filme les conventions de l'intérieur et Paper Tiger décortique les journaux sur un canal public. En France, Carole Roussopoulos met sa caméra au service du mouvement des femmes. En Grande-Bretagne, la création de Channel 4 en 1982 ouvre l'antenne aux ateliers noirs.
+d.en: In the USA TVTV filmed party conventions from inside, and Paper Tiger took newspapers apart on public access. In France Carole Roussopoulos put her camera at the service of the women's movement. In Britain the launch of Channel 4 in 1982 opened the air to Black workshops.
+h1.tr: Olay mı, haber mi?
+h1.fr: Événement ou information ?
+h1.en: Event or news?
+t1.tr: Media Burn'de Ant Farm, haber kanallarını da davet etti. Akşam haberleri olayı alaycı bir dille verdi; grup bu kayıtları da kendi videosuna kattı.
+t1.fr: Pour Media Burn, Ant Farm invite aussi les chaînes d'information. Le journal du soir en parle sur un ton moqueur ; le groupe intègre ces reportages à sa vidéo.
+t1.en: For Media Burn, Ant Farm invited the news channels too. The evening news reported it in a mocking tone, and the group put those reports into its own video.
+w1: media-burn
+h2.tr: Haberin altındaki sesler
+h2.fr: Les voix sous l'information
+h2.en: The voices under the news
+t2.tr: Handsworth Songs ayaklanmayı açıklamaya kalkmaz. Göçmenlerin gemiden indiği eski görüntüleri bugünün sokaklarıyla yan yana koyar ve farklı bir hafıza kurar.
+t2.fr: Handsworth Songs n'explique pas la révolte. Le film rapproche les vieilles images de l'arrivée des immigrés et les rues d'aujourd'hui, et construit une autre mémoire.
+t2.en: Handsworth Songs does not try to explain the unrest. It sets old footage of immigrants stepping off ships beside present-day streets and builds another memory.
+w2: handsworth-songs
+s.tr: Gerilla televizyonu ucuz görünmekten utanmaz; kamerayı kimin tuttuğunu açıkça gösterir. Bugünün yurttaş gazeteciliğinin atalarındandır.
+s.fr: La télévision de guérilla n'a pas honte de paraître pauvre : elle montre qui tient la caméra. Elle annonce le journalisme citoyen.
+s.en: Guerrilla television is not ashamed of looking cheap and shows plainly who holds the camera. It is an ancestor of today's citizen journalism.
+@tk-proj|tvproj|1992–2012|the-clock|world|the-visitors,24-hour-psycho,the-clock,the-greeting,deadpan
+i.tr: 1990'larda projeksiyon aygıtları parlaklaşıp ucuzladı. Video küçük monitörden çıktı, duvar kadar büyüdü. Müze salonu karardı; izleyici oturmadan, istediği kadar kalarak görüntülerin içinde dolaşmaya başladı.
+i.fr: Dans les années 1990, les projecteurs deviennent plus lumineux et moins chers. La vidéo quitte le petit moniteur et grandit jusqu'au mur. La salle de musée s'assombrit et le visiteur circule librement parmi les images.
+i.en: In the 1990s projectors grew brighter and cheaper. Video left the small monitor and became as large as a wall. The museum room went dark, and visitors wandered among the images and stayed as long as they liked.
+d.tr: Bill Viola eski dinsel resimlerin zamanını yavaşlatarak açtı. Douglas Gordon ve Pierre Huyghe sinema belleğini malzeme yaptı. Christian Marclay ile Doug Aitken, Venedik Bienali'nde Altın Aslan'a değer görülen işler yaptı.
+d.fr: Bill Viola déplie au ralenti le temps des peintures religieuses. Douglas Gordon et Pierre Huyghe prennent la mémoire du cinéma comme matériau. Christian Marclay et Doug Aitken sont primés par un Lion d'or à la Biennale de Venise.
+d.en: Bill Viola unfolded the time held in old religious paintings by slowing it down. Douglas Gordon and Pierre Huyghe used the memory of cinema as material. Christian Marclay and Doug Aitken made works honoured with a Golden Lion at the Venice Biennale.
+h1.tr: Yavaşlatınca ne görülür?
+h1.fr: Que voit-on au ralenti ?
+h1.en: What does slowness show?
+t1.tr: The Greeting'de bir fısıltı dakikalarca sürer. Gözün normalde kaçırdığı kıskançlık, sevinç ve rüzgâr, bir tablodaki gibi tek tek seçilir.
+t1.fr: Dans The Greeting, un murmure dure des minutes. Jalousie, joie et vent, que l'œil manque d'ordinaire, se détachent comme dans un tableau.
+t1.en: In The Greeting a whisper lasts for minutes. Jealousy, joy and wind, which the eye normally misses, can be picked out one by one as in a painting.
+w1: the-greeting
+h2.tr: Kurguyu izleyici yapar
+h2.fr: Le montage appartient au visiteur
+h2.en: The viewer does the editing
+t2.tr: The Visitors'ta dokuz ekranın her birinden başka bir çalgı duyulur. Nerede durduğunuz, hem ne gördüğünüzü hem şarkının nasıl tınladığını belirler.
+t2.fr: Dans The Visitors, chacun des neuf écrans fait entendre un autre instrument. L'endroit où l'on se tient décide de ce qu'on voit et du son de la chanson.
+t2.en: In The Visitors each of the nine screens carries a different instrument. Where you stand decides both what you see and how the song sounds.
+w2: the-visitors
+s.tr: Bu odalarda film bir kez izlenip bitmez. Süre, ölçek ve yürüyüş, hikâyenin yerini alır.
+s.fr: Dans ces salles, on ne regarde pas un film du début à la fin. La durée, l'échelle et la marche remplacent le récit.
+s.en: In these rooms you do not watch a film from start to finish. Duration, scale and walking take the place of the story.
+@tk-radio|tvradioplay|1924–1978|war-of-the-worlds-radio|world|war-of-the-worlds-radio,under-milk-wood,all-that-fall,jugement-de-dieu
+i.tr: Radyo 1920'lerde evlere girince yazarlar görüntüsüz bir sahne buldu. Kapı gıcırtısı bir odayı, yankı bir mağarayı, sessizlik bir korkuyu kurabiliyordu. Bu kümede eserlerin resmi yoktur: yazarlarını, stüdyoları ve el yazmalarını göreceksin.
+i.fr: Quand la radio entre dans les foyers des années 1920, les écrivains découvrent une scène sans image. Une porte qui grince fait une pièce, un écho une grotte, un silence la peur. Ces œuvres n'ont pas d'image : tu verras leurs auteurs, des studios et des manuscrits.
+i.en: When radio entered homes in the 1920s, writers found a stage without pictures. A creaking door could make a room, an echo a cave and a silence fear. These works have no image, so you will see their authors, studios and manuscripts.
+d.tr: BBC ve Paris 1924'te ilk özgün oyunları yayınladı ya da ödüllendirdi. Almanya'da "Hörspiel" ayrı bir edebiyat türü oldu; Brecht, Eich, Bachmann ve Perec onun için yazdı. Beckett BBC ile çalışırken sesi neredeyse müzik gibi besteledi.
+d.fr: En 1924, la BBC et Paris diffusent ou priment les premières pièces originales. En Allemagne, le « Hörspiel » devient un genre littéraire : Brecht, Eich, Bachmann et Perec écrivent pour lui. Avec la BBC, Beckett compose le son presque comme une musique.
+d.en: In 1924 the BBC and Paris broadcast or awarded prizes to the first original plays. In Germany the "Hörspiel" became a literary form of its own, and Brecht, Eich, Bachmann and Perec wrote for it. Working with the BBC, Beckett composed sound almost like music.
+h1.tr: Karanlık en iyi dekordur
+h1.fr: L'obscurité, meilleur décor
+h1.en: Darkness is the best set
+t1.tr: A Comedy of Danger bir madende, ışıklar sönünce başlar. Oyundaki kişiler de bizim gibi yalnız duyar; radyonun eksiği oyunun konusu olur.
+t1.fr: A Comedy of Danger commence dans une mine quand la lumière s'éteint. Comme nous, les personnages ne font qu'entendre : le manque de la radio devient le sujet.
+t1.en: A Comedy of Danger starts in a mine when the lights go out. Like us, the characters can only hear, and what radio lacks becomes the subject of the play.
+w1: comedy-of-danger
+h2.tr: Gerçek gibi duyulmak
+h2.fr: Sonner comme le réel
+h2.en: Sounding real
+t2.tr: Welles, Mars istilasını haber bülteni biçiminde verdi. Mikrofonun birden susması, söylenen her şeyden daha inandırıcıydı.
+t2.fr: Welles donne l'invasion martienne sous forme de bulletins d'information. Le micro qui se tait soudain convainc plus que toutes les paroles.
+t2.en: Welles delivered the Martian invasion in the form of news bulletins. A microphone that suddenly falls silent was more convincing than anything said.
+w2: war-of-the-worlds-radio
+s.tr: Radyo oyununda sahneyi dinleyici kurar. Bugünün podcast dizileri aynı araçlarla çalışır: söz, sessizlik, mekân sesi.
+s.fr: Dans la pièce radiophonique, c'est l'auditeur qui bâtit la scène. Les fictions en podcast travaillent avec les mêmes outils : parole, silence, son du lieu.
+s.en: In a radio play the listener builds the stage. Today's fiction podcasts use the same tools: speech, silence and the sound of a place.

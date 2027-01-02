@@ -1,0 +1,173 @@
+# slug|kind|values.  T=TMDB paths (link ty/id)  M=MoMA object id(s)  E=EAI files (page)  C=Commons files (; separated)  U=url(s) then page then credit
+land-art-tv|T|movie/530053|9duCIhiNn79FZXCp2p0J3Au6IWN
+medium-is-the-medium|E|the-medium-is-the-medium|wgbh_med_piene_xl.jpg wgbh_medium_xl.jpg wgbh_med_tambellini_xl.jpg wgbh_med_kaprow_xl.jpg wgbh_med_paik_xl.jpg
+tv-interruptions|U|https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/richardsaltoun/images/view/022d43050daede5651cfa9f39c294789170dad14/richardsaltoun-david-hall-tv-interruptions-7-tv-pieces-installation-version-1971-2006.jpg|https://www.richardsaltoun.com/artists/191-david-hall/|Richard Saltoun Gallery
+facing-a-family|M|109929
+facing-a-family|E|facing-a-family|export_family_xl.jpg
+reverse-television|T|movie/576110|fkNGz322xjNkM8Dp1PnWTqeyzfv
+good-morning-mr-orwell|T|movie/318657|tZpvcNctxBIMTurICTWrSv1Dqso 5pzG8VZW9hMxjZrt7k8HvvLQ3Uo gYyHy8VLmkHqfig4iNw5LJ6hqsN
+good-morning-mr-orwell|M|122336
+self-burial|C|Keith Arnatt, 1970.jpg
+sun-in-your-head|M|200159
+sun-in-your-head|T|movie/205930|eb5MstJxXmTrvw3nKM3xSDLYMaX
+outer-and-inner-space|T|movie/94580|uUhcavz20BAQ2oPK6Iryu7vlteG gQ1dEDdBYbfJakBJMbwCdZISzFd
+wall-floor-positions|M|160102
+wall-floor-positions|E|wall-floor-positions|nauman_wallfloor_xl.jpg
+live-taped-video-corridor|U|https://www.guggenheim.org/wp-content/uploads/1969/01/92.4165_ph_web-1.jpg|https://www.guggenheim.org/artwork/3153|Guggenheim
+centers|T|movie/363912|s2QWn6XTxmWVDQ2SyzAcPdTYkG6
+centers|E|centers|acconci_centers_xl.jpg
+i-am-making-art|M|110546
+i-am-making-art|T|movie/686512|aVGV3snuvahfNWrgRMqTghVuLdC
+vertical-roll|M|110544
+vertical-roll|T|movie/294539|ak7ZlezAFaCJdnFgTqz9zvoIval wHwl6NaINuwhMcNEr11Gv5hicxU
+now-benglis|M|110547
+now-benglis|E|now|benglis_now_xl.jpg
+three-transitions|T|movie/409218|8fvFi6tVEp3f0xVZpn0XX5fn3Q8 hSWlVU1Az1JNuiFtzWtfobgz0YB
+three-transitions|M|88833
+boomerang-holt|E|boomerang|013_Boomerang_1974_1008_film_still_01.jpeg
+beatles-electroniques|T|movie/282120|rRu9dpCfWFyVOoWZH4CtBFqFkuM
+beatles-electroniques|M|120520
+einstine|E|einstine|siegel_einstine_xl.jpg
+scape-mates|T|movie/408318|85vHKCav5KlHGbdc7ba5IoHJg7V n9wcQHIfwQYw8b79EwB22NW89JW 7yFRMeTcl8yD2dF3kPubNASTxQ6 o73B37vO9sJos2liIk9yrrxcqaJ 3agJvu0v7X2h4JzKqfI78sw5jyJ
+global-groove|T|movie/300414|q7TfjpyadybgrrNlVCkdIO4ygNB
+global-groove|M|107679
+global-groove|E|global-groove|paik_global_xl.jpg
+mona-lisa-matsumoto|T|movie/288026|moBNwp6n6ZtAE8frsNzyVPC86pM
+mona-lisa-matsumoto|M|120622
+noisefields|M|118532
+noisefields|T|movie/391820|zeE2qWpGcjarRI9tejhKchOi72d
+violin-power|M|107931
+violin-power|T|movie/274314|cd0tlOUw7KqwFF4U9QnilIbnFjr pAO8Miw8CWDf7I0uLynjJJpWKA8
+sunstone|T|movie/346950|hASTjMiQa7857W4s3mjOPzWuMjB fF7By1pZRjNEIqLecTeVsjuODHo
+juste-le-temps|M|118243
+juste-le-temps|E|juste-le-temps|cahen_temps_xl.jpg
+art-of-memory|M|118561
+art-of-memory|E|art-of-memory|vasulkawoody_memory_xl.jpg
+wipe-cycle|M|435329
+tv-garden|U|https://www.guggenheim.org/wp-content/uploads/2020/04/22/2001.6_ph_web.jpg|https://www.guggenheim.org/artwork/9537|Guggenheim
+duchampiana-nude|M|81792
+park-stone-tower|M|282405
+larmes-d-acier|C|Les Larmes d'acier-Vue partielle.jpg
+the-more-the-better|S|more the better paik
+inasmuch|M|81321
+what-a-woman-made|M|125762
+what-a-woman-made|E|what-a-woman-made|idemitsu_woman_xl.jpg
+art-herstory|M|107457
+art-herstory|T|movie/553923|fyICi3cZcsIonQtgVKnz1g5ymFe
+maso-et-miso|T|movie/433529|rF3BzUuD8BAtAynf8QJtsfzOBSo 49Y89JhfNJbJWbRBiwq25vCJLAp
+scum-manifesto-1967|T|movie/433937|5vBqDRVGE2108ZuV0JxE1hsFBr7
+learn-where-meat|U|https://vdb.vdb.org/sites/default/files/styles/215x140/public/images/learnwhere.jpg?itok=tOEO2H0A|https://vdb.vdb.org/tag/554?page=4|Video Data Bank
+vital-statistics|T|movie/428626|jZdosUm2fVI9CKgrkqD9lLGsZl6 A4NiBo3wJfWomirKZOvlpC4aMwE
+vital-statistics|M|118563
+wonder-woman-birnbaum|M|114400
+wonder-woman-birnbaum|T|movie/306824|nqIbwbtlZYxjrWF04YtzmpzKrRq
+wonder-woman-birnbaum|E|technology-transformation-wonder-woman|birnbaum_technology_xl.jpg
+make-up-make-down|M|146181
+free-white-and-21|M|119105
+free-white-and-21|T|movie/321072|jEFIGkmiL73WRFIeCjzkSbvc0wH
+measures-of-distance|M|118590
+measures-of-distance|T|movie/325017|reow44y0aSbQrl8A2kDo6SBNI8q
+ya-qua-pas-baiser|T|movie/608000|qbi4Ec0x8wQmUGiaT9TjIni9HU2
+four-more-years|M|118301
+four-more-years|T|movie/339762|sPKallshbKNX5MUDBLnmoc2mzkv
+lord-of-the-universe|T|movie/513824|fWTbiYd48NMQKynFwfPPXrZ7rWc
+media-burn|M|107284
+media-burn|T|movie/664786|9FYRqdQGNt5EPwI1Hl4jCQ1ld0C
+media-burn|E|media-burn|antfarm_mediaburn.2.xl.jpg
+the-eternal-frame|M|120270
+the-eternal-frame|E|the-eternal-frame|antfarm_eternalframe_xl.jpg
+herb-schiller-reads|M|107680
+handsworth-songs|T|movie/124027|p0ojJ5mAVF1GZmtLp7vuxNtxZU6
+born-to-be-sold|M|159802
+born-to-be-sold|T|movie/533383|srKMX7J6d85cckxPCJSTvc5fENr
+tongues-untied|T|movie/97049|8Tvq2tkvr8LslXJpwjWPEap4BNa g6bRrjGqjtcntqf5WMRULce7ebt ufoEPhjpicrxsN8Pj3O6Urru1Ox
+tongues-untied|M|107709
+24-hour-psycho|T|movie/305733|odPMERjHxGnFv134tQfuH3lXWpd hB4nYaqgsnEJIlUoWWNuCiZRvY2
+the-greeting|U|https://depont.gumlet.io/images/1995.BV.01-1752578387.jpg?w=640&h=985&q=20&mode=crop https://depont.gumlet.io/images/1995.BV.01-1761752017.jpg?w=640&h=970&q=20&mode=crop https://depont.gumlet.io/images/1995.BV.01-1761752018.jpg?w=640&h=970&q=20&mode=crop https://depont.gumlet.io/images/1995.BV.01-1761752020.jpg?w=640&h=970&q=20&mode=crop|https://www.depont.nl/en/collection/artists/bill-viola/the-greeting|De Pont Museum
+deadpan|M|98724
+the-third-memory|T|movie/341776|xeny2seliiUvZhLZmFl10mnWQvy
+pour-your-body-out|M|121312
+the-clock|T|movie/138829|gVlC4mGDOvKqmdacMxGJFfUAP0R 1PjLiz0CST2peyUVzIq9Iht8Zzj nWEzHSonj42mYJAydvVD4I843ez mHJJymyb8zHx1mr8REgWwgHVkmn
+the-visitors|C|Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 05.jpg;Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 02.jpg;Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 04.jpg;Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 01.jpg
+the-visitors|M|170621
+comedy-of-danger|W|NLW Image Richard Hughes.png
+lindberghflug|C|Bertolt-Brecht.jpg
+fall-of-the-city|C|Archibald MacLeish.jpg;Archibaldmacleish.jpeg
+war-of-the-worlds-radio|C|Orson Welles War of the Worlds 1938.jpg;Orson Welles 1938 War of the Worlds.jpg;WOTW-Cartoon-Callan.jpg
+jugement-de-dieu|C|Antonin Artaud 1926.jpg;Artaud-1926.png
+traume-eich|C|Guenter Eich.jpg
+under-milk-wood|C|Dylan Thomas and Caitlin Macnamara at Brown’s Hotel, Laugharne, South Wales in 1938.png;Dylan Thomas's shed - geograph.org.uk - 15855.jpg
+all-that-fall|C|Samuel Beckett, Pic, 1 (cropped).jpg
+gute-gott-manhattan|C|Ingeborg-Bachmann-1962.jpg
+embers|C|Manuscript of Embers (play) by Samuel Beckett.jpg
+die-maschine|C|Myart georges-perec 1978.jpg
+hitchhikers-guide|C|Douglas adams portrait.jpg;Douglas Adams (ApacheCon).jpg
+culloden|T|movie/61302|4RZijMThT2PwZogE4pN4Lj96fDX 2XH60xIYzNjpwiRfun9XX7r3jZ3 t6SF66lNsfQWKSrvwlPfm3POozU 1JLxmIz4Gc4zgAbPX4gfcHKLVii
+cathy-come-home|T|movie/263640|yjnkjCRmxX61QxdRXKilcLZutgI
+louis-xiv-rossellini|T|movie/69912|z7Wq5zsMLZGZ90QIy2yTbmouOSi v0mb8TMFhN9u7flnf6TafM039F6 crbiHcRtXsn6CNHDWNzhXmVieUq rXaM2EVnBuAHJQXSbyveuGmRxLl
+scenes-from-a-marriage|T|tv/65170|9P0JEvD8HWLvDeNVmclbXu342tC 2VvqqytsmkX96CS6hBBGBV2jixQ nH9wv6tAAGqdZnDseOwNer5kkGg pEVYk1sYT4lxIprloKR6j7yDTEv
+world-on-a-wire|T|tv/86449|81MGPwMTV2xagYhHAxeQ3zF7aSn hKKNkN8oroNV6n3vSYp0gRwCiNl qSMEPzw759fzeNtYPpSdCahygNH yO618zKT5ADHoaDZWiTVAnWwsVy
+six-fois-deux|T|tv/59104|xXHEezg8XUEtjYila37VwzP2uVZ ieGLe9rXZVaz64xLHJVWIYHf5Nz
+berlin-alexanderplatz|T|tv/43189|bHuvrPj5cGz41kJ9K4IOmBy3KPF kkZ0jFp986EQAUOApGnjmiew8uQ gf7piyzsYO7rGpoPN1mkhS7zkve 2HEWMc1mxA7qUt5E8AGlOQeIYLV
+quad|T|movie/277906|39beZat9NphwySiDjdBNFWPCKM4
+heimat|T|tv/43059|ajjzelQQ9QJG2vJm2k400QmVQ6l 6h4lXlpkE6kXADO5e02y4juq9lF
+singing-detective|T|tv/658|2slV9gF3070EIRA45SODHnIYsEe qKNgnk8gLler6N3DOsHRZfy3rjR
+dekalog|T|tv/42699|4xVpMmnJL7acsg67HGjkPidqXTT 6adZtyOer0YpMcxGD3ot52nIobb uatG6AvJo171rBQ6OhZIhiEZ1GT klB2bZDFA0fnlAE8pMi3AeeEvaH
+elephant-clarke|T|movie/37055|AhHQivhVyuaz1oXJPaMh9el6uPi bSR7xEliZ8UBlv89iMMWWKGTste hS4d9V1D77jvbxa5XBkFJCYcshy s02o22NkUYflWmzni77Pn9q9VsX
+twin-peaks|T|tv/1920|j5w04XEuFv85N3RIovXBJIHxjSb dZklTql88IDOmkC3JAYQSTgyK6f jdl9v9qnozlMAux1CRn0qAewlCM kTjaBfBgwvdpGXuIzQaSN99I8Dx
+riget|T|tv/4267|seybe1nVuV1cut9yXgFN8R5MdWz z9QCRUwrhEDAWNLRmNwnnGFey3N 8nkhUDNFRgWeyqF1VTfRbUuSZSY vqZbOdHNbstUQn0FxSE3qjoqZi0
+pop-goes-the-easel|T|movie/263027|oGZHlYmoA4ZY83g1ncF4MalpZFW
+elgar|T|movie/182750|dWAwPfYCUBWe9r1R21sPQ7c6mY6 hLfkZE9wFeGitMradJwP1gWlNVo bDF6LuAzUCwQRF2qQneERVB6DUm
+civilisation|T|tv/9285|9LukXqvdWj4OxzEcliYBrfFe8Kp hBzTndWp2hAy24rmhT1mGWHY3Qw uQbYWAcVsiVkLmgiIug1jgNCvW1 3V9aIJhpV3ajte6MECE4LoTtnmX
+ways-of-seeing|T|tv/48003|gsGRQFbwAXX7BhqMAHlCRwO9PPv 2Mx0PePYRvKTWn4dGXAj06qOFy8 6WgzQkJYD5YSypThxUoDi2m0V5y
+shock-of-the-new|T|tv/232561|ms83QVlZMGWqaKNcKlRA7VcWVmh sHoij9NyWCg8VTSn4dzFDLVCphc
+joy-of-painting|T|tv/10382|mMBSu3N2oyPbLXiOoItVapRcRLX icnECr5qfdWrbhcbDG7cb46sjP7 wBlFXTATu1ktCE3f7JJLwHj3rFN 8jgtXsjeeGQ8EaGydtNoGqAgJsK
+magnetic-scramble|E|magnetic-scramble|matsumoto_magnetic_xl.jpg
+oh-my-mother|E|oh-my-mother|ando_ohmymother_xl.jpg
+minamata-video-diary|M|120612
+lapse-communication|E|lapse-communication|kobayashi_lapse_xl.jpg
+hand-no-2|E|hand-no-2|Yamamoto_hand2_xl.jpg
+camera-monitor-frame|E|camera-monitor-frame|Iimura_cameramonitor_xl.jpg
+hideo-its-me-mama|M|88839
+hideo-its-me-mama|E|hideo-it-s-me-mama|idemitsu_hideo_xl.jpg
+video-letter|T|movie/107428|uyH9JcxQfMMzUq0fvUxsLe6Xm5l
+miko-no-inori|U|https://nmwa.org/wp-content/uploads/2014/06/mori_miko-no-inori-4-2_web.png|https://nmwa.org/blog/nmwa-exhibitions/artist-spotlight-mariko-mori-artist-prophetess-and-cyber-geisha/|NMWA
+30-x-30|U|https://lh3.googleusercontent.com/ci/ACXH6ONkE5jfLe2LUOftB-tNWLPtQF8xvYBxZJwiwAaesLQAsJkwLsNpRZ7BTaPxz1AIw9J4hgMaGLM|https://artsandculture.google.com/asset/30-x-30-zhang-peili/bQE92z9c_kw4xA|Google Arts & Culture
+document-on-hygiene|M|120590
+fish-on-dish|U|https://www.maap.org.au/wp-content/uploads/2021/02/盘中鱼-3-small-1024x683.jpg https://www.maap.org.au/wp-content/uploads/2021/02/盘中鱼-1024x683.jpg|https://www.maap.org.au/yuan-goang-ming|MAAP
+a-needle-woman|C|A Needle Woman PS1.jpg;Kimsooja, A Needle Woman Tokyo, video still, 1999.jpg
+lingchi-echoes|T|movie/612811|oHSRHTo3Y4yOEqPQ2jmP8O5FxG9
+seven-intellectuals|T|movie/450106|atQ52Q8saqVqymGsVBG9N1GjjEP imEoY9tEepKunRZmBBKKv4bgd3t
+whose-utopia|T|movie/404178|iH2KXQCvhjBjverARzlLu9gKMZ1
+rmb-city|T|movie/1375739|wgYJRQWsnGZ7mGCF1elfsBPWI6n
+citizens-forest|U|https://static-assets.artlogic.net/w_1500,h_1500,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0164/usr/library/images/main/feature_panels/3004/park-chan-kyong-citizen-s-forest-tina-kim-gallery-photo-by-jeremy-haik-01_01_.jpg|https://tinakimgallery.com/exhibitions/38-park-chan-kyong-citizens-forest/|Tina Kim Gallery
+marca-registrada|U|https://hammer.ucla.edu/sites/default/files/styles/archive_artwork/public/migrated-assets/media/Digital_archives/Radical_Women/Art/parente_leticia_marca-registrada.jpg?itok=yqjRPZXs|https://hammer.ucla.edu/radical-women/art/art/marca-registrada-trademark|Hammer Museum
+marca-registrada|T|movie/605718|qxWvrrvwTfb0PPHl6DLph8vSyD3
+video-trans-americas|M|167193
+ciudad-mujer-ciudad|U|https://hammer.ucla.edu/sites/default/files/styles/archive_artwork/public/migrated-assets/media/Digital_archives/Radical_Women/Art/weiss_pola_ciudad-mujer-ciudad.jpg?itok=qEutcZRH|https://hammer.ucla.edu/radical-women/art/art/ciudad-mujer-ciudad-city-woman-city|Hammer Museum
+laughing-alligator|M|118204
+laughing-alligator|T|movie/259397|fJaIvitumeJ9hJST6BXLtri2Swj
+laughing-alligator|E|the-laughing-alligator|downey_laughing_xl.jpg
+musa-paradisiaca|U|https://asapreview.org/wp-content/uploads/2018/08/Restrepo_PK650.jpg|https://asapreview.org/review/video-art-in-latin-america-paula-kupfer/|ASAP/Review
+dormimundo|M|118520
+o-peixe|T|movie/449521|v9xGM7oqs8hmLevVTyXc5Si9Uzx dYTjqyr7MVeu9g4DwJpou7ZbkER
+o-peixe|S|O Peixe Jonathas de Andrade
+basiz-kadin|T|movie/1606051|7ploa7Z5pNtrFCdIsv40kccaiKs
+turbulent|T|movie/256682|okeq43NCWloBFADzrfnz8OUEqCW
+road-to-tate-modern|U|https://www.istanbulmodern.org/contents/piclib/bigsize/collection/213-ozmen-s-tate-mo-41554-305315.jpg|https://www.istanbulmodern.org/en/collection/road-to-tate-modern|İstanbul Modern
+hostage-bachar-tapes|M|120222
+hostage-bachar-tapes|T|movie/467301|eNPWEAMgnlttF82PP0m2Cyr5KFN p0D13h2LjL1IIiNcxso0YicQYGU
+i-soldier|T|movie/692024|oZvr9o3LRDgXrKHEmOQNxajjTCa
+cabaret-crusades|M|161101
+wonderland-altindere|U|https://www.moma.org/media/W1siZiIsIjMwNDYzOSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=19ffe7bec212cf9a|https://www.moma.org/collection/works/181788|MoMA
+looking-for-langston|T|movie/32329|kOBuCMcQCeoVcTaLHtiEFPkFjY7 k86zDISwm1ALvKXvvOssset8WhE kgozwUKKahZ5lG0EQ8US26Aaz9R oyQHGCgBiP96ptWFDIoO9sqdH2L
+alien-vari|U|https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/6.minnettevalien05.width-420.format-jpeg.jpg|https://www.tate.org.uk/whats-on/tate-modern/film-will-always-be-you-south-african-artists-on-screen|Tate
+brave-new-world-ii|U|https://unframed.lacma.org/sites/default/files/attachments/Screen%20Shot%202016-02-10%20at%201.34.12%20PM.png|https://unframed.lacma.org/node/1711|LACMA Unframed
+the-water-nasr|U|https://unframed.lacma.org/sites/default/files/attachments/Water.jpg|https://unframed.lacma.org/node/1711|LACMA Unframed
+un-ballo-in-maschera|U|https://landmarks.utexas.edu/sites/default/files/styles/16_9_scale_1280x720/public/01_shonibare_unballoinmaschera_sept2017.jpg?itok=BlETKlOw https://unframed.lacma.org/sites/default/files/attachments/5%20Shonibare_Un%20Ballo%20in%20Maschera%20(A%20Masked%20Ball)_image%207,%202004_JCG2289.1.jpg|https://landmarks.utexas.edu/video-art/un-ballo-maschera-masked-ball|Landmarks, UT Austin
+memoire-baloji|U|https://unframed.lacma.org/sites/default/files/attachments/Memoire.jpg https://unframed.lacma.org/sites/default/files/attachments/Screen%20Shot%202016-02-10%20at%201.44.41%20PM.png|https://unframed.lacma.org/node/1711|LACMA Unframed
+obscure-white-messenger|C|Obscure White Messenger, 2010, Film Still.png
+ten-thousand-waves|T|movie/420465|mze01vFHS5VMC9L7Am9VK9CPEYW
+ten-thousand-waves|M|162243
+vertigo-sea|T|movie/420463|kzLGgAgcEn9qAs7Q2g5XXyaHkUE A7W9uVYkCnCB2TJf6Oyoxt9mH9l
+love-is-the-message|T|movie/491334|yrkBQkK267oLMBeydyAvYCv4u0e 5nPOxyEtZYg2RwM9TH3roj55vm3 c6qgr117fKREI7wjtmOMGUIBgdT
