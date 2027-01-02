@@ -11,5 +11,5 @@ for l in open(D+'/kaynak30.txt',encoding='utf8'):
     if k=='M': o+=[[M[i]['ImageURL'],f'https://www.moma.org/collection/works/{i}','','© rights holders · MoMA','MoMA'] for i in v[0].split()]
     if k=='E': o+=[['https://www.eai.org/user_files/images/title/'+f,'https://www.eai.org/titles/'+v[0],'','© rights holders · EAI','EAI'] for f in v[1].split()]
     if k=='U': o+=[[u,v[1],'','© rights holders · '+v[2],v[2]] for u in v[0].split()]
-    if k in 'CSW': o+=CM.get(s,[])
+    if k in "CSW": o+=CM.get(s,[])
 json.dump(A,open(D+'/gorsel30.json','w',encoding='utf8'),ensure_ascii=False,indent=0); print(len(A),sum(map(len,A.values())),[s for s in A if not A[s]])

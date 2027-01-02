@@ -1,12 +1,9 @@
 import hashlib,json,os
 from urllib.parse import quote
-D=os.path.dirname(os.path.abspath(__file__)); R='''self-burial|Keith Arnatt, 1970.jpg|Dogtoy17|CC BY-SA 4.0|847
-larmes-d-acier|Les Larmes d'acier-Vue partielle.jpg|Marie-Jo Lafontaine|CC BY-SA 4.0|586
+D=os.path.dirname(os.path.abspath(__file__)); R='''larmes-d-acier|Les Larmes d'acier-Vue partielle.jpg|Marie-Jo Lafontaine|CC BY-SA 4.0|586
 the-more-the-better|The More, the Better (다다익선(多多益善)) 백남준 PAIK Namjune(1932~2006).jpg|Republic of Korea|CC BY-SA 4.0|5206
 the-visitors|Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 05.jpg|GualdimG|CC BY-SA 4.0|4000
-the-visitors|Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 02.jpg|GualdimG|CC BY-SA 4.0|3000
 the-visitors|Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 04.jpg|GualdimG|CC BY-SA 4.0|4000
-the-visitors|Ragnar Kjartansson - The Visitors, Temporary exhibition in the San Francisco Museum of Modern Art 01.jpg|GualdimG|CC BY-SA 4.0|4000
 comedy-of-danger|NLW Image Richard Hughes.png||Fair use|293|en
 lindberghflug|Bertolt-Brecht.jpg|Jörg Kolbe|CC BY-SA 3.0 de|2832
 fall-of-the-city|Archibald MacLeish.jpg||Public domain|2086
@@ -27,7 +24,6 @@ hitchhikers-guide|Douglas Adams (ApacheCon).jpg|moosezone|CC BY 2.0|1280
 a-needle-woman|A Needle Woman PS1.jpg|Kimsooja Studio|CC BY-SA 4.0|720
 a-needle-woman|Kimsooja, A Needle Woman Tokyo, video still, 1999.jpg|Kimsooja Studio|CC BY-SA 4.0|432
 o-peixe|O Peixe Selects 6.00025160 T 120 1600 c.jpg|Jonathas de Andrade|CC BY-SA 4.0|1600
-o-peixe|O Peixe, 2016, Jonathas de Andrade, Complexo brasil, Fundação Calouste Gulbenkian, Lisboa 07.jpg|GualdimG|CC BY-SA 4.0|1600
 obscure-white-messenger|Obscure White Messenger, 2010, Film Still.png|Penny Siopis|CC BY-SA 4.0|786'''
 O={}
 for l in R.split('\n'):

@@ -32,15 +32,15 @@ d.en: The BBC's arts programme Monitor began in 1958, and Ken Russell turned the
 h1.tr: Aynı tablo, iki ses
 h1.fr: Un même tableau, deux voix
 h1.en: One painting, two voices
-t1.tr: Gainsborough'nun Bay ve Bayan Andrews tablosunda Clark doğa sevgisini, Berger toprak mülkiyetini görür. Ways of Seeing, bakanın nereden baktığını sorar.
-t1.fr: Devant Monsieur et Madame Andrews de Gainsborough, Clark voit l'amour de la nature, Berger la propriété de la terre. Ways of Seeing demande d'où l'on regarde.
+t1.tr: Gainsborough'nun Bay ve Bayan Andrews tablosunda Clark doğa sevgisini, Berger toprak mülkiyetini görür. Görme Biçimleri, bakanın nereden baktığını sorar.
+t1.fr: Devant Monsieur et Madame Andrews de Gainsborough, Clark voit l'amour de la nature, Berger la propriété de la terre. Voir le voir demande d'où l'on regarde.
 t1.en: In Gainsborough's Mr and Mrs Andrews, Clark sees a love of nature and Berger sees ownership of land. Ways of Seeing asks where the viewer is standing.
 w1: ways-of-seeing
 h2.tr: Boyamayı seyretmek
 h2.fr: Regarder peindre
 h2.en: Watching someone paint
-t2.tr: The Joy of Painting'de sonuç kadar süreç de seyirliktir. Islak üstüne ıslak tekniği hızlıdır; yumuşak ses ve kesintisiz çekim izleyeni sakinleştirir.
-t2.fr: Dans The Joy of Painting, le processus se regarde autant que le résultat. La technique humide sur humide va vite ; la voix douce et les longs plans apaisent.
+t2.tr: Resim Sevinci'nde sonuç kadar süreç de seyirliktir. Islak üstüne ıslak tekniği hızlıdır; yumuşak ses ve kesintisiz çekim izleyeni sakinleştirir.
+t2.fr: Dans La Joie de peindre, le processus se regarde autant que le résultat. La technique humide sur humide va vite ; la voix douce et les longs plans apaisent.
 t2.en: In The Joy of Painting the process is as watchable as the result. Wet-on-wet is fast, and the soft voice and long takes are calming.
 w2: joy-of-painting
 s.tr: Kamera tabloya asla tarafsız bakmaz: kadraj, ses ve sıra bir yorumdur. Bu programları sanat eserine bakar gibi izlemek gerekir.
@@ -118,7 +118,7 @@ w2: laughing-alligator
 s.tr: Bu işlerde ironi, sansüre karşı bir kalkandır. Küçük ve gündelik olan, kıtanın siyasetini taşır.
 s.fr: Dans ces œuvres, l'ironie protège de la censure. Le petit et le quotidien portent la politique du continent.
 s.en: In these works irony is a shield against censorship. The small and the everyday carry the politics of a continent.
-@tk-mena|tvmena|1974–2013|turbulent|middleeast|basiz-kadin,turbulent,wonderland-altindere,cabaret-crusades,kuba-ataman
+@tk-mena|tvmena|1974–2013|turbulent|middleeast|basiz-kadin,turbulent,wonderland-altindere,cabaret-crusades,road-to-tate-modern
 i.tr: Nil Yalter 1974'te Paris'te, göbeğine yazdığı yazıyla hem Fransa'nın hem Türkiye'nin ilk video sanatı örneklerinden birini yaptı. Video Türkiye'de 1990'larda, İstanbul Bienali çevresinde yaygınlaştı; Beyrut ve Kahire'de de savaş ve kent belleğinin aracı oldu.
 i.fr: En 1974, à Paris, Nil Yalter écrit sur son ventre et signe l'une des premières œuvres vidéo de France et de Turquie. En Turquie, la vidéo se répand dans les années 1990 autour de la Biennale d'Istanbul ; à Beyrouth et au Caire, elle sert la mémoire de la guerre et de la ville.
 i.en: In Paris in 1974 Nil Yalter wrote on her belly and made one of the first works of video art for both France and Turkey. In Turkey video spread in the 1990s around the Istanbul Biennial; in Beirut and Cairo it became a tool for the memory of war and the city.
